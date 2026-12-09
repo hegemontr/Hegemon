@@ -1,0 +1,382 @@
+{
+  "channel": {
+    "name": "HEGEMON",
+    "tagline": "Yüzeyin altındaki kaynaklar, isimler, kitaplar ve arşiv kayıtları.",
+    "youtube": "https://www.youtube.com/@Hegemontr"
+  },
+  "episodes": [
+    {
+      "id": "sovyet-interneti",
+      "number": 2,
+      "title": "ABD'yi Korkutan Sovyet İnterneti",
+      "date": "6 Aralık 2026",
+      "duration": "29:21",
+      "youtube_url": "https://www.youtube.com/watch?v=ZYlfQljVaXA",
+      "summary": "Uzaya ilk uyduyu ve ilk insanı gönderen ülke, bütün ekonomiyi yönetecek OGAS bilgisayar ağını neden kuramadı? Kiev'den Santiago'ya, Amazon depolarından 1959 Erzurum'a uzanan planlama ve bilgi analizi.",
+      "thesis": "Düğüm makinede değil, makineye girecek rakamdaydı. Bir ekonomiyi makineyle planlamanın iki yarısı vardır: hesap yapmak ve hesap vermek. Saklı bilgiyi almanın üç yolu — para, göz ve söz — bugün yapay zekâ çağında da aynı soruyu önümüze koyuyor.",
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Beyaz Saray'ı korkutan makine"
+        },
+        {
+          "time": "3:40",
+          "title": "Sibertonya"
+        },
+        {
+          "time": "6:50",
+          "title": "Kümesteki bilgisayar"
+        },
+        {
+          "time": "9:30",
+          "title": "Ağ, sahibinin biçimini alır"
+        },
+        {
+          "time": "11:51",
+          "title": "Düşünen değil, yöneten makine"
+        },
+        {
+          "time": "14:14",
+          "title": "Bir rakamın yolculuğu"
+        },
+        {
+          "time": "18:09",
+          "title": "Planın yeni adresi"
+        },
+        {
+          "time": "21:29",
+          "title": "Ya sorun bilginin kendisindeyse?"
+        },
+        {
+          "time": "24:48",
+          "title": "Erzurum, 1959"
+        },
+        {
+          "time": "27:36",
+          "title": "Tam kesit"
+        }
+      ]
+    },
+    {
+      "id": "kira-neden-dusmuyor",
+      "number": 1,
+      "title": "Bu Kadar Ev Varken Kira Neden Düşmüyor?",
+      "date": "29 Kasım 2026",
+      "duration": "24:40",
+      "youtube_url": "https://www.youtube.com/watch?v=w8x5MwEgsqI",
+      "summary": "Türkiye'de konut sayısı hane sayısından 4 milyon fazla olmasına rağmen kira neden maaşı geçti? Evin bir yuvadan servet kasasına dönüşümünün 150 yıllık hikâyesi.",
+      "thesis": "Konut krizi, konut politikasının başarısızlığı değil; evi sosyal devletin yerine koyan 'varlığa dayalı refah' politikasının sonucudur. Çoğunluğun birikimi evin fiyatına bağlandığı için, hükümetler fiyatı düşürmek yerine krediyle talebi büyütür.",
+      "chapters": [
+        {
+          "time": "0:00",
+          "title": "Yetmiş yıllık kapı"
+        },
+        {
+          "time": "3:02",
+          "title": "Dört durak"
+        },
+        {
+          "time": "6:18",
+          "title": "Devletin iki yüzü"
+        },
+        {
+          "time": "9:26",
+          "title": "Toprağın rantı, şehrin sahibi"
+        },
+        {
+          "time": "12:58",
+          "title": "Tapu, sosyal devletin yerine geçti"
+        },
+        {
+          "time": "15:34",
+          "title": "Ya mesele sadece ev yapmaksa?"
+        },
+        {
+          "time": "18:39",
+          "title": "Çıkış yolları ve dört senaryo"
+        },
+        {
+          "time": "22:47",
+          "title": "Tam kesit"
+        }
+      ]
+    }
+  ],
+  "references": [
+    {
+      "type": "kitap",
+      "title": "How Not to Network a Nation: The Uneasy History of the Soviet Internet",
+      "creator": "Benjamin Peters",
+      "year": "2016",
+      "note": "OGAS projesinin, Viktor Gluşkov'un ve Sovyet kurumlar arası bürokratik rekabetin temel tarihsel kaynağı.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "kitap",
+      "title": "The Use of Knowledge in Society",
+      "creator": "Friedrich A. Hayek",
+      "year": "1945",
+      "note": "Karşı kesit bölümündeki temel itiraz: dağınık yerel bilginin merkezde toplanamayacağı ve fiyatın keşif rolü.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "kitap",
+      "title": "Cybernetic Revolutionaries: Technology and Politics in Allende's Chile",
+      "creator": "Eden Medina",
+      "year": "2011",
+      "note": "Şili'deki Cybersyn projesi, Stafford Beer'in tasarımı ve 1972 nakliyeci grevi dönemindeki telex ağı.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "kitap",
+      "title": "Makine Düşünebilir mi ve Nasıl Düşünebilir?",
+      "creator": "Cahit Arf",
+      "year": "1959",
+      "note": "Atatürk Üniversitesi (Erzurum) halk konferansı; Türkiye'de yapay zekâ üzerine bilinen ilk kamusal metin.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Viktor Gluşkov",
+      "creator": "Matematikçi & Sibernetikçi",
+      "year": "1923–1982",
+      "note": "Kiev Sibernetik Enstitüsü başkanı, OGAS projesinin ve 'Sibertonya' ekibinin mimarı.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Anatoli Kitov",
+      "creator": "Mühendis Albay",
+      "year": "1920–2005",
+      "note": "1959'da Kruşçev'e ülke çapında bilgisayar ağı ve askeri bilgisayar merkezlerinin sivil kullanımını öneren isim.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Leonid Kantoroviç",
+      "creator": "Matematikçi & İktisatçı (Nobel)",
+      "year": "1912–1986",
+      "note": "1939'da Leningrad'da kıt kaynakların verimli dağıtımı için doğrusal programlama matematiğini geliştirdi.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Oskar Lange",
+      "creator": "Polonyalı İktisatçı",
+      "year": "1904–1965",
+      "note": "Sosyalist hesap tartışmasında planlamanın çözülebilir bir denklem sistemi olduğunu savunan temel isim.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Stafford Beer",
+      "creator": "İngiliz Sibernetikçi",
+      "year": "1926–2002",
+      "note": "Salvador Allende döneminde Şili'deki Cybersyn hareket odası ve yönetim ağının tasarımcısı.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Vladimir Vapnik",
+      "creator": "Matematikçi & Bilgisayar Bilimcisi",
+      "year": "1936–",
+      "note": "Moskova Denetim Bilimleri Enstitüsü'nde modern makine öğrenmesinin kuramsal temellerini atan araştırmacı.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "medya",
+      "title": "Atomic Heart",
+      "creator": "Mundfish (Video Oyunu)",
+      "year": "2023",
+      "note": "Sovyetler Birliği'nin fabrikalarını ve robotlarını 'Kollektiv' adlı tek bir ağdan yönettiği alternatif tarih kurgusu.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "medya",
+      "title": "Tetris",
+      "creator": "Aleksey Pajitnov (Video Oyunu)",
+      "year": "1984",
+      "note": "Moskova Bilimler Akademisi hesap merkezinde yazılan ve ağ olmadığı için disketlerle elden ele yayılan oyun.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "arsiv",
+      "title": "Viktor Gluşkov — Sovyet Belgesel Ses Kaydı (06:16)",
+      "creator": "Arşiv Kaydı",
+      "year": "1970'ler",
+      "note": "Videonun 6. dakikasında kullanılan gerçek arşiv ses kaydı.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "arsiv",
+      "title": "Amazon — Depo ve Lojistik Tanıtım Kaydı (18:44)",
+      "creator": "Amazon",
+      "year": "Resmî Kayıt",
+      "note": "Merkezi planlama yazılımı ve çalışan ölçümüne dair video kesiti.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": "https://www.youtube.com/watch?v=-l8gTvuXVkw"
+    },
+    {
+      "type": "arsiv",
+      "title": "ABD Senatosu HELP Komitesi — Amazon Depo Güvenliği Raporu",
+      "creator": "U.S. Senate",
+      "year": "2024",
+      "note": "Depo içi hız baskısı ve sektör ortalamasının %30 üzerindeki yaralanma oranları.",
+      "episodes": [
+        "sovyet-interneti"
+      ],
+      "url": ""
+    },
+    {
+      "type": "kitap",
+      "title": "Konut Sorunu (Zur Wohnungsfrage)",
+      "creator": "Friedrich Engels",
+      "year": "1872",
+      "note": "Haussmann yöntemi: kentsel dönüşümün sorunu çözmeyip mekânsal olarak başka bir mahalleye taşıması.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "kitap",
+      "title": "Sermaye Fazlası, Kentleşme ve Mülksüzleştirerek Birikim",
+      "creator": "David Harvey",
+      "year": "Kuram",
+      "note": "Sermayenin sanayide yer bulamadığında yapılı çevreye ve gayrimenkule akması ('sünger' metaforu).",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "kitap",
+      "title": "Rant Açığı (Rent Gap) Kuramı",
+      "creator": "Neil Smith",
+      "year": "1979",
+      "note": "Bir arsanın mevcut getirisi ile en kârlı kullanım potansiyeli arasındaki farkın soylulaştırmayı tetiklemesi.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Maricarmen Abascal",
+      "creator": "Madrid, İspanya",
+      "year": "1956–2026",
+      "note": "70 yıldır yaşadığı daireden binayı alan şirket tarafından tahliye edilmesiyle İspanya'da siyasi krizi tetikleyen vaka.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Georges-Eugène Haussmann",
+      "creator": "Paris Valisi",
+      "year": "1809–1891",
+      "note": "Paris'i geniş bulvarlarla yeniden kuran ve Engels'in 'Haussmann yöntemi' kavramına adını veren planlamacı.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "isim",
+      "title": "Margaret Thatcher",
+      "creator": "Birleşik Krallık Başbakanı",
+      "year": "1925–2013",
+      "note": "1980'de belediye konutlarının indirimli satışı ('Right to Buy') ile konutu sosyal güvenceden varlığa çeviren dönem.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "arsiv",
+      "title": "BM Konut Hakkı Özel Raportörü — Konutun Finansallaşması Raporu",
+      "creator": "Birleşmiş Milletler",
+      "year": "2017",
+      "note": "Dünyadaki konutların 163 trilyon dolarlık toplam değere ulaşarak toplumsal işlevini yitirmesi.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "arsiv",
+      "title": "Kira Sınırı Meta-Analizi (112 Araştırma) & Austin Konut Verileri",
+      "creator": "Karşı Kesit Verileri",
+      "year": "2021–2025",
+      "note": "İmar gevşetmesiyle arz artışının ve kira sınırlarının kısa/uzun vadeli sonuçları.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "arsiv",
+      "title": "TÜİK, TCMB ve TOKİ Konut & Kira İstatistikleri",
+      "creator": "Kamu Verileri",
+      "year": "2014–2026",
+      "note": "31 milyon konut / 27 milyon hane farkı, kredili satış oranının düşüşü ve Sulukule dönüşüm verileri.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": ""
+    },
+    {
+      "type": "arsiv",
+      "title": "Müzikler: Lost Time, Dark Times, Man Down (CC BY 4.0)",
+      "creator": "Kevin MacLeod (incompetech.com)",
+      "year": "CC BY 4.0",
+      "note": "Creative Commons: By Attribution 4.0 License kapsamında kullanılmıştır.",
+      "episodes": [
+        "kira-neden-dusmuyor"
+      ],
+      "url": "http://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}
