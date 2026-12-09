@@ -132,12 +132,19 @@
   }
 
   function refKarti(r, aktifBolum) {
-    var zamanlar = r.bolumler.map(function (b) {
-      var ep = bolum(b.id);
+    var sira = [], gruplar = {};
+    r.bolumler.forEach(function (b) {
+      if (!gruplar[b.id]) { gruplar[b.id] = []; sira.push(b.id); }
+      if (b.t && gruplar[b.id].indexOf(b.t) === -1) gruplar[b.id].push(b.t);
+    });
+    var zamanlar = sira.map(function (id) {
+      var ep = bolum(id);
       if (!ep) return "";
       var s = "";
       if (!aktifBolum) s += '<a class="etiket" data-ic href="./?bolum=' + esc(ep.id) + '" title="Bölüm dosyasını aç">' + esc(ep.baslik) + "</a>";
-      s += '<a class="etiket zaman" ' + DIS + ' href="' + esc(ytLink(ep, b.t)) + '" title="' + esc(ep.baslik) + " · videoda " + esc(b.t) + '">' + esc(b.t) + "</a>";
+      gruplar[id].sort(function (a, b) { return saniye(a) - saniye(b); }).forEach(function (t) {
+        s += '<a class="etiket zaman" ' + DIS + ' href="' + esc(ytLink(ep, t)) + '" title="' + esc(ep.baslik) + " · videoda " + esc(t) + '">' + esc(t) + "</a>";
+      });
       return s;
     }).join("");
     var baslik = r.link ? '<a href="' + esc(r.link) + '" ' + DIS + ">" + esc(r.baslik) + "</a>" : esc(r.baslik);
@@ -189,10 +196,12 @@
     h += '<div class="iki-sutun"><div>';
 
     h += '<section class="blok" id="tam-kesit"><div class="tam-kesit">' +
-      '<p class="ust-etiket">Tam kesit</p><dl>' +
-      '<div class="katman"><dt>Yüzey</dt><dd>' + esc(k.yuzey) + "</dd></div>" +
-      '<div class="katman k2"><dt>Kurum</dt><dd>' + esc(k.kurum) + "</dd></div>" +
-      '<div class="katman k3"><dt>Altyapı</dt><dd>' + esc(k.altyapi) + "</dd></div></dl>" +
+      '<p class="ust-etiket">' + (k.yuzey ? "Tam kesit" : "Ana tez") + "</p>" +
+      (k.tez ? '<p class="tez-cumle">' + esc(k.tez) + "</p>" : "") +
+      (k.yuzey ? "<dl>" +
+        '<div class="katman"><dt>Yüzey</dt><dd>' + esc(k.yuzey) + "</dd></div>" +
+        '<div class="katman k2"><dt>Kurum</dt><dd>' + esc(k.kurum) + "</dd></div>" +
+        '<div class="katman k3"><dt>Altyapı</dt><dd>' + esc(k.altyapi) + "</dd></div></dl>" : "") +
       '<p class="cevap">' + esc(k.cevap) + "</p>" +
       '<p class="acik-soru">Açık soru: ' + esc(k.soru) + "</p></div></section>";
 
@@ -218,7 +227,7 @@
       grup.sort(function (a, b) {
         var ta = a.bolumler.filter(function (x) { return x.id === ep.id; })[0].t;
         var tb = b.bolumler.filter(function (x) { return x.id === ep.id; })[0].t;
-        return saniye(ta) - saniye(tb);
+        return (ta ? saniye(ta) : 1e9) - (tb ? saniye(tb) : 1e9);
       });
       h += '<div class="ref-grup"><h3>' + esc(kat.ad) + " · " + grup.length + '</h3><ul class="refler">' +
         grup.map(function (r) {

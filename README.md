@@ -7,7 +7,7 @@ Saf HTML + CSS + JavaScript; dış kütüphane, yazı tipi servisi ya da izleme 
 ## Dosyalar
 - `index.html`, `style.css`, `app.js`: Site. İki görünüm: **Bölüm Dosyaları** (ana sayfa ve `?bolum=<id>`) ve **Referans Dizini** (`?dizin`).
 - `data.json`: Tek kaynak. Bütün bölümler (özet, Tam Kesit, itiraz, zaman damgaları, tam kaynakça) ve bütün referanslar (kategori, künye, açıklama, geçtiği bölüm ve saniye).
-- `sovyet-interneti/`, `kira-neden-dusmuyor/`: YouTube açıklamaları için kısa link yönlendirmeleri.
+- `sovyet-interneti/`, `kira-neden-dusmuyor/`, `cyberpunk-teknofeodalizm/`, `yeni-yalta/`: YouTube açıklamaları için kısa link yönlendirmeleri.
 - `yeni_bolum_ekle.py`: Yeni bölüm ekleme aracı.
 
 ## Yeni bölüm eklemek

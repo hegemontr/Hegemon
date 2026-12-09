@@ -919,6 +919,460 @@
     ],
     "dipnot": "Diğer görüntüler: Pexels ve Pixabay lisanslı stok videolar; Wikimedia Commons ve arşivlerden kamu malı ve CC0 görseller. Animasyon, harita ve grafikler Hegemon'un kendi üretimidir."
    }
+  },
+  {
+   "id": "cyberpunk-teknofeodalizm",
+   "no": 3,
+   "baslik": "Cyberpunk 2077 Gerçek mi? Feodalizm Yeni Dünya Düzeni",
+   "tarih": "2026-11-23",
+   "sure": "27:28",
+   "youtube": "LWdyYBm5nIY",
+   "ozet": "Cyberpunk 2077'nin Night City'sinde hayatta kalma lisansınız bile şirketin sunucusuna bağlı. 2026'da dört Amerikan teknoloji devi, büyük ölçüde yapay zekâ ve bulut altyapısına 750 milyar dolara varan para ayırıyor. Popüler tekno-feodalizm teorisine göre bu tablo kapitalizmi öldürüp bizi devletsiz bir Orta Çağ'a sürüklüyor. Bölüm teoriyi hakkını vererek dinliyor, sonra kâr ile rant ayrımına, ortak aklın çitlenmesine, devletlere, borca ve Türkiye'deki kuryelere bakarak altını kazıyor. Orta Çağ derebeyleri yatırım için borçlanmazdı; bugünün dijital devleri neden tarihin en büyük borçlanma yarışında?",
+   "kesit": {
+    "yuzey": "Derebeyi gibi görünen dev platformlar.",
+    "kurum": "Onları koruyan, yönlendiren ve gerektiğinde dizginleyen devletler.",
+    "altyapi": "Borçla dökülen beton, birkaç yılda eskiyen çipler ve durmayan bir yarış. Faturanın bir kısmı da çepere, bize kesiliyor.",
+    "cevap": "Tekno-feodalizm bir hayalet değil; merkezdeki tekelci kapitalizmin Türkiye gibi ülkelere ihraç ettiği yerel yüzüdür.",
+    "soru": "Türkiye bu tabloda haraç mı ödeyecek, kaldıraç mı kuracak?"
+   },
+   "itiraz": {
+    "baslik": "Karşı kesit: iki itiraz",
+    "metin": "Birincisi altyapı balonları: Carlota Perez'in gösterdiği gibi demiryolları, elektrik şebekeleri ve fiber kablolar da kârsız görünen yatırım dalgalarıyla kuruldu ve geride kalıcı bir verimlilik sıçraması bıraktı. İkincisi ucuz açık modeller: Türkiye kendi altyapısını bunlara bağlayabilirse yapay zekâ çeper için haraç değil kaldıraç olur. Bölümün vardığı yer: Teknoloji sonucu önceden mühürlenmiş bir kader değil; asıl kavga, o zekânın altyapısını hangi devletin, hangi sermaye bloğunun ve hangi kuralların yöneteceği."
+   },
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Night City'de sıradan bir akşam"
+    },
+    {
+     "t": "2:11",
+     "baslik": "Katman 1 · Yüzey: Kâr mı, rant mı?"
+    },
+    {
+     "t": "4:55",
+     "baslik": "Katman 2 · Kurum: Ortak aklın çitlenmesi"
+    },
+    {
+     "t": "10:36",
+     "baslik": "Katman 2 · Kurum: Devletler ölmedi"
+    },
+    {
+     "t": "15:12",
+     "baslik": "Katman 3 · Altyapı: Derebeyleri neden borçlanıyor?"
+    },
+    {
+     "t": "19:15",
+     "baslik": "Türkiye kesiti: Merkezde kapitalizm, çeperde derebeylik"
+    },
+    {
+     "t": "22:39",
+     "baslik": "Karşı kesit: Genel zekâ mı, yapay kıtlık mı?"
+    },
+    {
+     "t": "24:32",
+     "baslik": "Tam kesit ve kapanış"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "0:57",
+     "metin": "Dört teknoloji devi, 750 milyar dolar: dakikada yaklaşık 1,4 milyon dolar."
+    },
+    {
+     "t": "2:24",
+     "metin": "Varoufakis'in sesi: \"Bir tür tekno-feodalizm.\""
+    },
+    {
+     "t": "2:35",
+     "metin": "Kâr ile rant arasındaki fark: köprü başında geçiş ücreti."
+    },
+    {
+     "t": "3:42",
+     "metin": "Margrethe Vestager: Apple'ın yüzde 30 komisyonu."
+    },
+    {
+     "t": "4:45",
+     "metin": "George W. Bush, 2008: ucuz para ve bulut sermayesi."
+    },
+    {
+     "t": "6:29",
+     "metin": "Çitleme Yasaları'ndan ortak aklın çitlenmesine."
+    },
+    {
+     "t": "8:14",
+     "metin": "Navier–Stokes tartışması: bilim insanlarının düşüncesi hammadde mi?"
+    },
+    {
+     "t": "9:36",
+     "metin": "Braverman ve beyaz yakanın vasıfsızlaştırılması."
+    },
+    {
+     "t": "11:46",
+     "metin": "Trump: veri merkezleri için olağanüstü hal kararnameleri."
+    },
+    {
+     "t": "12:10",
+     "metin": "Sam Altman Senato'da: lisans kurumu önerisi."
+    },
+    {
+     "t": "13:20",
+     "metin": "Çin'in açık modelleri: trafiği Çin, parayı Amerika kazanıyor."
+    },
+    {
+     "t": "16:34",
+     "metin": "370,7 milyar dolarlık tahvil: derebeyleri neden borçlanıyor?"
+    },
+    {
+     "t": "19:26",
+     "metin": "Wallerstein: merkezde kapitalizm, çeperde derebeylik."
+    },
+    {
+     "t": "21:45",
+     "metin": "Kuryeler, komisyonlar ve dijital hizmet vergisi."
+    },
+    {
+     "t": "23:02",
+     "metin": "Karşı kesit: Carlota Perez ve altyapı balonları."
+    },
+    {
+     "t": "25:07",
+     "metin": "Marx, \"Makineler Üzerine Fragman\": genel zekâ."
+    }
+   ],
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "kaynaklar",
+      "baslik": "Kaynak notları",
+      "not": "Videodaki olgusal iddiaların kaynakları, anlatı sırasıyla.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "*Cyberpunk 2077*",
+         "Platformonomics (Tem. 2026: 735–750 mr $ kılavuz); NYT (&gt;720 mr $); Bloomberg Businessweek",
+         "Platformonomics Q2 2026; CryptoBriefing/KuCoin (~170 mr $); Vanguard (2023: 154 mr $); Channel Dive; tech-insider",
+         "R. Brenner, \"siyasal birikim\" (*The Brenner Debate*, 1985)",
+         "BnF; La Vie des idées",
+         "RevenueCat; Paddle",
+         "Varoufakis 2023",
+         "Marx, *Kapital* I, 24. bölüm",
+         "J. Boyle, *Law and Contemporary Problems* 66 (2003)",
+         "AFS Law; Goodwin; NBC; Bloomberg Law; Authors Guild",
+         "openai.com/index/navier-stokes-solution; arXiv 2609.35719; Quanta",
+         "Quanta; Buckmaster açıklaması (cims.nyu.edu/~tristanb/statement.pdf); unite.ai; Wikipedia \"Navier–Stokes priority controversy\"",
+         "openai.com; popularai.org; paddo.dev; HN alıntısı",
+         "aiweekly.co; nacionale; ai-tldr.dev (Scientific American aktarımı)",
+         "whitehouse.gov; Federal Register",
+         "Senato Yargı Alt Komitesi tutanağı, 16.05.2023",
+         "*Cyberpunk 2077*",
+         "Epoch AI (29.05.2026)",
+         "OpenRouter, \"The Token State of Play\" (22.09.2026)",
+         "Epoch AI (06.10.2026); Rhodium",
+         "Carnegie; Chuang; The Diplomat",
+         "NLR",
+         "*Kapital* III, 5. ve 6. kısım",
+         "Reuters/LSEG; Finimize",
+         "Amazon Q3 2026 bülteni; Benzinga; Economic News Brasil",
+         "Alphabet 10-Q (SEC); money365",
+         "Carson Group; NYT/CNBC aktarımı",
+         "<a href=\"https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm\">https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm</a> · <a href=\"https://kapital01.blogspot.com/2014/01/besinci-kesim-normal-bir-isgunu-icin.html\">https://kapital01.blogspot.com/2014/01/besinci-kesim-normal-bir-isgunu-icin.html</a> · <a href=\"https://archive.org/details/karlmarxkapitalcilt1solyay.1.baski\">https://archive.org/details/karlmarxkapitalcilt1solyay.1.baski</a>",
+         "Fortune (15.04.2026); Blockworks",
+         "Wallerstein (2004)",
+         "DonanımHaber; Karar; Medyascope; bne IntelliNews",
+         "Türkiye Gazetesi; bianet; Sabah",
+         "BloombergHT; Forbes TR",
+         "TGRT Haber",
+         "Resmî Gazete 25.12.2025; BloombergHT; bianet; USTR",
+         "Epoch AI",
+         "MEW 42, s. 602. Almanca: \"Die Entwicklung des capital fixe zeigt an, bis zu welchem Grade das allgemeine gesellschaftliche Wissen, knowledge, zur unmittelbaren Produktivkraft geworden ist…\". Kaynaklar: (1) Rosa-Luxemburg-Stiftung, \"General Intellect\" (bayern.rosalux.de/publikation/id/52589/general-intellect): cümle + \"(MEW 42, 602)\", MEGA II.1.2, 582f; (2) G. Raunig, \"Einige Fragmente über Maschinen\" (grundrisse.net/grundrisse17/17gerald_raunig.htm): cümle + dipnot \"Marx, Grundrisse, MEW 42, 602\". Ek: de.wikipedia \"Maschinenfragment\" aynı cümle. Türkçe çeviri Hegemon'un (künye \"çeviri: Hegemon\")",
+         "DiEM25 YouTube rkJKXQfgtSc (CC BY), 28.11.2022",
+         "EC Audiovisual Service I-253931, 04.03.2024 (CC BY 4.0)",
+         "georgewbush-whitehouse.archives.gov, ulusa sesleniş 24.09.2008 (kamu malı)",
+         "The White House YouTube X5gMiDnYEds, 21.01.2025 (kamu malı); govinfo DCPD-202500157",
+         "ABD Senatosu Yargı Komitesi ISVP kaydı judiciary051623, 16.05.2023 (kamu malı)",
+         "DiEM25 YouTube aotKmC3FHn4 (CC BY), 28.01.2025",
+         "EC Audiovisual Service I-253496, AP genel kurulu 26.02.2024 (CC BY 4.0)"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gercek-ses",
+      "baslik": "Gerçek ses kayıtları",
+      "not": "Zaman damgası videodaki yerini gösterir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "2:24 Yanis Varoufakis (DiEM25, CC BY)",
+         "3:42 Margrethe Vestager (© European Union, 2024, CC BY 4.0)",
+         "4:45 George W. Bush (Beyaz Saray, kamu malı)",
+         "11:46 Donald Trump (Beyaz Saray, kamu malı)",
+         "12:10 Sam Altman (ABD Senatosu Yargı Komitesi, kamu malı)",
+         "23:58 Yanis Varoufakis (DiEM25, CC BY)",
+         "26:38 Nicolas Schmit (© European Union, 2024, CC BY 4.0)"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "oyun-film",
+      "baslik": "Oyun ve film",
+      "not": "Alıntı ve eleştiri amacıyla, kısa ve sessiz.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Cyberpunk 2077 görüntüleri © CD PROJEKT S.A.; CD PROJEKT RED resmî videoları ve yorumsuz oynanış kayıtları, CD PROJEKT RED Fan Content Guidelines çerçevesinde, sessiz kullanılmıştır. Oynanış kayıtları: True Game Cinema (youtu.be/_HTG_ARSsvw), Atmospheric Game Walks (youtu.be/KCPmWkCt7a0, CC BY), Ambient Gaming Scenes (youtu.be/vgpA340gHaY, CC BY).",
+         "Film kareleri ve kısa sessiz kesitler (alıntı/eleştiri amacıyla): Robin Hood (2010, Universal Pictures), The Last Duel (2021, 20th Century Studios), Elysium (2013, Sony Pictures), Blade Runner (1982, Warner Bros.), Metropolis (1927, UFA). Kamu malı: Robin Hood (1922, Douglas Fairbanks Pictures; archive.org)."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "muzik",
+      "baslik": "Müzik",
+      "not": "CC BY 4.0.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "\"Almost New\" – Kevin MacLeod (incompetech.com) · CC BY 4.0 · <a href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Immersed\" – Kevin MacLeod (incompetech.com) · CC BY 4.0 · <a href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Over Under\" – Kevin MacLeod (incompetech.com) · CC BY 4.0 · <a href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Pensif\" – Kevin MacLeod (incompetech.com) · CC BY 4.0 · <a href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Piece for Disaffected Piano Two\" – Kevin MacLeod (incompetech.com) · CC BY 4.0 · <a href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</a>",
+         "\"String Impromptu Number 1\" – Kevin MacLeod (incompetech.com) · CC BY 4.0 · <a href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Wounded\" – Kevin MacLeod (incompetech.com) · CC BY 4.0 · <a href=\"https://creativecommons.org/licenses/by/4.0/\">https://creativecommons.org/licenses/by/4.0/</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görsel ve ses atıfları",
+      "not": "",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Images George Rex from London, England · CC BY-SA 2.0 (SA: değiştirmeden+atıf) · <a href=\"https://commons.wikimedia.org/wiki/File:Bank_of_England_Threadneedle_St._(12565194585\">https://commons.wikimedia.org/wiki/File:Bank_of_England_Threadneedle_St._(12565194585</a>).jpg",
+         "peakfocus.agency · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg\">https://commons.wikimedia.org/wiki/File:The_dome_of_the_United_States_Capitol_building.jpg</a>",
+         "Olaf Kosinsky · CC BY-SA 3.0 de (SA: değiştirmeden+atıf) · <a href=\"https://commons.wikimedia.org/wiki/File:2019-04-13_Yanis_Varoufakis_by_Olaf_Kosinsky-0462.jpg\">https://commons.wikimedia.org/wiki/File:2019-04-13_Yanis_Varoufakis_by_Olaf_Kosinsky-0462.jpg</a>",
+         "Chatham House (Flickr) · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Evgeny_Morozov,_Author,_To_Save_Everything,_Click_Here_(8568053409\">https://commons.wikimedia.org/wiki/File:Evgeny_Morozov,_Author,_To_Save_Everything,_Click_Here_(8568053409</a>).jpg",
+         "DiEM25 · Yanis Varoufakis · CC BY (YouTube) · <a href=\"https://www.youtube.com/watch?v=rkJKXQfgtSc\">https://www.youtube.com/watch?v=rkJKXQfgtSc</a>",
+         "Avrupa Komisyonu AV Servisi · M. Vestager · CC BY 4.0 (© European Union, 2024) · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-253931\">https://audiovisual.ec.europa.eu/en/media/video/I-253931</a>",
+         "DiEM25 · Yanis Varoufakis · CC BY (YouTube) · <a href=\"https://www.youtube.com/watch?v=aotKmC3FHn4\">https://www.youtube.com/watch?v=aotKmC3FHn4</a>",
+         "Avrupa Komisyonu AV Servisi · N. Schmit (AP genel kurulu) · CC BY 4.0 (© European Union, 2024) · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-253496\">https://audiovisual.ec.europa.eu/en/media/video/I-253496</a>",
+         "Ambient Gaming Scenes · CC BY (YouTube) · <a href=\"https://www.youtube.com/watch?v=vgpA340gHaY\">https://www.youtube.com/watch?v=vgpA340gHaY</a>",
+         "Atmospheric Game Walks · Cyberpunk 2077 City Center Rainy Neon Walk · CC BY (YouTube) · <a href=\"https://www.youtube.com/watch?v=KCPmWkCt7a0\">https://www.youtube.com/watch?v=KCPmWkCt7a0</a>",
+         "Diğer görüntüler: Pixabay ve Pexels içerik lisansı; ABD hükümeti (NASA, DVIDS, ORNL/DOE, NARA, Beyaz Saray, Senato) kamu malı; Wikimedia Commons kamu malı; Freesound CC0 ortam sesleri."
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": ""
+   }
+  },
+  {
+   "id": "yeni-yalta",
+   "no": 2,
+   "baslik": "Trump, Şi ve Putin Aynı Masada: Yeni Bir Yalta mı?",
+   "tarih": "2026-11-17",
+   "sure": "9:46",
+   "youtube": "bMoBmUYZuFs",
+   "ozet": "9 Şubat 1945, Yalta: Üç adam sekiz gün boyunca Almanya'nın, Polonya'nın, Uzak Doğu'nun ve Birleşmiş Milletler'in geleceğini konuştu; kaderi konuşulan ülkelerin hiçbiri masada değildi. Seksen bir yıl sonra Amerika, Rusya ve Çin liderleri Şenjen'de ilk kez üçlü bir masaya oturuyor. Bölüm Yalta efsanesini sahadaki güç üzerinden yeniden okuyor, üç liderin elindeki kozları ve masanın dışında bekleyenleri ele alıyor: Ukrayna, Polonya ve Baltıklar, Japonya, Tayvan, Güney Kore ve İran. Video 18–19 Kasım 2026 Şenjen görüşmesinden önce hazırlandı; görüşmenin sonuçlarını içermiyor.",
+   "kesit": {
+    "tez": "Masa gücü yaratmaz; sahada zaten var olan gücü tescil eder.",
+    "cevap": "Yalta'dan kastımız haritaya yeni sınırlar çizmekse, Şenjen yeni bir Yalta değil. Ama büyük güçlerin kurallar yerine pazarlıkla, küçük ülkelerin adına konuştuğu bir zihniyetse, Şenjen bu zihniyetin bugüne kadarki en net fotoğrafı: eskinin ölüp yeninin doğamadığı bir fetret döneminin fotoğrafı.",
+    "soru": "Asıl soru, masada kimin oturduğu değil; masada kimin olmadığıdır."
+   },
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Giriş – Üç sandalye"
+    },
+    {
+     "t": "1:31",
+     "baslik": "Yalta efsanesi: Masa gücü yaratmaz"
+    },
+    {
+     "t": "3:31",
+     "baslik": "Yorgun devler, yeni ev sahibi"
+    },
+    {
+     "t": "6:03",
+     "baslik": "Menüdekiler"
+    },
+    {
+     "t": "7:57",
+     "baslik": "Sonuç: Fetret döneminin fotoğrafı"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "1:06",
+     "metin": "Universal Newsreels, Şubat 1945: Yalta görüntüleri."
+    },
+    {
+     "t": "1:19",
+     "metin": "\"Masada değilseniz, menüdesinizdir.\""
+    },
+    {
+     "t": "2:07",
+     "metin": "Kurtarılmış Avrupa Bildirgesi ve Polonya'nın seçimleri."
+    },
+    {
+     "t": "2:20",
+     "metin": "Tukidides: Güçlü olan yapabildiğini yapar."
+    },
+    {
+     "t": "2:34",
+     "metin": "8 Şubat: Roosevelt ile Stalin'in Asya pazarlığı."
+    },
+    {
+     "t": "3:11",
+     "metin": "Kore'yi bölen çizgi ve bir National Geographic haritası."
+    },
+    {
+     "t": "4:15",
+     "metin": "Medinski: \"Yeni ve modern bir Yalta ve Potsdam.\""
+    },
+    {
+     "t": "5:27",
+     "metin": "Silahlaştırılmış karşılıklı bağımlılık ve nadir toprak elementleri."
+    },
+    {
+     "t": "6:52",
+     "metin": "New START'ın sonu: bağlayıcı sınır yok."
+    },
+    {
+     "t": "7:22",
+     "metin": "Kapının dışındakiler: Kiev, Varşova, Tokyo, Taipei."
+    },
+    {
+     "t": "8:42",
+     "metin": "Gramsci: \"Eskinin ölmekte olması ve yeninin doğamaması.\""
+    }
+   ],
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "kaynaklar",
+      "baslik": "Kaynakça",
+      "not": "Videonun açıklamasındaki kaynakça.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "FRUS, Conferences at Malta and Yalta, 1945",
+         "Plokhy, Yalta: The Price of Peace (2010)",
+         "Harbutt, Yalta 1945 (2010)",
+         "Tukidides, Peloponez Savaşı, V. kitap",
+         "Rusk, As I Saw It (1990)",
+         "FRUS 1945 c.VI",
+         "NPR/OPB 04.11.2026",
+         "AFP/Al-Monitor 27.08.2026",
+         "SCMP (Kasım 2026)",
+         "Kyiv Post (WSJ aktarımı)",
+         "Novosti.rs",
+         "OSN (11.11.2026)",
+         "Gaydar Enstitüsü, Outcomes of Russia's Foreign Trade in 2025 (Mart 2026)",
+         "The Moscow Times (Bloomberg aktarımı)",
+         "IEA, Rare Earth Elements raporu",
+         "S&amp;P Global 09.11.2026",
+         "Farrell ve Newman, Weaponized Interdependence, International Security 44(1), 2019",
+         "Al Jazeera 06.11.2026",
+         "Reuters (Cyprus Mail, ThePrint)",
+         "Arms Control Association (Mart 2026)",
+         "Euromaidan Press",
+         "Gramsci, Hapishane Defterleri, Defter 3, §34"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "ses",
+      "baslik": "Arşiv sesleri ve efektler",
+      "not": "",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Arşiv sesleri (nat sound): Universal Newsreels 15.02.1945 (açılış ve kapanış; kapanış kesiti film 02:10,8–02:21,8, spiker sesi, Türkçe altyazı), 29.03.1945, 08.07.1946 ve 28.06.1945 (Harry S. Truman), kamu malı; Kremlin saati çanları 2025, kremlin.ru (CC BY 4.0). Yabancı konuşmalar Türkçe alt yazılıdır.",
+         "Efektler: Doitashimashite (Public domain, Wikimedia Commons); Smial (CC0, Wikimedia Commons); hugh (Public domain, Wikimedia Commons); natalie (Public domain, Wikimedia Commons)"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görsel ve video atıfları",
+      "not": "Lisans gereği.",
+      "gruplar": [
+       {
+        "baslik": "CC BY",
+        "ogeler": [
+         "Vyacheslav Argenberg (CC BY 4.0): Patio of the Livadia Palace, Crimea",
+         "Andreas Bunen (CC BY 3.0): Shenzhen Skyline At Night",
+         "kremlin.ru (CC BY 4.0): Vladimir Putin and Xi Jinping (2025); Xi Jinping and Vladimir Putin walking; Vladimir Medinsky 2025-05-08 (cropped); President Vladimir Putin during a tele; Xi Jinping and Vladimir Putin at the p; Kremlin Clock chimes in 2025",
+         "Don O'Brien (CC BY 2.0): Meeting Russians at the 38th Parallel; American-russian-soldiers-north-korea",
+         "Fumikas Sagisavas (CC BY 4.0): Heavy rain in Shenzhen",
+         "Vincent Everts (CC BY 3.0): World's Largest Charging Square in She",
+         "Leon Perskie (CC BY 2.0): FDR 1944 Color Portrait",
+         "Юрий Д.К. (CC BY 4.0): Kremlin Senate; Moscow Kremlin in overcast day",
+         "Fred Romero (CC BY 2.0): Bruxelles - Commission Européenne Berl",
+         "Jonathan Fielding (CC BY 3.0): Container Ship Dashcam Around The Worl",
+         "Nesnad (CC BY 4.0): Taipei 101 - 2013 12 9",
+         "State Emergency Service of Ukraine (CC BY 4.0): Kyiv after shelling on 26 June 2022 (0",
+         "Christian Andersen (CC BY 3.0): Hamburg (Timelapse-Test)",
+         "Jakub Hałun (CC BY 4.0): Shore of the East River with Headquart"
+        ]
+       },
+       {
+        "baslik": "Lisans ve kamu malı",
+        "ogeler": [
+         "Lisans metinleri: creativecommons.org/licenses/by/2.0 · /by/3.0 · /by/4.0 (dosyalar Wikimedia Commons'ta adıyla bulunur).",
+         "Kamu malı / CC0 materyal: U.S. Army Signal Corps / National Archives (111-ADC-3276, 111-ADC-3249), Universal Newsreels (15.02.1945, 21.02.1945, 29.03.1945, 14.05.1945, 28.06.1945, 08.07.1946; archive.org), United News (Şubat 1945; NARA), The White House, U.S. Navy, U.S. Air Force, U.S. Department of Energy, U.S. Department of Defense, NASA, LBJ Library, NARA, Imperial War Museum / War Office (kamu malı), Royal Ontario Museum büstü, Jan Bułhak, Maciej Świerczyński, Department of State (BM Şartı), Stoljaroff, Noclip, Tremaster, Peggy Greb (USDA), Bernard Spragg (CC0), Simon Jowett (CC0), Daderot (CC0), Олександра О (CC0), Ukrayna Devlet Başkanlığı (CC0), John Kees (Keijo 1937)."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "muzik",
+      "baslik": "Müzik",
+      "not": "CC BY 4.0.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "\"Man Down\" – Music by Kevin MacLeod (incompetech.com), Licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/)",
+         "\"Lost Time\" – Music by Kevin MacLeod (incompetech.com), Licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/)",
+         "\"SCP-x6x (Hopes)\" – Music by Kevin MacLeod (incompetech.com), Licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/)",
+         "\"Disquiet\" – Music by Kevin MacLeod (incompetech.com), Licensed under CC BY 4.0 (creativecommons.org/licenses/by/4.0/)"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Notlar",
+      "not": "",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Haritalar: Natural Earth (kamu malı), world-atlas. Fontlar: Bebas Neue, Inter, Source Serif 4, IBM Plex Mono (SIL Open Font License).",
+         "Haritalar ve \"üç sandalye\" çizimi temsilidir. Alıntılar: Zelenski ve Gramsci birebir; Medinski, Steinmeier aktarımı, Çin Dışişleri ve Tukidides özettir. Gazete manşetleri kendi dizgimizle yeniden kurulmuştur."
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Bu video 18–19 Kasım 2026 Şenjen görüşmesinden önce hazırlandı; görüşmenin sonuçlarını içermiyor."
+   }
   }
  ],
  "referanslar": [
@@ -1123,11 +1577,15 @@
    "kat": "kitap",
    "baslik": "Labor and Monopoly Capital",
    "alt": "Harry Braverman · Monthly Review Press, 1974",
-   "aciklama": "İşçinin bilgisinin işçiden yönetime geçirilmesi.",
+   "aciklama": "İşçinin bilgisinin işçiden yönetime geçirilmesi. Cyberpunk bölümünde: yapay zekâ ve beyaz yakanın vasıfsızlaştırılması.",
    "bolumler": [
     {
      "id": "sovyet-interneti",
      "t": "18:58"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "9:36"
     }
    ],
    "id": "r016"
@@ -1668,11 +2126,15 @@
    "kat": "isim",
    "baslik": "Şi Cinping",
    "alt": "Çin Devlet Başkanı",
-   "aciklama": "\"Ev oturmak içindir, spekülasyon için değil.\"",
+   "aciklama": "\"Ev oturmak içindir, spekülasyon için değil.\" Yalta bölümünde: Şenjen'in ev sahibi.",
    "bolumler": [
     {
      "id": "kira-neden-dusmuyor",
      "t": "19:57"
+    },
+    {
+     "id": "yeni-yalta",
+     "t": "0:28"
     }
    ],
    "id": "r056"
@@ -2779,6 +3241,1020 @@
    ],
    "etiket": "Veri",
    "id": "r131"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Yalta: The Price of Peace",
+   "alt": "Serhii Plokhy · 2010",
+   "aciklama": "Yalta efsanesine itiraz: Masada çizilen harita, orduların sahada çoktan çizdiği haritaydı.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "1:42"
+    }
+   ],
+   "id": "r132"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Yalta 1945: Europe and America at the Crossroads",
+   "alt": "Fraser J. Harbutt · 2010",
+   "aciklama": "Yalta'nın tarihsel okuması.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "1:42"
+    }
+   ],
+   "id": "r133"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Peloponez Savaşı, V. kitap",
+   "alt": "Tukidides",
+   "aciklama": "\"Güçlü olan yapabildiğini yapar; zayıf olan da katlanmak zorunda olduğuna katlanır.\"",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "2:20"
+    }
+   ],
+   "id": "r134"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "As I Saw It",
+   "alt": "Dean Rusk · 1990",
+   "aciklama": "Kore'yi 38. paralelden bölen gece: ellerindeki tek kaynak bir National Geographic haritası.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "3:11"
+    }
+   ],
+   "id": "r135"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Weaponized Interdependence",
+   "alt": "Henry Farrell, Abraham Newman · International Security 44(1), 2019",
+   "aciklama": "Küresel ağın düğüm noktasını tutan, o ağı bir silaha çevirebilir.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "5:27"
+    }
+   ],
+   "id": "r136"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Hapishane Defterleri, Defter 3, §34",
+   "alt": "Antonio Gramsci",
+   "aciklama": "\"Kriz, tam da eskinin ölmekte olması ve yeninin doğamamasından ibarettir.\"",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "8:42"
+    }
+   ],
+   "id": "r137"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Techno-féodalisme",
+   "alt": "Cédric Durand · 2020",
+   "aciklama": "Tekno-feodalizm kavramının ilk kapsamlı kullanımı.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "2:13"
+    }
+   ],
+   "id": "r138"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Technofeudalism: What Killed Capitalism",
+   "alt": "Yanis Varoufakis · 2023",
+   "aciklama": "Bulut sermayesi ve 2008 sonrası ucuz paranın yarattığı yeni düzen; bölümün sınadığı tez.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "2:20"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "5:38"
+    }
+   ],
+   "id": "r139"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Critique of Techno-Feudal Reason",
+   "alt": "Evgeny Morozov · New Left Review 133/134, 2022",
+   "aciklama": "Bölümün altyapı katmanındaki itiraz: \"Kapitalizm öldü\" demek kapitalizmi aklamaktır.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "15:03"
+    }
+   ],
+   "id": "r140"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Kapital, I. cilt",
+   "alt": "Karl Marx · 1867",
+   "aciklama": "İlkel birikim ve çitlemeler; yatırım yapmayan kapitalistin rakibi tarafından ezilmesi.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "6:38"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "17:37"
+    }
+   ],
+   "link": "https://www.marxists.org/archive/marx/works/1867-c1/ch10.htm",
+   "id": "r141"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Kapital, III. cilt",
+   "alt": "Karl Marx · 1894",
+   "aciklama": "Rant ve faiz getiren sermaye, artı-değerin paylaşılma biçimleri olarak.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "15:34"
+    }
+   ],
+   "id": "r142"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Grundrisse · \"Makineler Üzerine Fragman\"",
+   "alt": "Karl Marx · 1858 (MEW 42, s. 602)",
+   "aciklama": "\"Sabit sermayenin gelişimi, genel toplumsal bilginin ne ölçüde doğrudan üretici güce dönüştüğünü gösterir.\" Çeviri: Hegemon.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "25:07"
+    }
+   ],
+   "id": "r143"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Second Enclosure Movement",
+   "alt": "James Boyle · Law and Contemporary Problems 66, 2003",
+   "aciklama": "İkinci bir çitleme hareketi: ortak aklın çitlenmesi.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "6:50"
+    }
+   ],
+   "id": "r144"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "World-Systems Analysis",
+   "alt": "Immanuel Wallerstein · 2004",
+   "aciklama": "Merkezde ileri rekabet, çeperde sert sömürü ve rant: aynı madalyonun iki yüzü.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "19:26"
+    }
+   ],
+   "id": "r145"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Franklin D. Roosevelt",
+   "alt": "ABD Başkanı (1933–1945)",
+   "aciklama": "Yalta'da ortadaki adam; ağır hastaydı, iki ay sonra öldü.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "0:36"
+    }
+   ],
+   "id": "r146"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Winston Churchill",
+   "alt": "Birleşik Krallık Başbakanı",
+   "aciklama": "Savaş faturası artık Washington'dan ödenen bir imparatorluğun başında.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "0:48"
+    }
+   ],
+   "id": "r147"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Josef Stalin",
+   "alt": "SSCB lideri",
+   "aciklama": "1945'te ev sahibi koltuğunda; misafirlerini ayağına getirdi.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "0:53"
+    }
+   ],
+   "id": "r148"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Dean Rusk",
+   "alt": "ABD'li subay, sonra Dışişleri Bakanı",
+   "aciklama": "Kore'yi 38. paralelden bölen iki genç subaydan biri.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "3:11"
+    }
+   ],
+   "id": "r149"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Donald Trump",
+   "alt": "ABD Başkanı",
+   "aciklama": "Şenjen'de İran'dan çıkış ve yeni bir nükleer anlaşma arıyor; Cyberpunk bölümünde veri merkezleri için olağanüstü hal kararnameleri.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "3:32"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "11:46"
+    }
+   ],
+   "id": "r150"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Vladimir Putin",
+   "alt": "Rusya Devlet Başkanı",
+   "aciklama": "Üçlü görüşme fikrinin sahibi; Çin'e bağımlı bir ortak olarak masada.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "3:57"
+    }
+   ],
+   "id": "r151"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Vladimir Medinski",
+   "alt": "Rusya'nın baş müzakerecisi",
+   "aciklama": "\"Avrupa'da yeni ve modern bir Yalta ve Potsdam.\"",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "4:15"
+    }
+   ],
+   "id": "r152"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Frank-Walter Steinmeier",
+   "alt": "Almanya Cumhurbaşkanı",
+   "aciklama": "Şi'nin Ukrayna savaşını bir Avrupa meselesi saydığını aktardı.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "6:04"
+    }
+   ],
+   "id": "r153"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Volodimir Zelenski",
+   "alt": "Ukrayna Devlet Başkanı",
+   "aciklama": "\"Bunun 'Yalta 2, 3, 4' olmasını gerçekten istemiyorum.\"",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "7:22"
+    }
+   ],
+   "id": "r154"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Antonio Gramsci",
+   "alt": "İtalyan düşünür (1891–1937)",
+   "aciklama": "Fetret dönemi: eskinin ölmesi, yeninin doğamaması.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "8:42"
+    }
+   ],
+   "id": "r155"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Yanis Varoufakis",
+   "alt": "Yunanistan'ın eski maliye bakanı",
+   "aciklama": "Tekno-feodalizm kavramını dünyaya yayan isim; 2:24 ve 23:58'de sesi.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "2:24"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "23:58"
+    }
+   ],
+   "id": "r156"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Cédric Durand",
+   "alt": "Fransız iktisatçı",
+   "aciklama": "Kavramı 2020'de ilk kapsamlı kullanan.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "2:13"
+    }
+   ],
+   "id": "r157"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Evgeny Morozov",
+   "alt": "Teknoloji eleştirmeni",
+   "aciklama": "Tekno-feodalizm tezine en sert itiraz.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "15:03"
+    }
+   ],
+   "id": "r158"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Karl Marx",
+   "alt": "(1818–1883)",
+   "aciklama": "Kâr ve rant, ilkel birikim, organik bileşim ve genel zekâ.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "6:38"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "25:07"
+    }
+   ],
+   "id": "r159"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Harry Braverman",
+   "alt": "Amerikalı yazar (1920–1976)",
+   "aciklama": "Zanaatkârın bilgisinin makineye aktarılması.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "9:36"
+    }
+   ],
+   "id": "r160"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Charles Tilly",
+   "alt": "Tarihçi, sosyolog",
+   "aciklama": "İlk devletler, kendi yarattıkları tehlikeye karşı koruma satan örgütlü haraççılara benzer.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "11:06"
+    }
+   ],
+   "id": "r161"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Immanuel Wallerstein",
+   "alt": "Tarihsel sosyolog (1930–2019)",
+   "aciklama": "Dünya-sistemi: merkez, yarı-çevre, çevre.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "19:26"
+    }
+   ],
+   "id": "r162"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Carlota Perez",
+   "alt": "İktisatçı",
+   "aciklama": "Teknolojik devrimler ve finansal balonlar: karşı kesitin ilk itirazı.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "23:02"
+    }
+   ],
+   "id": "r163"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Michael Burry",
+   "alt": "Yatırımcı",
+   "aciklama": "Yapay zekâ çiplerinin 2–3 yılda ekonomik ömrünü doldurduğu eleştirisi.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "18:14"
+    }
+   ],
+   "id": "r164"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Sam Altman",
+   "alt": "OpenAI CEO'su",
+   "aciklama": "ABD Senatosu'nda yapay zekâ için lisans kurumu önerisi, 16.05.2023.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "12:10"
+    }
+   ],
+   "id": "r165"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Margrethe Vestager",
+   "alt": "AB Rekabet Komiseri",
+   "aciklama": "Apple'ın yüzde 30 komisyonu üzerine.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "3:42"
+    }
+   ],
+   "id": "r166"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Tristan Buckmaster, Levent Alpöge",
+   "alt": "Matematikçiler",
+   "aciklama": "Navier–Stokes duyurusundan 12 saat önce benzer sonuçları yayımladılar.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "8:33"
+    }
+   ],
+   "id": "r167"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Cyberpunk 2077",
+   "alt": "CD PROJEKT RED, 2020 (oyun)",
+   "aciklama": "Night City, Trauma Team, Soulkiller ve Mikoshi, Arasaka ile Militech, Pacifica, City Center ve Badlands: bölümün bütün katmanlarındaki karşılaştırma. CD PROJEKT RED Fan Content Guidelines çerçevesinde.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "0:00"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "6:04"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "18:26"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "19:59"
+    }
+   ],
+   "id": "r168"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Robin Hood",
+   "alt": "Ridley Scott · Universal Pictures, 2010",
+   "aciklama": "Feodal düzen görüntüleri; kısa ve sessiz kare.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=3f3toYy63KA",
+   "id": "r169"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Robin Hood",
+   "alt": "Douglas Fairbanks Pictures, 1922 (kamu malı)",
+   "aciklama": "Şato ve ziyafet sahneleri.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm"
+    }
+   ],
+   "link": "https://archive.org/details/robin-hood-1922_202310",
+   "id": "r170"
+  },
+  {
+   "kat": "medya",
+   "baslik": "The Last Duel",
+   "alt": "Ridley Scott · 20th Century Studios, 2021",
+   "aciklama": "Şato karesi.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm"
+    }
+   ],
+   "id": "r171"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Elysium",
+   "alt": "Neill Blomkamp · Sony Pictures, 2013",
+   "aciklama": "Yörüngedeki habitat ve dünya: merkez ve çeper.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=oIBtePb-dGY",
+   "id": "r172"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Blade Runner",
+   "alt": "Ridley Scott · Warner Bros., 1982",
+   "aciklama": "Şehir karesi: high tech, low life.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm"
+    }
+   ],
+   "id": "r173"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Metropolis",
+   "alt": "Fritz Lang · UFA, 1927",
+   "aciklama": "Vardiya değişimi: makine ve emek.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm"
+    }
+   ],
+   "link": "https://archive.org/details/metropolis-1927-4-k-u-rnemls-bwry",
+   "id": "r174"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Universal Newsreels arşiv kayıtları",
+   "alt": "15.02.1945 · 29.03.1945 · 08.07.1946 · kamu malı · gerçek ses",
+   "aciklama": "Yalta haberi, Kızıl Ordu'nun ilerleyişi ve Crossroads nükleer denemesi.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "1:06"
+    },
+    {
+     "id": "yeni-yalta",
+     "t": "1:49"
+    },
+    {
+     "id": "yeni-yalta",
+     "t": "7:13"
+    }
+   ],
+   "link": "https://archive.org/details/1945-02-15_Big_Three_Confer",
+   "etiket": "Ses",
+   "id": "r175"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Universal Newsreels · San Francisco Konferansı",
+   "alt": "28.06.1945 · kamu malı · gerçek ses",
+   "aciklama": "\"Bu yeni barış yapısı, sağlam temellerimizin üzerinde yükseliyor.\"",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "9:02"
+    }
+   ],
+   "link": "https://archive.org/details/1945-06-28_San_Francisco_Parley_Ends",
+   "etiket": "Ses",
+   "id": "r176"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kremlin saati çanları",
+   "alt": "kremlin.ru, 2025 · CC BY 4.0",
+   "aciklama": "Arşiv sesi.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Kremlin_Clock_chimes_in_2025.webm",
+   "etiket": "Ses",
+   "id": "r177"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "FRUS: Conferences at Malta and Yalta, 1945",
+   "alt": "ABD Dışişleri Bakanlığı belgeleri",
+   "aciklama": "Yalta görüşmelerinin birincil kaynağı.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "2:34"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r178"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kurtarılmış Avrupa Bildirgesi",
+   "alt": "Yalta, Şubat 1945",
+   "aciklama": "Halkların hükümetlerini serbest seçimlerle kurma vaadi; Polonya'da seçimler hiç serbest olmadı.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "2:07"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r179"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kore'nin 38. paralelden bölünmesi",
+   "alt": "Ağustos 1945",
+   "aciklama": "İki genç Amerikan subayı tek gecede yarımadayı böldü.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "3:05"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r180"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Rusya'nın dış ticareti 2025",
+   "alt": "Gaydar Enstitüsü, Mart 2026; Bloomberg aktarımı",
+   "aciklama": "Rusya'nın ithalatının %36'sı Çin'den; yaptırımlı teknolojinin %90'ı Çin üzerinden; Rusya, Çin ihracatının %3'ünü bile tutmuyor.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "4:37"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r181"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Nadir toprak elementleri",
+   "alt": "IEA raporu; S&P Global, 09.11.2026",
+   "aciklama": "2024'te rafine nadir toprak elementlerinin %91'i, kalıcı mıknatısların %94'ü Çin'de; Nisan 2025 ihracat kontrolleri, askının 10.01.2027'ye uzatılması.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "5:13"
+    },
+    {
+     "id": "yeni-yalta",
+     "t": "5:34"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r182"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "New START'ın sona ermesi",
+   "alt": "05.02.2026 · Arms Control Association",
+   "aciklama": "Yetmişlerin başından beri ilk kez iki büyük nükleer cephanelik bağlayıcı sınırsız.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "6:52"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r183"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Yanis Varoufakis · DiEM25 kayıtları",
+   "alt": "28.11.2022 ve 28.01.2025 · CC BY · gerçek ses",
+   "aciklama": "\"Bir tür tekno-feodalizm\" ve DeepSeek üzerine.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "2:24"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "23:58"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=rkJKXQfgtSc",
+   "etiket": "Ses",
+   "id": "r184"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Margrethe Vestager · Avrupa Komisyonu",
+   "alt": "04.03.2024 · © European Union · CC BY 4.0 · gerçek ses",
+   "aciklama": "Apple'ın müzik yayını kararı.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "3:42"
+    }
+   ],
+   "link": "https://audiovisual.ec.europa.eu/en/media/video/I-253931",
+   "etiket": "Ses",
+   "id": "r185"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "George W. Bush · ulusa sesleniş",
+   "alt": "24.09.2008 · kamu malı · gerçek ses",
+   "aciklama": "2008 krizi ve kurtarma.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "4:45"
+    }
+   ],
+   "etiket": "Ses",
+   "id": "r186"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Donald Trump · Beyaz Saray",
+   "alt": "21.01.2025 · kamu malı · gerçek ses",
+   "aciklama": "Veri merkezleri için olağanüstü hal kararnameleri.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "11:46"
+    }
+   ],
+   "etiket": "Ses",
+   "id": "r187"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Sam Altman · ABD Senatosu Yargı Alt Komitesi",
+   "alt": "16.05.2023 · kamu malı · gerçek ses",
+   "aciklama": "Yapay zekâya lisans veren bir kurum önerisi.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "12:10"
+    }
+   ],
+   "etiket": "Ses",
+   "id": "r188"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Nicolas Schmit · Avrupa Parlamentosu genel kurulu",
+   "alt": "26.02.2024 · © European Union · CC BY 4.0 · gerçek ses",
+   "aciklama": "Çalışma hayatında algoritmik yönetime dair ilk kapsamlı kurallar: AB platform çalışması direktifi.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "26:38"
+    }
+   ],
+   "link": "https://audiovisual.ec.europa.eu/en/media/video/I-253496",
+   "etiket": "Ses",
+   "id": "r189"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Büyük teknoloji şirketlerinin 2026 yatırımı",
+   "alt": "Platformonomics; NYT; Bloomberg Businessweek",
+   "aciklama": "Amazon, Alphabet, Microsoft ve Meta: 750 milyar dolara varan yatırım; 2. çeyrekte ~172, 3. çeyrekte 200 milyar doların üzerinde.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "0:57"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "16:12"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r190"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Teknoloji devlerinin tahvil borçlanması",
+   "alt": "LSEG, 04.11.2026; Amazon ve Alphabet bilançoları",
+   "aciklama": "370,7 milyar dolar tahvil; Amazon'un serbest nakit akışı −42,4 milyar dolar.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "16:26"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r191"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Yazarlar–Anthropic davası",
+   "alt": "ABD federal mahkemesi, 2025",
+   "aciklama": "Korsan kitap arşivi adil kullanım sayılmadı (1,5 milyar dolarlık uzlaşma); satın alınan kitaplarla eğitim sayıldı.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "7:31"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r192"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Navier–Stokes duyurusu ve öncelik tartışması",
+   "alt": "OpenAI, Eylül 2026; Quanta",
+   "aciklama": "Yaklaşık 10.000 yapay zekâ ajanı, 88 saat; Buckmaster ve Alpöge'nin 12 saat önceki sonuçları.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "8:14"
+    }
+   ],
+   "link": "https://openai.com/index/navier-stokes-solution",
+   "etiket": "Olay",
+   "id": "r193"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Açık ve kapalı modeller",
+   "alt": "Epoch AI, 29.05.2026 ve 06.10.2026",
+   "aciklama": "En iyi açık modeller kapalılardan ~4 ay geride; Çin'in 6 büyük şirketinin geliri OpenAI ve Anthropic'in onda biri.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "13:02"
+    },
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "14:04"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r194"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "The Token State of Play",
+   "alt": "OpenRouter, 22.09.2026",
+   "aciklama": "Çin modelleri bir haftada token'ların %69'unu çekti.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "13:20"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r195"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Çitleme Yasaları",
+   "alt": "18. yüzyıl İngiltere",
+   "aciklama": "Ortak meraların özel mülke dönüşmesi; bölümde ortak aklın çitlenmesinin tarihsel karşılığı.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "6:29"
+    }
+   ],
+   "etiket": "Yasa",
+   "id": "r196"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kevin MacLeod · \"Man Down\", \"Lost Time\", \"SCP-x6x (Hopes)\", \"Disquiet\"",
+   "alt": "incompetech.com · CC BY 4.0",
+   "aciklama": "Yalta bölümünün müzikleri.",
+   "bolumler": [
+    {
+     "id": "yeni-yalta",
+     "t": "0:00"
+    }
+   ],
+   "link": "https://creativecommons.org/licenses/by/4.0/",
+   "etiket": "Müzik",
+   "id": "r197"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kevin MacLeod · \"Almost New\", \"Immersed\", \"Over Under\", \"Pensif\", \"Piece for Disaffected Piano Two\", \"String Impromptu Number 1\", \"Wounded\"",
+   "alt": "incompetech.com · CC BY 4.0",
+   "aciklama": "Cyberpunk bölümünün müzikleri.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "0:00"
+    }
+   ],
+   "link": "https://creativecommons.org/licenses/by/4.0/",
+   "etiket": "Müzik",
+   "id": "r198"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Yemek platformları ve kuryeler",
+   "alt": "Uber–Yemeksepeti/Trendyol Go, 2025",
+   "aciklama": "Çantadaki logo yerli, zincirin ucu Berlin'de ve San Francisco'da; risk kuryede, denetim algoritmada.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "20:33"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r199"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Ticaret Bakanlığı komisyon düzenlemesi",
+   "alt": "Nisan 2026",
+   "aciklama": "Yemek platformları komisyon, reklam, kampanya ve kurye bedellerini ayrı göstermek zorunda; sektör %30–40'a varan kesintilerden söz ediyor.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "21:25"
+    }
+   ],
+   "etiket": "Yasa",
+   "id": "r200"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Dijital hizmet vergisi",
+   "alt": "Resmî Gazete 25.12.2025; USTR",
+   "aciklama": "2020'den beri %7,5; bu yıl %5, gelecek yıl %2,5. Merkezle çeper arasında haracın payı da pazarlık konusu.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "21:45"
+    }
+   ],
+   "etiket": "Yasa",
+   "id": "r201"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Yarı-çevrede bulut kirası",
+   "alt": "Bölümün Türkiye kesiti",
+   "aciklama": "Geliri Türk lirası, bulut ve yapay zekâ kirası dolar: tekno-feodalizmin yerel yüzü.",
+   "bolumler": [
+    {
+     "id": "cyberpunk-teknofeodalizm",
+     "t": "22:05"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r202"
   }
  ]
 }

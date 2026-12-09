@@ -138,6 +138,7 @@ main:focus { outline: none; }
 .katman.k3 dt::before { background: var(--k3); width: 44%; }
 .katman dd { margin: 0; font: 400 18px/1.55 var(--serif); }
 @media (max-width: 560px) { .katman { grid-template-columns: 1fr; gap: 4px; } }
+.tez-cumle { margin: 0 0 4px; font: italic 700 24px/1.35 var(--serif); }
 .cevap { margin: 18px 0 0; padding: 18px 0 0; border-top: 2px solid var(--murekkep); font: 700 21px/1.45 var(--serif); }
 .acik-soru { margin: 14px 0 0; font: italic 18px/1.5 var(--serif); color: var(--soluk); }
 
