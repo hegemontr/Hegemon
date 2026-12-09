@@ -1,382 +1,2784 @@
 {
-  "channel": {
-    "name": "HEGEMON",
-    "tagline": "Yüzeyin altındaki kaynaklar, isimler, kitaplar ve arşiv kayıtları.",
-    "youtube": "https://www.youtube.com/@Hegemontr"
+ "kanal": {
+  "ad": "HEGEMON",
+  "youtube": "https://www.youtube.com/@Hegemontr",
+  "slogan": "Bölüm dosyaları ve referans dizini",
+  "aciklama": "Her bölümün özeti, tezi, zaman damgaları ve videoda geçen bütün kaynaklar. Bir kayda tıklayın, videoda o saniyeye gidin."
+ },
+ "kategoriler": [
+  {
+   "id": "kitap",
+   "ad": "Kitap & Makale"
   },
-  "episodes": [
+  {
+   "id": "isim",
+   "ad": "İsimler"
+  },
+  {
+   "id": "medya",
+   "ad": "Film & Oyun"
+  },
+  {
+   "id": "arsiv",
+   "ad": "Arşiv, Ses & Veri"
+  },
+  {
+   "id": "turkiye",
+   "ad": "Türkiye Kesiti"
+  }
+ ],
+ "bolumler": [
+  {
+   "id": "sovyet-interneti",
+   "no": 5,
+   "baslik": "ABD'yi Korkutan Sovyet İnterneti",
+   "tarih": "2026-12-06",
+   "sure": "29:21",
+   "youtube": "ZYlfQljVaXA",
+   "ozet": "Ekim 1962'de Beyaz Saray, bütün Sovyet ekonomisini tek bir bilgisayar ağından yönetmeyi hedefleyen projeden korkuyordu. O ağ, OGAS, hiçbir zaman kurulamadı. Hazır açıklama teknolojik geri kalmışlıktır; bu bölüm düğümü makinede değil, makineye girecek rakamda arıyor: Gücünü söyleyen fabrikanın hedefi yükseliyordu, doğru rakam onu bilen müdürün kozuydu. Kiev'den Santiago'ya, Amazon depolarından 1959 Erzurum'una, saklı bilgiyi almanın üç yolu izleniyor: para, göz ve söz.",
+   "kesit": {
+    "yuzey": "Kurulamayan bir ağ ve hazır bir açıklama: geri kalmış bir teknoloji.",
+    "kurum": "Elindeki rakamı koz gibi tutan bakanlıklar. Ağ, sahibinin biçimini aldı: yan yana duran, birbirine kapalı adalar.",
+    "altyapi": "Saklı bilgi. Rakamı verenin doğruyu söylemek için motivasyonu zayıftı; hedefi koyanın elindeki üç yol da yarımdı.",
+    "cevap": "Bilgisayar bir ekonominin hesabını büyük ölçüde yapabilir; dev şirketler bugün bunu her gün yapıyor. Planlayıp planlayamayacağını ise makinenin gücünden çok, doğru rakamı hangi yolla aldığı belirleyecek.",
+    "soru": "Karara ortak olan insanlar makineye doğruyu söyler mi; yoksa Hayek haklı mı, bilginin bir bölümü hiçbir zaman bir ağa sığmaz mı?"
+   },
+   "itiraz": {
+    "baslik": "En güçlü itiraz: Hayek (1945)",
+    "metin": "Ekonomiyi yürüten bilginin büyük bölümü zamanın ve yerin özel koşullarına dağılmıştır; ustanın elinde, esnafın aklındadır ve istatistiğe giremez. Fiyat bu dağınık bilgiyi kimseye sormadan özetler. Bölümün vardığı yer: Tezi sınayacak büyüklükte bir deney yok. Sovyetler'de ağ hiç tam kurulamadı, Şili'nin deneyi iki yıl sürdü, Yugoslavya'da işçi konseyleri vardı ama merkezî plan yoktu. Tez doğrulanmadı; açık kaldı."
+   },
+   "bolumler": [
     {
-      "id": "sovyet-interneti",
-      "number": 2,
-      "title": "ABD'yi Korkutan Sovyet İnterneti",
-      "date": "6 Aralık 2026",
-      "duration": "29:21",
-      "youtube_url": "https://www.youtube.com/watch?v=ZYlfQljVaXA",
-      "summary": "Uzaya ilk uyduyu ve ilk insanı gönderen ülke, bütün ekonomiyi yönetecek OGAS bilgisayar ağını neden kuramadı? Kiev'den Santiago'ya, Amazon depolarından 1959 Erzurum'a uzanan planlama ve bilgi analizi.",
-      "thesis": "Düğüm makinede değil, makineye girecek rakamdaydı. Bir ekonomiyi makineyle planlamanın iki yarısı vardır: hesap yapmak ve hesap vermek. Saklı bilgiyi almanın üç yolu — para, göz ve söz — bugün yapay zekâ çağında da aynı soruyu önümüze koyuyor.",
-      "chapters": [
-        {
-          "time": "0:00",
-          "title": "Beyaz Saray'ı korkutan makine"
-        },
-        {
-          "time": "3:40",
-          "title": "Sibertonya"
-        },
-        {
-          "time": "6:50",
-          "title": "Kümesteki bilgisayar"
-        },
-        {
-          "time": "9:30",
-          "title": "Ağ, sahibinin biçimini alır"
-        },
-        {
-          "time": "11:51",
-          "title": "Düşünen değil, yöneten makine"
-        },
-        {
-          "time": "14:14",
-          "title": "Bir rakamın yolculuğu"
-        },
-        {
-          "time": "18:09",
-          "title": "Planın yeni adresi"
-        },
-        {
-          "time": "21:29",
-          "title": "Ya sorun bilginin kendisindeyse?"
-        },
-        {
-          "time": "24:48",
-          "title": "Erzurum, 1959"
-        },
-        {
-          "time": "27:36",
-          "title": "Tam kesit"
-        }
-      ]
+     "t": "0:00",
+     "baslik": "Beyaz Saray'ı korkutan makine"
     },
     {
-      "id": "kira-neden-dusmuyor",
-      "number": 1,
-      "title": "Bu Kadar Ev Varken Kira Neden Düşmüyor?",
-      "date": "29 Kasım 2026",
-      "duration": "24:40",
-      "youtube_url": "https://www.youtube.com/watch?v=w8x5MwEgsqI",
-      "summary": "Türkiye'de konut sayısı hane sayısından 4 milyon fazla olmasına rağmen kira neden maaşı geçti? Evin bir yuvadan servet kasasına dönüşümünün 150 yıllık hikâyesi.",
-      "thesis": "Konut krizi, konut politikasının başarısızlığı değil; evi sosyal devletin yerine koyan 'varlığa dayalı refah' politikasının sonucudur. Çoğunluğun birikimi evin fiyatına bağlandığı için, hükümetler fiyatı düşürmek yerine krediyle talebi büyütür.",
-      "chapters": [
-        {
-          "time": "0:00",
-          "title": "Yetmiş yıllık kapı"
-        },
-        {
-          "time": "3:02",
-          "title": "Dört durak"
-        },
-        {
-          "time": "6:18",
-          "title": "Devletin iki yüzü"
-        },
-        {
-          "time": "9:26",
-          "title": "Toprağın rantı, şehrin sahibi"
-        },
-        {
-          "time": "12:58",
-          "title": "Tapu, sosyal devletin yerine geçti"
-        },
-        {
-          "time": "15:34",
-          "title": "Ya mesele sadece ev yapmaksa?"
-        },
-        {
-          "time": "18:39",
-          "title": "Çıkış yolları ve dört senaryo"
-        },
-        {
-          "time": "22:47",
-          "title": "Tam kesit"
-        }
-      ]
+     "t": "3:40",
+     "baslik": "Sibertonya"
+    },
+    {
+     "t": "6:50",
+     "baslik": "Kümesteki bilgisayar"
+    },
+    {
+     "t": "9:30",
+     "baslik": "Ağ, sahibinin biçimini alır"
+    },
+    {
+     "t": "11:51",
+     "baslik": "Düşünen değil, yöneten makine"
+    },
+    {
+     "t": "14:14",
+     "baslik": "Bir rakamın yolculuğu"
+    },
+    {
+     "t": "18:09",
+     "baslik": "Planın yeni adresi"
+    },
+    {
+     "t": "21:29",
+     "baslik": "Ya sorun bilginin kendisindeyse?"
+    },
+    {
+     "t": "24:48",
+     "baslik": "Erzurum, 1959"
+    },
+    {
+     "t": "27:36",
+     "baslik": "Tam kesit"
     }
-  ],
-  "references": [
+   ],
+   "anlar": [
     {
-      "type": "kitap",
-      "title": "How Not to Network a Nation: The Uneasy History of the Soviet Internet",
-      "creator": "Benjamin Peters",
-      "year": "2016",
-      "note": "OGAS projesinin, Viktor Gluşkov'un ve Sovyet kurumlar arası bürokratik rekabetin temel tarihsel kaynağı.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "0:00",
+     "metin": "Arthur Schlesinger'in Robert Kennedy'ye notu: Sovyetler 1970'e kadar sanayiyi kendi kendine öğrenen bilgisayarlarla yönetebilir."
     },
     {
-      "type": "kitap",
-      "title": "The Use of Knowledge in Society",
-      "creator": "Friedrich A. Hayek",
-      "year": "1945",
-      "note": "Karşı kesit bölümündeki temel itiraz: dağınık yerel bilginin merkezde toplanamayacağı ve fiyatın keşif rolü.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "1:12",
+     "metin": "Saklı bilgiyi almanın üç yolu: para, göz ve söz."
     },
     {
-      "type": "kitap",
-      "title": "Cybernetic Revolutionaries: Technology and Politics in Allende's Chile",
-      "creator": "Eden Medina",
-      "year": "2011",
-      "note": "Şili'deki Cybersyn projesi, Stafford Beer'in tasarımı ve 1972 nakliyeci grevi dönemindeki telex ağı.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "4:05",
+     "metin": "Albay Anatoli Kitov'un Kruşçev'e mektubu, 7 Ocak 1959."
     },
     {
-      "type": "kitap",
-      "title": "Makine Düşünebilir mi ve Nasıl Düşünebilir?",
-      "creator": "Cahit Arf",
-      "year": "1959",
-      "note": "Atatürk Üniversitesi (Erzurum) halk konferansı; Türkiye'de yapay zekâ üzerine bilinen ilk kamusal metin.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "6:16",
+     "metin": "Viktor Gluşkov'un sesi: Sovyet belgesel kaydı."
     },
     {
-      "type": "isim",
-      "title": "Viktor Gluşkov",
-      "creator": "Matematikçi & Sibernetikçi",
-      "year": "1923–1982",
-      "note": "Kiev Sibernetik Enstitüsü başkanı, OGAS projesinin ve 'Sibertonya' ekibinin mimarı.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "6:46",
+     "metin": "Politbüro toplantısı ve Garbuzov'un tavuk kümesi."
     },
     {
-      "type": "isim",
-      "title": "Anatoli Kitov",
-      "creator": "Mühendis Albay",
-      "year": "1920–2005",
-      "note": "1959'da Kruşçev'e ülke çapında bilgisayar ağı ve askeri bilgisayar merkezlerinin sivil kullanımını öneren isim.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "9:24",
+     "metin": "Peters'ın tersliği: kapitalistler işbirliği yapan sosyalistler gibi, sosyalistler rekabet eden kapitalistler gibi davrandı."
     },
     {
-      "type": "isim",
-      "title": "Leonid Kantoroviç",
-      "creator": "Matematikçi & İktisatçı (Nobel)",
-      "year": "1912–1986",
-      "note": "1939'da Leningrad'da kıt kaynakların verimli dağıtımı için doğrusal programlama matematiğini geliştirdi.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "10:25",
+     "metin": "Şili, 1971: Stafford Beer ve Cybersyn'in harekât odası."
     },
     {
-      "type": "isim",
-      "title": "Oskar Lange",
-      "creator": "Polonyalı İktisatçı",
-      "year": "1904–1965",
-      "note": "Sosyalist hesap tartışmasında planlamanın çözülebilir bir denklem sistemi olduğunu savunan temel isim.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "15:05",
+     "metin": "Campbell yasası: Karar için kullanılan sayı, ölçtüğü şeyi bozar."
     },
     {
-      "type": "isim",
-      "title": "Stafford Beer",
-      "creator": "İngiliz Sibernetikçi",
-      "year": "1926–2002",
-      "note": "Salvador Allende döneminde Şili'deki Cybersyn hareket odası ve yönetim ağının tasarımcısı.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "16:13",
+     "metin": "Lenin (1918) ve Troçki (1932): hesap ve denetim."
     },
     {
-      "type": "isim",
-      "title": "Vladimir Vapnik",
-      "creator": "Matematikçi & Bilgisayar Bilimcisi",
-      "year": "1936–",
-      "note": "Moskova Denetim Bilimleri Enstitüsü'nde modern makine öğrenmesinin kuramsal temellerini atan araştırmacı.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "18:44",
+     "metin": "Amazon'un kendi depo tanıtım kaydı."
     },
     {
-      "type": "medya",
-      "title": "Atomic Heart",
-      "creator": "Mundfish (Video Oyunu)",
-      "year": "2023",
-      "note": "Sovyetler Birliği'nin fabrikalarını ve robotlarını 'Kollektiv' adlı tek bir ağdan yönettiği alternatif tarih kurgusu.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "19:48",
+     "metin": "Lucas Aerospace, 1976: Çalışanlara sorulduğunda 150 kadar yeni ürün."
     },
     {
-      "type": "medya",
-      "title": "Tetris",
-      "creator": "Aleksey Pajitnov (Video Oyunu)",
-      "year": "1984",
-      "note": "Moskova Bilimler Akademisi hesap merkezinde yazılan ve ağ olmadığı için disketlerle elden ele yayılan oyun.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "21:59",
+     "metin": "Hayek'in sesi: Free To Choose söyleşisi."
     },
     {
-      "type": "arsiv",
-      "title": "Viktor Gluşkov — Sovyet Belgesel Ses Kaydı (06:16)",
-      "creator": "Arşiv Kaydı",
-      "year": "1970'ler",
-      "note": "Videonun 6. dakikasında kullanılan gerçek arşiv ses kaydı.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
+     "t": "24:55",
+     "metin": "Cahit Arf, Erzurum 1959: \"Makine düşünebilir mi ve nasıl düşünebilir?\""
     },
     {
-      "type": "arsiv",
-      "title": "Amazon — Depo ve Lojistik Tanıtım Kaydı (18:44)",
-      "creator": "Amazon",
-      "year": "Resmî Kayıt",
-      "note": "Merkezi planlama yazılımı ve çalışan ölçümüne dair video kesiti.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": "https://www.youtube.com/watch?v=-l8gTvuXVkw"
-    },
-    {
-      "type": "arsiv",
-      "title": "ABD Senatosu HELP Komitesi — Amazon Depo Güvenliği Raporu",
-      "creator": "U.S. Senate",
-      "year": "2024",
-      "note": "Depo içi hız baskısı ve sektör ortalamasının %30 üzerindeki yaralanma oranları.",
-      "episodes": [
-        "sovyet-interneti"
-      ],
-      "url": ""
-    },
-    {
-      "type": "kitap",
-      "title": "Konut Sorunu (Zur Wohnungsfrage)",
-      "creator": "Friedrich Engels",
-      "year": "1872",
-      "note": "Haussmann yöntemi: kentsel dönüşümün sorunu çözmeyip mekânsal olarak başka bir mahalleye taşıması.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "kitap",
-      "title": "Sermaye Fazlası, Kentleşme ve Mülksüzleştirerek Birikim",
-      "creator": "David Harvey",
-      "year": "Kuram",
-      "note": "Sermayenin sanayide yer bulamadığında yapılı çevreye ve gayrimenkule akması ('sünger' metaforu).",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "kitap",
-      "title": "Rant Açığı (Rent Gap) Kuramı",
-      "creator": "Neil Smith",
-      "year": "1979",
-      "note": "Bir arsanın mevcut getirisi ile en kârlı kullanım potansiyeli arasındaki farkın soylulaştırmayı tetiklemesi.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "isim",
-      "title": "Maricarmen Abascal",
-      "creator": "Madrid, İspanya",
-      "year": "1956–2026",
-      "note": "70 yıldır yaşadığı daireden binayı alan şirket tarafından tahliye edilmesiyle İspanya'da siyasi krizi tetikleyen vaka.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "isim",
-      "title": "Georges-Eugène Haussmann",
-      "creator": "Paris Valisi",
-      "year": "1809–1891",
-      "note": "Paris'i geniş bulvarlarla yeniden kuran ve Engels'in 'Haussmann yöntemi' kavramına adını veren planlamacı.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "isim",
-      "title": "Margaret Thatcher",
-      "creator": "Birleşik Krallık Başbakanı",
-      "year": "1925–2013",
-      "note": "1980'de belediye konutlarının indirimli satışı ('Right to Buy') ile konutu sosyal güvenceden varlığa çeviren dönem.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "arsiv",
-      "title": "BM Konut Hakkı Özel Raportörü — Konutun Finansallaşması Raporu",
-      "creator": "Birleşmiş Milletler",
-      "year": "2017",
-      "note": "Dünyadaki konutların 163 trilyon dolarlık toplam değere ulaşarak toplumsal işlevini yitirmesi.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "arsiv",
-      "title": "Kira Sınırı Meta-Analizi (112 Araştırma) & Austin Konut Verileri",
-      "creator": "Karşı Kesit Verileri",
-      "year": "2021–2025",
-      "note": "İmar gevşetmesiyle arz artışının ve kira sınırlarının kısa/uzun vadeli sonuçları.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "arsiv",
-      "title": "TÜİK, TCMB ve TOKİ Konut & Kira İstatistikleri",
-      "creator": "Kamu Verileri",
-      "year": "2014–2026",
-      "note": "31 milyon konut / 27 milyon hane farkı, kredili satış oranının düşüşü ve Sulukule dönüşüm verileri.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": ""
-    },
-    {
-      "type": "arsiv",
-      "title": "Müzikler: Lost Time, Dark Times, Man Down (CC BY 4.0)",
-      "creator": "Kevin MacLeod (incompetech.com)",
-      "year": "CC BY 4.0",
-      "note": "Creative Commons: By Attribution 4.0 License kapsamında kullanılmıştır.",
-      "episodes": [
-        "kira-neden-dusmuyor"
-      ],
-      "url": "http://creativecommons.org/licenses/by/4.0/"
+     "t": "26:50",
+     "metin": "2026 Yapay Zekâ Eylem Planı ve en gösterişsiz satırı: kamu veri setleri."
     }
-  ]
+   ],
+   "muzik": "Kevin MacLeod ve Scott Buckley, CC BY 4.0",
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "temel",
+      "baslik": "Temel kaynaklar",
+      "not": "Videonun dayandığı ana metinler, birincil belgeler, akademik çalışmalar, karşı tez ve veri kaynakları. Kitapların bir bölümüne yayımlanmış alıntı ve uyarlamaları üzerinden başvuruldu.",
+      "gruplar": [
+       {
+        "baslik": "Ana metinler",
+        "ogeler": [
+         "Benjamin Peters, <i>How Not to Network a Nation: The Uneasy History of the Soviet Internet</i> (MIT Press, 2016); kitaptan uyarlama: \"How the Soviets invented the internet and why it didn't work\", <i>Aeon</i> (2016) · <a href=\"https://aeon.co/essays/how-the-soviets-invented-the-internet-and-why-it-didn-t-work\">https://aeon.co/essays/how-the-soviets-invented-the-internet-and-why-it-didn-t-work</a>",
+         "Slava Gerovitch, \"InterNyet: Why the Soviet Union Did Not Build a Nationwide Computer Network\", <i>History and Technology</i> 24(4), 2008, s. 335–350",
+         "Slava Gerovitch, \"The Cybernetics Scare and the Origins of the Internet\", <i>Baltic Worlds</i> II:1 (2009), s. 32–38",
+         "Eden Medina, <i>Cybernetic Revolutionaries: Technology and Politics in Allende's Chile</i> (MIT Press, 2011); kitaptan alıntı · <a href=\"https://thereader.mitpress.mit.edu/project-cybersyn-chiles-radical-experiment-in-cybernetic-socialism\">https://thereader.mitpress.mit.edu/project-cybersyn-chiles-radical-experiment-in-cybernetic-socialism</a>",
+         "Boris Malinovsky, <i>Pioneers of Soviet Computing</i> (2010)"
+        ]
+       },
+       {
+        "baslik": "Birincil kaynaklar",
+        "ogeler": [
+         "Arthur Schlesinger'in Robert Kennedy'ye notu, 20.10.1962 (Gerovitch 2009'daki aktarımıyla)",
+         "Viktor Gluşkov'un anıları (Malinovsky içinde; DataArt müzesi İngilizce baskısı, s. 58–59)",
+         "V. İ. Lenin, \"Sovyet İktidarının Güncel Görevleri\", <i>Pravda</i>, 28.04.1918 (marxists.org)",
+         "L. Troçki, \"Sovyet Ekonomisi Tehlikede\", 22.10.1932 (marxists.org; çeviri Hegemon)",
+         "SSCB Yüksek Sovyet Prezidyumu kararnamesi, 15.07.1958; 1936 ve 1977 anayasaları",
+         "A. Levashova, \"Goods for the People\", <i>Pravda</i>, 09.05.1971; V. Loşak, \"Up Against the 'Mafia'\", <i>Moscow News</i>, 03.04.1988 (soviethistory.msu.edu)",
+         "F. W. Taylor, <i>The Principles of Scientific Management</i> (1911)",
+         "ABD Senatosu Sağlık, Eğitim, Çalışma ve Emeklilik (HELP) Komitesi çoğunluk raporu, \"The 'Injury-Productivity Trade-off'\" (Aralık 2024)",
+         "İşyeri Teşkilat Yasası (Betriebsverfassungsgesetz) m. 87 · gesetze-im-internet.de",
+         "Cahit Arf, \"Makine Düşünebilir mi ve Nasıl Düşünebilir?\", Atatürk Üniversitesi 1958–1959 Öğretim Yılı Halk Konferansları, 1959, s. 91–103",
+         "T.C. Resmî Gazete: 05.10.1960, sayı 10621 (91 sayılı Kanun); 18.08.2026, sayı 33344 (2026/9 sayılı Genelge)"
+        ]
+       },
+       {
+        "baslik": "Hakemli ve akademik çalışmalar",
+        "ogeler": [
+         "R. C. Allen, \"The rise and decline of the Soviet economy\", <i>Canadian Journal of Economics</i> 34(4), 2001",
+         "W. Easterly ve S. Fischer, \"The Soviet Economic Decline\", <i>World Bank Economic Review</i> 9(3), 1995 · <a href=\"https://www.nber.org/papers/w4735\">https://www.nber.org/papers/w4735</a>",
+         "M. Harrison, \"Forging success: Soviet managers and accounting fraud, 1943–1962\", <i>Journal of Comparative Economics</i> 39(1), 2011, s. 43–64",
+         "M. Harrison ve B.-Y. Kim, <i>Journal of Economic History</i> 66(1), 2006",
+         "M. Weitzman, \"The New Soviet Incentive Model\", <i>Bell Journal of Economics</i> 7(1), 1976; Weitzman (1980), <i>Bell Journal of Economics</i> 11(1)",
+         "X. Freixas, R. Guesnerie ve J. Tirole, \"Planning under Incomplete Information and the Ratchet Effect\", <i>Review of Economic Studies</i> 52(2), 1985",
+         "O. Kirtchik, \"The Soviet scientific programme on AI: if a machine cannot 'think', can it 'control'?\", <i>BJHS Themes</i> 8, 2023, s. 111–125",
+         "V. A. Kitov, IFIP AICT 549 (2019), s. 118–126; <i>Vestnik RAN</i> 93(10), 2023, s. 996–1005",
+         "A. V. Kuteynikov, \"Proekt OGAS i problemı yego realizatsii v 1960–1980-h gg.\" (tez özeti, MGU, 2011); D. Didenko, <i>Ekonomiçeskaya istoriya</i> 17(4), 2021",
+         "D. T. Campbell, \"Assessing the Impact of Planned Social Change\", <i>Evaluation and Program Planning</i>, 1979",
+         "B. Ruble, <i>Soviet Trade Unions</i> (Cambridge UP, 1981); H. Braverman, <i>Labor and Monopoly Capital</i> (Monthly Review Press, 1974)",
+         "O. Lange, \"The Computer and the Market\" (1967); E. Morozov, \"Digital Socialism? The Calculation Debate in the Age of Big Data\", <i>New Left Review</i> 116/117, 2019",
+         "L. Phillips ve M. Rozworski, <i>The People's Republic of Walmart</i> (Verso, 2019)",
+         "K. Brennan-Marquez ve D. Susser, \"Privacy, Autonomy, and the Dissolution of Markets\", Knight First Amendment Institute, 2022",
+         "S. Sarı, <i>TRT Akademi</i> 6(13), 2021 (Cahit Arf'ın konferansı üzerine)"
+        ]
+       },
+       {
+        "baslik": "Karşı tez",
+        "ogeler": [
+         "F. A. Hayek, \"The Use of Knowledge in Society\", <i>American Economic Review</i> 35(4), 1945",
+         "P. Boettke ve R. Candela (2023), yapay zekâ ve hesap tartışması üzerine · <a href=\"https://gwern.net/doc/economics/automation/2023-boettke.pdf\">https://gwern.net/doc/economics/automation/2023-boettke.pdf</a>",
+         "J. Kornai, <i>Economics of Shortage</i> (North-Holland, 1980); <i>The Socialist System</i> (1992)",
+         "C. Shalizi, \"In Soviet Union, Optimization Problem Solves You\" (2012) · <a href=\"https://crookedtimber.org/?p=24607\">https://crookedtimber.org/?p=24607</a>",
+         "P. Krugman, \"The Myth of Asia's Miracle\", <i>Foreign Affairs</i> 73(6), 1994; B. Powell, \"Japan\", <i>The Concise Encyclopedia of Economics</i>",
+         "R. Wade, \"Gestalt Shift: From 'Miracle' to 'Cronyism' in the Asian Crisis\", <i>IDS Bulletin</i> 30(1), 1999 (karşı tezin Asya okumasına itiraz)"
+        ]
+       },
+       {
+        "baslik": "Veri kaynakları",
+        "ogeler": [
+         "M. Harrison (2002), Tablo 3 (Maddison verisi): kişi başına gelir karşılaştırması",
+         "Walmart, SEC'e sunulan sonuç bildirimi (19.02.2026) · <a href=\"https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/earningsreleasefy26q4.htm\">https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/earningsreleasefy26q4.htm</a>",
+         "Marketplace Pulse (30.04.2026): Amazon'da üçüncü taraf satıcı payı",
+         "Kongre Araştırma Servisi, R40655 (2009); Minneapolis Fed (1999): 1933 işsizliği ve domuz kesimi",
+         "ABD–Çin Ekonomi ve Güvenlik İnceleme Komisyonu (18.08.2026)",
+         "TÜİK 2025 yükseköğretim beyin göçü verisi (basındaki aktarımıyla: Evrensel / DHA 23.10.2026)",
+         "Türkiye Yapay Zekâ Eylem Planı (2026–2030), 2026/9 sayılı Genelge"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Kaynak notları",
+      "not": "Videodaki olgusal iddiaların kaynakları, anlatı sırasıyla. Numaralar senaryonun teyit tablosundaki sıra numaralarıdır; metinden çıkan satırlar listede yer almaz.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "<b>1</b><span>S. Gerovitch, \"The Cybernetics Scare and the Origins of the Internet\", <i>Baltic Worlds</i> II:1 (2009), s. 32–38; en.wikipedia \"Cybernetics in the Soviet Union\". Not, Gerovitch'in aktarımıyla kullanıldı; \"işimiz bitmiştir\" ifadesinin çevirisi Hegemon'un</span>",
+         "<b>2</b><span>JFK Kütüphanesi, Küba Füze Krizi kronolojisi</span>",
+         "<b>3</b><span>Gerovitch (2008); Peters (2016)</span>",
+         "<b>6</b><span>Malinovsky, <i>Pioneers of Soviet Computing</i>, s. 9–11; Vikipedi</span>",
+         "<b>7</b><span>Vikipedi \"Cybernetics in the Soviet Union\"; Gerovitch (2009)</span>",
+         "<b>8</b><span>A. Nove, <i>The Economics of Feasible Socialism</i> (1983); C. Shalizi (2012) üzerinden</span>",
+         "<b>9</b><span>R. C. Allen (2001), <i>Canadian Journal of Economics</i> 34(4)</span>",
+         "<b>10</b><span>Nobel basın bildirisi (14.10.1975)</span>",
+         "<b>11</b><span>Boettke ve Candela (2023) özeti; Lange metni</span>",
+         "<b>12</b><span>Gerovitch (2008) s. 338; V. A. Kitov (2019), IFIP AICT 549</span>",
+         "<b>13</b><span>Gerovitch s. 340; Peters</span>",
+         "<b>14</b><span>Peters; Malinovsky s. 29</span>",
+         "<b>15</b><span>Peters, <i>Aeon</i> (2016); Radio Svoboda (2017); DataArt müze söyleşisi, V. Gluşkova (habr.com, 2020: pasaport biçimli davetiye fotoğrafı, \"Sibertonya banknotları\")</span>",
+         "<b>16</b><span>Vikipedi \"Material balance planning\" (rakam 1973 yılına aittir)</span>",
+         "<b>17</b><span>Gerovitch s. 341; Gluşkov'un anıları (DataArt İng. baskı, s. 58–59)</span>",
+         "<b>18</b><span>Peters; Gerovitch s. 341; V. A. Kitov (2023)</span>",
+         "<b>19</b><span>Gerovitch s. 341; Peters</span>",
+         "<b>20</b><span>Gerovitch s. 343; Malinovsky (Rusça) s. 27–31. Maliyet tahmini kaynaklarda çelişkili olduğu için videoda rakam verilmedi</span>",
+         "<b>21</b><span>Vikipedi OGAS (Peters'a atıfla)</span>",
+         "<b>22</b><span>V. A. Kitov, <i>Vestnik RAN</i> 93(10), 2023</span>",
+         "<b>24</b><span>Vikipedi \"ARPANET\"</span>",
+         "<b>25</b><span>Peters; Malinovsky. Sahne Gluşkov'un anılarına dayanır</span>",
+         "<b>26</b><span>Vikipedi (Nasır'ın cenazesi 01.10.1970; katılanlar arasında Kosigin)</span>",
+         "<b>27</b><span>Gerovitch s. 345–346; V. A. Kitov (2023)</span>",
+         "<b>28</b><span>V. A. Kitov (2023)</span>",
+         "<b>29</b><span>Gerovitch s. 343–344; Peters</span>",
+         "<b>30</b><span>Gerovitch (2008) s. 343–344 (414; kaynağı Conyngham 1980, s. 430); Pivovarov, SORUCOM 2023 (417 sistem, 716 hesap merkezi; kaynağı RGANI F. 5, Op. 67, D. 957)</span>",
+         "<b>31</b><span>Gerovitch (2008) s. 346; onun kaynağı Golovachev, \"Hercules\", s. 72</span>",
+         "<b>32</b><span>Gerovitch (2008) s. 342, 345</span>",
+         "<b>34</b><span>Gerovitch s. 340, 344</span>",
+         "<b>35</b><span>rg.ru (04.03.2020); O'Connor, Air Power Australia teknik raporu APA-TR-2009-1203; Vikipedi \"System A\"</span>",
+         "<b>36</b><span>V. A. Kitov (2019)</span>",
+         "<b>38</b><span>Peters (2016)</span>",
+         "<b>39</b><span>Vikipedi \"ARPANET\"</span>",
+         "<b>40</b><span>Vikipedi \"ARPANET\"</span>",
+         "<b>41</b><span>Vikipedi ARPANET</span>",
+         "<b>42</b><span>Medina (MIT Press Reader); Vikipedi</span>",
+         "<b>43</b><span>Medina (2011)</span>",
+         "<b>44</b><span>Medina; Vikipedi</span>",
+         "<b>45</b><span>Medina; Vikipedi</span>",
+         "<b>49</b><span>Vikipedi</span>",
+         "<b>50</b><span>İki ayrı ansiklopedi kaynağı</span>",
+         "<b>52</b><span>Kirtchik (2023), <i>BJHS Themes</i> 8</span>",
+         "<b>54</b><span>Vikipedi \"Vladimir Vapnik\"</span>",
+         "<b>55</b><span>Vikipedi; Schmidhuber'in tarihçesi</span>",
+         "<b>56</b><span>Vikipedi; Malinovsky s. ii, 25–26</span>",
+         "<b>57</b><span>Miller (<i>Chip War</i>) üzerine Big Think yazısı</span>",
+         "<b>58</b><span>ABD Kongre Kütüphanesi ülke incelemesi</span>",
+         "<b>59</b><span>İki ayrı ansiklopedi kaynağı</span>",
+         "<b>60</b><span>İki ayrı ansiklopedi kaynağı</span>",
+         "<b>61</b><span>Vikipedi RELCOM; Press (1991)</span>",
+         "<b>62</b><span>Larry Press, Ağustos 1991 raporu</span>",
+         "<b>63</b><span>Press (1991)</span>",
+         "<b>64</b><span>Vikipedi; yayıncı duyuruları</span>",
+         "<b>65</b><span>Roland, Berkeley ders notları</span>",
+         "<b>66</b><span>V. Loşak, \"Up Against the 'Mafia'\", <i>Moscow News</i>, 03.04.1988 (\"nearly a million tons were 'added'\"; soviethistory.msu.edu); Vikipedi \"Uzbek cotton scandal\". Videodaki çiftlik ve müdür, mekanizmayı anlatan genel bir örnektir; belirli bir kişi değildir</span>",
+         "<b>67</b><span>Campbell (1979), <i>Evaluation and Program Planning</i></span>",
+         "<b>68</b><span>G. Roland, Berkeley ders notları</span>",
+         "<b>69</b><span>Britannica</span>",
+         "<b>70</b><span>Allen (2001); Easterly ve Fischer (1995) (bkz. 122)</span>",
+         "<b>71</b><span>\"Sovyet İktidarının Güncel Görevleri\", <i>Pravda</i> 28.04.1918 (marxists.org)</span>",
+         "<b>72</b><span>marxists.org; bkz. A1</span>",
+         "<b>73</b><span>Britannica; AA; dönemin gazeteleri</span>",
+         "<b>75</b><span>Walmart, SEC'e sunulan sonuç bildirimi (19.02.2026)</span>",
+         "<b>76</b><span>İkincil derlemeler</span>",
+         "<b>77</b><span>Verso alıntısı</span>",
+         "<b>80</b><span>Lange, \"The Computer and the Market\" (1967)</span>",
+         "<b>89</b><span>\"The Use of Knowledge in Society\", <i>American Economic Review</i> 35(4)</span>",
+         "<b>90</b><span>Boettke ve Candela (2023)</span>",
+         "<b>91</b><span>Cato Institute yorumu (cato.org/commentary/no-walmart-not-evidence-centrally-planned-economies-work)</span>",
+         "<b>94</b><span>Harrison (2002), Tablo 3 (Maddison verisi)</span>",
+         "<b>97</b><span>Lange (1967)</span>",
+         "<b>99</b><span>Metnin kendisi (archive.org taraması); Sarı (2021), <i>TRT Akademi</i> 6(13)</span>",
+         "<b>100</b><span>Arf (1959), metnin kendisi; Sarı (2021)</span>",
+         "<b>101</b><span>Sarı (2021)</span>",
+         "<b>102</b><span>Köksal, \"Türkiye'de Bilgisayar Kullanımı\" (1974); <i>Capital</i> (01.02.2002); Webtekno (04.07.2025); gün için Ekonomi Gazetesi'nin dernek haberi</span>",
+         "<b>103</b><span>Türkiye Bilişim Derneği (Türkiye Bilişim Günü); Ekonomi Gazetesi (30.09.2025)</span>",
+         "<b>104</b><span>Tan, <i>ODTÜ Gelişme Dergisi</i> 1981 özel sayısı; Vikipedi</span>",
+         "<b>105</b><span>tubitak.gov.tr, Cahit Arf sayfası</span>",
+         "<b>107</b><span>UNIDO, <i>Microelectronics: Republic of Turkey</i> (Tomak, 21.09.1989); Leblebici, <i>Elektrik Mühendisliği</i> 473 (Kasım 2023); Hazine ve Maliye Bakanlığı, \"Tesis ve İşletme Satış / Devri\" listesi; Ekonomim (S. Özdemir)</span>",
+         "<b>108</b><span>TÜBİTAK Bilim Genç; basın derlemeleri</span>",
+         "<b>109</b><span>Evrensel / DHA (23.10.2026); CNBC-e; Ekonomi Gazetesi (TÜİK verisinin basındaki aktarımı)</span>",
+         "<b>110</b><span>Anadolu Ajansı</span>",
+         "<b>111</b><span>Genelge metni (Alomaliye aktarımı); Webrazzi (18.08.2026); turkiye.ai</span>",
+         "<b>115</b><span>1936 Anayasası md. 118, 120, 121 ve 1977 Anayasası md. 40, 42, 45 (birincil; Bucknell Üniversitesi metinleri); Leichter (1980) ve <i>National Health Insurance Resource Book</i> (1976), en.wikipedia \"Healthcare in the Soviet Union\" üzerinden. \"Resmen\": işsizliğin kaldırılması devletin beyanıdır (1936 md. 118); gizli işsizlik literatürde tartışılır. İlaç, gözlük, protez gibi kalemlerde kısmi ücret vardı</span>",
+         "<b>116</b><span>Kornai (1979), \"Resource-Constrained versus Demand-Constrained Systems\", <i>Econometrica</i> 47(4); Levashova, <i>Pravda</i> 09.05.1971 (bkz. 117)</span>",
+         "<b>117</b><span>A. Levashova, \"Goods for the People\", <i>Pravda</i> 09.05.1971 s. 2; <i>Current Digest of the Soviet Press</i> XXIII/19; soviethistory.msu.edu. Video \"depolarda yığılıyordu\" diye kısalttı; kaynakta \"mağazalarda ve depolarda yığılmaya başladı\"</span>",
+         "<b>118</b><span>Hesap tartışmasına (bkz. 11) ve Hayek (1945) (bkz. 89) dayanır</span>",
+         "<b>119</b><span>Hayek (1945) (bkz. 89)</span>",
+         "<b>121</b><span>Kornai, <i>Economics of Shortage</i> (1980); Kornai, <i>Dynamism, Rivalry, and the Surplus Economy</i> (Oxford UP); Kornai (1979) <i>Econometrica</i>. Ekranda \"J. Kornai\" künyesi</span>",
+         "<b>122</b><span>Easterly ve Fischer (1995), <i>World Bank Economic Review</i> 9(3), NBER w4735</span>",
+         "<b>123</b><span>Britannica, \"Why Did the Soviet Union Collapse?\" (\"Economic stagnation had hobbled the country for years\"; Gorbaçov'un \"hantal hükümet bürokrasisini\" sadeleştirme hedefi); R. Pipes, \"The Last Empire\", <i>Hoover Digest</i> 2000/1 (büyük nedenler: ekonomik durgunluk, ulusal azınlıklar, muhalefet)</span>",
+         "<b>124</b><span>Pipes (2000): \"Attempts to liberalize and rationalize the way the economy operated encountered staunch resistance from the bureaucracy\"; Britannica (perestroyka eski bürokratik yapıları yerinde bıraktı, yetkililer reformlara direndi); S3 Gerovitch (bakanlıkların OGAS'a direnişi)</span>",
+         "<b>125</b><span>Gluşkov'un tasarım amacı (bkz. 13–20); karşı-olgusal, yorum olarak</span>",
+         "<b>126</b><span>SSCB Yüksek Sovyet Prezidyumu kararnamesi, 15.07.1958, md. 2 ve 7 (<i>Principal Current Soviet Labor Legislation</i>, BLS 1962, s. 107; Seventeen Moments in Soviet History); <i>Encyclopedia of Ukraine</i>, \"Production conference\"</span>",
+         "<b>127</b><span>B. Ruble, <i>Soviet Trade Unions</i> (Cambridge UP 1981) 5. bölüm (\"indirect consultation at best\"); <i>Encyclopedia of Ukraine</i> (\"in practice they did little but rubber-stamp management decisions\")</span>",
+         "<b>128</b><span>Lenin'in \"hesap ve denetim\" formülüne (bkz. 71) dayanır</span>",
+         "<b>129</b><span>1958 kararnamesi (komiteler taslağa \"katılır\"); Ruble (1981); Gerovitch (2008) (bakanlık ve Gosplan yapısı)</span>",
+         "<b>134</b><span>Gerovitch (2008) s. 347 (\"from a vehicle of reform into a pillar of the status quo\"), s. 346 (\"each ministry could use computer technology to strengthen its control over sensitive information\"). Videoda \"bir tarihçinin deyişiyle\", dolaylı aktarım</span>",
+         "<b>135</b><span>Gerovitch (2008) s. 342 (\"suggested instead to collect all economic data only once\")</span>",
+         "<b>136</b><span>Gerovitch (2008) s. 342 (\"because it exposed their inefficiency, reduced their power and control of information\"). Videoda \"bir tarihçiye göre\"</span>",
+         "<b>139</b><span>bkz. 77, 80</span>",
+         "<b>145</b><span>People's Daily ve Xinhua (12.03.2026); Al Jazeera (12.03.2026)</span>",
+         "<b>146</b><span>N. Lardy, <i>Markets over Mao</i> (PIIE, 2014): \"private firms providing the major source of economic growth\"; I. Weber, <i>How China Escaped Shock Therapy</i> (Routledge, 2021): \"use the institutions of the planned economy as market creators\". Videoda \"bir taraf… öteki…\"</span>",
+         "<b>147</b><span>bkz. 89, 97</span>",
+         "<b>148</b><span>bkz. 12, 17, bkz. 18</span>",
+         "<b>151</b><span>PBS, <i>Commanding Heights</i>, Güney Kore ülke sayfası; en.wikipedia \"Window guidance\"; B. Powell, \"Japan\", <i>The Concise Encyclopedia of Economics</i> (econlib). Videoda \"planlı\" değil \"planlamacı\": ikisi de Sovyet tipi merkezî planlı ekonomi değildi</span>",
+         "<b>152</b><span>en.wikipedia \"Five-Year Plans of South Korea\"; PBS, <i>Commanding Heights</i></span>",
+         "<b>153</b><span>en.wikipedia \"Japanese asset price bubble\" ve \"Lost Decades\"; Powell (bkz. 151). Videoda yıl yerine \"doksanların başında\"</span>",
+         "<b>154</b><span>PBS, <i>Commanding Heights</i> (\"US$58 billion bailout from the IMF\"); en.wikipedia \"1997 Asian financial crisis\" (58,4 milyar dolar). Paketin tamamı IMF'den değil; videoda \"IMF öncülüğünde\"</span>",
+         "<b>155</b><span>P. Krugman, \"The Myth of Asia's Miracle\", <i>Foreign Affairs</i> 73(6), Kasım–Aralık 1994 (\"Asian growth, like that of the Soviet Union in its high-growth era, seems to be driven by extraordinary growth in inputs\"). Krugman Japonya'yı ayrı tutar (gerçek teknolojik yakınsama); video bu yüzden \"Asya kaplanları\" diyor, Japonya'yı bu cümleye katmıyor. Seslendirmede ad yok; ekranda künye</span>",
+         "<b>156</b><span>R. Wade, \"Gestalt Shift: From 'Miracle' to 'Cronyism' in the Asian Crisis\", <i>IDS Bulletin</i> 30(1), 1999 (sermaye hesabının açılması yüksek borçlu modeli oynaklığa açtı; yatırımcı paniği); en.wikipedia \"1997 Asian financial crisis\" (Stiglitz ve Sachs'ın finans piyasası vurgusu). Japonya'daki balon için de yaygın açıklama finansal</span>",
+         "<b>157</b><span>Powell (bkz. 151): Hayek'in bilgi argümanını Japon sanayi politikasına uygular; Krugman (bkz. 155): Sovyet benzetmesi</span>",
+         "<b>158</b><span>en.wikipedia \"1997 Asian financial crisis\" (sermaye hesabının kapalı olması etkiyi sınırlamada belirleyici); S. Sharma, <i>Brazilian Journal of Political Economy</i> 22(2), 2002. Videoda rakam yok</span>",
+         "<b>159</b><span>bkz. 151, 155 (Krugman'ın büyüme tarifi); Çin için bkz. 145, 146</span>",
+         "<b>160</b><span>Roland, Berkeley ders notları (\"Managers had no incentive to reveal information about their real capacities\"); Harrison ve Kim, <i>Journal of Economic History</i> 66(1), 2006 (\"Plan-setters did not know firms' intrinsic capacity\"); Weitzman (1980), <i>Bell Journal of Economics</i>; Freixas, Guesnerie ve Tirole (1985), <i>Review of Economic Studies</i>. Karşı not: Bain, Miller, Thornton ve Keren (1987): kapasiteyi düşük gösterme her koşulda geçerli değil</span>",
+         "<b>162</b><span>K. Brennan-Marquez ve D. Susser, \"Privacy, Autonomy, and the Dissolution of Markets\", Knight First Amendment Institute (11.08.2022): \"surveillance has the capacity to circumvent the feedback infrastructure problem\"</span>",
+         "<b>163</b><span>M. Weitzman, \"The New Soviet Incentive Model\", <i>Bell Journal of Economics</i> 7(1), 1976, s. 251–257 (reform 1971'de, 9. Beş Yıllık Plan'la başladı)</span>",
+         "<b>164</b><span>Roland, Berkeley ders notları (planlamacılar karşı planla kapasiteyi açıklatmaya çalıştı; mandal yüzünden işlemedi); Weitzman (1976)</span>",
+         "<b>165</b><span>M. Harrison, \"Forging success: Soviet managers and accounting fraud, 1943–1962\", <i>Journal of Comparative Economics</i> 39(1), 2011, s. 43–64 (59 dava özeti ve 88 parti denetim soruşturması): soruşturmacılar \"often found that higher party and state officials shared guilty knowledge of the violation\"; üstler nadiren yargılandı; parti dosyalarının beşte dördü görev değişikliği ya da daha hafif bir cezayla kapandı</span>",
+         "<b>166</b><span>F. W. Taylor, <i>The Principles of Scientific Management</i> (1911): \"with the deliberate object of keeping their employers ignorant of how fast work can be done\" (Fordham Modern History Sourcebook). Seslendirmede ad yok; ekranda künye</span>",
+         "<b>167</b><span>ABD Senatosu Sağlık, Eğitim, Çalışma ve Emeklilik (HELP) Komitesi çoğunluk raporu, \"The 'Injury-Productivity Trade-off'\" (Aralık 2024), s. 29–31</span>",
+         "<b>168</b><span>Aynı rapor, s. 28 (\"If you hit what you're supposed to, they push you to beat your best number\")</span>",
+         "<b>169</b><span>ABD Senatosu HELP Komitesi çoğunluk raporu (Aralık 2024), s. 6, 19–20, 23–24; NPR (16.12.2024); Bloomberg (16.12.2024); Transport Topics (\"Amazon Rejects Senate Report\"). Doğru ifade ekrandadır: \"sektör ortalamasından %30'dan fazla yüksek\". Şirket raporu yanıltıcı buluyor ve kota uygulamadığını söylüyor</span>",
+         "<b>170</b><span>İşyeri Teşkilat Yasası (Betriebsverfassungsgesetz) m. 87(1) bent 6 ve m. 87(2); Federal Adalet Bakanlığı'nın resmî İngilizce çevirisi (\"the introduction and use of technical devices designed to monitor the behaviour or performance of the employees\")</span>",
+         "<b>173</b><span>Hayek (1945) (bkz. 89): makale bilginin dağınıklığını tartışır, saklanmasını değil</span>",
+         "<b>174</b><span>Troçki (1932), aynı metnin son cümlesi (bkz. 72): plan, piyasa ve Sovyet demokrasisi birlikte sayılır. \"Para ve söz\" eşlemesi Hegemon'un</span>",
+         "<b>177</b><span>Harrison (2011), sonuç bölümü: \"a background of undetected plan fraud that was pervasive but low-level\"; büyük ölçeklisi için: \"depended on collusive networks\". Aynı makalede 1958 tarihli bir Özbekistan pamuk çiftliği dosyası var: beyan edilmemiş ekim alanıyla verim yüksek gösterilmiş (Dava 253)</span>",
+         "<b>178</b><span>Loşak, <i>Moscow News</i>, 03.04.1988: o yıl \"nearly a million tons were 'added'\"; ekleme cumhuriyet yönetiminin talimatıyla. Mekanizma (hedef baskısı altında rakamın yukarı doğru düzeltilmesi) sistemin geneline ait; büyüklük değil</span>",
+         "<b>179</b><span>Wikipedia \"Lucas Plan\"; J. Medwell, <i>Tribune</i> (07.03.2022); P. Meyler, D. Wise ve S. Wise, \"The Redirection of Production\" (1980), libcom (anket; \"some 150 alternative technologies\"; diyaliz)</span>",
+         "<b>181</b><span>Açık Üniversite dijital arşivi, video:00525_5313</span>",
+         "<b>184</b><span>A. V. Kuteynikov, \"Proekt OGAS i problemı yego realizatsii v 1960–1980-h gg.\", tez özeti, MGU Tarih Fakültesi (2011), s. 17–19, 23; D. Didenko, <i>Ekonomiçeskaya istoriya</i> 17(4), 2021, s. 370–384 (bakanlıklar arası pazarlık ulusal sistemi engelledi)</span>",
+         "<b>185</b><span>H. Braverman, <i>Labor and Monopoly Capital</i>, Monthly Review Press (1974); Wikipedia \"Labor and Monopoly Capital\" (beceri ve yönetim denetimi)</span>",
+         "<b>186</b><span>Britannica, \"socialist self-management\" (\"virtually abolished the huge agency for central planning\"; \"the level of workers' control was extremely variable\"); Wikipedia \"Economy of the SFR Yugoslavia\"</span>",
+         "<b>187</b><span>Marketplace Pulse (30.04.2026; 2026 1. çeyrek %60, zirve 2024 4. çeyrek %62)</span>",
+         "<b>190</b><span>Call of Duty Wiki \"U.S.D.D.\"; BFI <i>Sight and Sound</i> ve RogerEbert.com eleştirileri; <i>Garaj</i> için Mosfilm kaydı</span>",
+         "<b>191</b><span>Rusça: \"Решающим является организация строжайшего и всенародного учета и контроля за производством и распределением продуктов\" (marxists.org/russkij, \"Очередные задачи Советской власти\"); İngilizce: \"The Immediate Tasks of the Soviet Government\", Pravda 28.04.1918 (marxists.org)</span>",
+         "<b>192</b><span>Kongre Araştırma Servisi, R40655 (2009; Census Bureau, <i>Historical Statistics of the United States</i>); Wikipedia \"Great Depression in the United States\"</span>",
+         "<b>193</b><span>Minneapolis Fed, \"The porcine slaughter of the innocents\" (1999); Wikipedia \"Agricultural Adjustment Act\"</span>",
+         "<b>197</b><span>Habertürk / İHA (16.09.2026; \"Gerekirse üç gün, dört gün balıkçılık durdurulsun\"; kilo fiyatı balıkçıda 30–40 TL); sondakika.com (13.10.2026; birlik \"avcılığa ara verilmesini istedi\"); kronos42.news (Ekim 2026; DEM-BİR: \"Tutalım ama az tutalım\"; tüketici temsilcileri itiraz etti)</span>",
+         "<b>198</b><span>Köroğlu Gazetesi (07.09.2026; Akçakoca: görüntüyü çeken, fiyat düşmesin diye fazla balığın dereye döküldüğünü öne sürdü); Turkish Post (16.10.2026; Rize Pazar limanı: \"fiyatların düşmemesi amacıyla denize döküldüğü öne sürülürken\"); Milliyet Uzmanpara / İHA (16.10.2026; aynı limanda bir balıkçı: \"Büyük tekneler fazlalık balığı ezilip patlayınca doğrudan denize basıyor\"). Gerekçe haberlerde iddia olarak geçer</span>",
+         "<b>199</b><span>D. Noble, <i>Forces of Production: A Social History of Industrial Automation</i> (1984); D. Acemoglu ve S. Johnson, <i>Power and Progress</i> (2023). Okuma önerisi; videodaki yorum Hegemon'un</span>",
+         "<b>200</b><span>Weitzman (1980), <i>Bell Journal of Economics</i> 11(1); Freixas, Guesnerie ve Tirole (1985), <i>Review of Economic Studies</i> 52(2); Roland ders notları (\"lack of commitment\"; bkz. 160)</span>",
+         "<b>204</b><span>Roland ders notları; Weitzman (1976)</span>",
+         "<b>206</b><span>A. O. Hirschman, <i>Exit, Voice, and Loyalty</i> (1970); L. Hurwicz, \"The Design of Mechanisms for Resource Allocation\", <i>American Economic Review</i> 63(2), 1973</span>",
+         "<b>207</b><span>bianet (21.04.2026); sol.org.tr (21.02.2025); Hürriyet Daily News (27.03.2026)</span>",
+         "<b>209</b><span>bkz. 191, 72</span>",
+         "<b>210</b><span>bkz. 64</span>",
+         "<b>212</b><span>bkz. 27</span>",
+         "<b>213</b><span>bkz. 66</span>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gercek-ses",
+      "baslik": "Gerçek ses kayıtları",
+      "not": "Zaman damgası videodaki yerini gösterir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "6:16 Viktor Gluşkov · Sovyet belgesel kaydı, 1970'ler",
+         "18:44 Amazon · şirketin tanıtım kaydı (Amazon News) · <a href=\"https://www.youtube.com/watch?v=-l8gTvuXVkw\">https://www.youtube.com/watch?v=-l8gTvuXVkw</a>",
+         "21:59 Friedrich Hayek · Free To Choose Network söyleşisi · <a href=\"https://www.youtube.com/watch?v=fLesJIRL4Rg\">https://www.youtube.com/watch?v=fLesJIRL4Rg</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "film",
+      "baslik": "Film, dizi ve oyun kesitleri",
+      "not": "Eleştiri ve inceleme amacıyla, sessiz, birkaç saniyelik kesitler.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Dr. Strangelove (1964, Stanley Kubrick) · <a href=\"https://www.youtube.com/watch?v=0rF5XftjRGM\">https://www.youtube.com/watch?v=0rF5XftjRGM</a>",
+         "Slujebnıy roman (1977, Eldar Ryazanov; Mosfilm) · <a href=\"https://www.youtube.com/watch?v=hR-1QGMK75c\">https://www.youtube.com/watch?v=hR-1QGMK75c</a>",
+         "La batalla de Chile (1975–79, Patricio Guzmán) · <a href=\"https://www.youtube.com/watch?v=bbJvBEzThzs\">https://www.youtube.com/watch?v=bbJvBEzThzs</a>",
+         "Tetris (2023, Jon S. Baird) · <a href=\"https://www.youtube.com/watch?v=sMz4b5i49Io\">https://www.youtube.com/watch?v=sMz4b5i49Io</a>",
+         "Atomic Heart (2023, Mundfish; oyun) · <a href=\"https://www.youtube.com/watch?v=ZXSi4EcxnuY\">https://www.youtube.com/watch?v=ZXSi4EcxnuY</a>",
+         "Chernobyl (2019, HBO / Sky; 1. bölüm) · <a href=\"https://www.youtube.com/watch?v=uL8ZmYf9pX4\">https://www.youtube.com/watch?v=uL8ZmYf9pX4</a>",
+         "Garaj (1979, Eldar Ryazanov; Mosfilm) · <a href=\"https://www.youtube.com/watch?v=Xqsa4u00GXM\">https://www.youtube.com/watch?v=Xqsa4u00GXM</a>",
+         "Nomadland (2020, Chloé Zhao) · <a href=\"https://www.youtube.com/watch?v=Mm5kAQRZCsg\">https://www.youtube.com/watch?v=Mm5kAQRZCsg</a>",
+         "Modern Times (1936, Charlie Chaplin) · <a href=\"https://www.youtube.com/watch?v=6n9ESFJTnHs\">https://www.youtube.com/watch?v=6n9ESFJTnHs</a>",
+         "Sorry We Missed You (2019, Ken Loach) · <a href=\"https://www.youtube.com/watch?v=OoI7CQGEJvU\">https://www.youtube.com/watch?v=OoI7CQGEJvU</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "kurum",
+      "baslik": "Arşiv ve kurum kayıtları",
+      "not": "Kamu malı, CC0, kısıtlamasız arşiv, resmî metin ve kurumların kendi kayıtları.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Erzurum Üç Kümbetler: SALT Araştırma (Ali Saim Ülgen arşivi) · Ankara, Kızılay Genel Müdürlüğü (1950'ler): Basın-Yayın ve Enformasyon Genel Müdürlüğü arşivi (\"Turkey in Photographs\") · ikisi Wikimedia Commons üzerinden, kısıtlama yok",
+         "Cahit Arf söyleşi kaydı: turkmath.org (Ord. Prof. Dr. Cahit Arf, 1/2) · <a href=\"https://www.youtube.com/watch?v=WSyRo2tvOvk\">https://www.youtube.com/watch?v=WSyRo2tvOvk</a>",
+         "TRT Arşiv: \"Bilgisayarın Tarihsel Gelişimi\" ve \"İnternet Tarihi\" · <a href=\"https://www.youtube.com/watch?v=_i9BjmPwf5o\">https://www.youtube.com/watch?v=_i9BjmPwf5o</a> · <a href=\"https://www.youtube.com/watch?v=fGADZ-Ea1ko\">https://www.youtube.com/watch?v=fGADZ-Ea1ko</a>",
+         "The Lucas Plan (BBC / Open University, 1978) · <a href=\"https://www.youtube.com/watch?v=0pgQqfpub-c\">https://www.youtube.com/watch?v=0pgQqfpub-c</a>",
+         "T.C. Resmî Gazete: 05.10.1960, sayı 10621 (91 sayılı Kanun) ve 18.08.2026, sayı 33344 (2026/9 Genelge) · resmigazete.gov.tr",
+         "turkiye.gov.tr ana sayfası (ekran görüntüsü, 05.12.2026)",
+         "Betriebsverfassungsgesetz § 87 (1) 6 · gesetze-im-internet.de (resmî metin; Türkçe çeviri Hegemon)",
+         "Amazon Web Services ve Google Cloud resmî kanallarındaki tanıtım kayıtları",
+         "\"Soviet Challenge\" (1962; Educational Films), Sovyet eğitim filmi \"ЭВМ\" (1986), National Educational Television \"Russia: The Unfinished Revolution\" (1968), TsSDF \"Brejnev\" (1976): archive.org",
+         "Moskova, Ocak 1959: ABD Ulusal Arşivi (NARA) · Güney Kore, Pohang: KTV e-영상역사관 (KOGL)",
+         "Wikimedia Commons: Walmart dağıtım merkezi, Tomah (Wikideas1, CC0) · Özbek SSC'de pamuk hasadı, 1974 (CC0) · çalar saat (Ricce, kamu malı) · IBM 650 (Mahlum, kamu malı) · Cahit Arf, 10 lira (TCMB, kamu malı)"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "muzik",
+      "baslik": "Müzik",
+      "not": "CC BY 4.0.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "\"SCP-x6x (Hopes)\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Clean Soul\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "'Katabasis I' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'Anabasis I' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'Passage Of Time' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'Signal to Noise' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'The Long Dark' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'Hiraeth' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'In This Moment' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'A Kind Of Hope' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görsel atıfları",
+      "not": "Yazar, lisans ve kaynak bağlantısı. Görseller video kadrajına göre kırpılmış olabilir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Kapak görselleri: TASS (CC BY 4.0), NOIRLab/NSF/AURA/T. Slovinský (CC BY 4.0), Pavel Kazachkov (CC BY 2.0), Carol M. Highsmith ve Cecil Stoughton (kamu malı), Leokand (CC0), Wikimedia Commons; kırpıldı ve renk ayarı yapıldı.",
+         "Radiolok · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:BESM-6_ACPY.jpg\">https://commons.wikimedia.org/wiki/File:BESM-6_ACPY.jpg</a>",
+         "Fred Grinberg / Фред Гринберг · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:RIAN_archive_884646_All-Union_institute_of_scientific_and_technical_information.jpg\">https://commons.wikimedia.org/wiki/File:RIAN_archive_884646_All-Union_institute_of_scientific_and_technical_information.jpg</a>",
+         "Alexander Mokletsov / Александр Моклецов · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:RIAN_archive_877560_Baikonur_launch_site.jpg\">https://commons.wikimedia.org/wiki/File:RIAN_archive_877560_Baikonur_launch_site.jpg</a>",
+         "Alexander Mokletsov / Александр Моклецов · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:RIAN_archive_879927_Baikonur_launch_ground.jpg\">https://commons.wikimedia.org/wiki/File:RIAN_archive_879927_Baikonur_launch_ground.jpg</a>",
+         "althistory.fandom.com · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%BB%D1%83%D1%88%D0%BA%D0%BE%D0%B2.jpg\">https://commons.wikimedia.org/wiki/File:%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%BB%D1%83%D1%88%D0%BA%D0%BE%D0%B2.jpg</a>",
+         "Xsandriel · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Institute_of_cybernetics,_Kyiv_(4).jpg\">https://commons.wikimedia.org/wiki/File:Institute_of_cybernetics,_Kyiv_(4).jpg</a>",
+         "Rama · CC BY-SA 3.0 fr · <a href=\"https://commons.wikimedia.org/wiki/File:CyberSyn-render-101.png\">https://commons.wikimedia.org/wiki/File:CyberSyn-render-101.png</a>",
+         "Farisori · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Cybersyn-detalle1.jpg\">https://commons.wikimedia.org/wiki/File:Cybersyn-detalle1.jpg</a>",
+         "wilford peloquin · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:71-2606_Novosibirsk,_USSR_1971_(51427664599).jpg\">https://commons.wikimedia.org/wiki/File:71-2606_Novosibirsk,_USSR_1971_(51427664599).jpg</a>",
+         "Panther · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Ural-1_Indicators.jpg\">https://commons.wikimedia.org/wiki/File:Ural-1_Indicators.jpg</a>",
+         "Panther · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Ural-1_front_view.jpg\">https://commons.wikimedia.org/wiki/File:Ural-1_front_view.jpg</a>",
+         "Radiolok · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:BESM-6_Politech_Museum_Moscow.jpg\">https://commons.wikimedia.org/wiki/File:BESM-6_Politech_Museum_Moscow.jpg</a>",
+         "Ludwig von Mises Institute · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Ludwig_von_Mises.jpg\">https://commons.wikimedia.org/wiki/File:Ludwig_von_Mises.jpg</a>",
+         "Willy Pragher · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:1979_Nobelpreistr%C3%A4gertagung_Physik;_Bayrisches_Fr%C3%BChst%C3%BCck_(26.6.79)-_Leonid_V._Kantorovich_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113936a.jpeg\">https://commons.wikimedia.org/wiki/File:1979_Nobelpreistr%C3%A4gertagung_Physik;_Bayrisches_Fr%C3%BChst%C3%BCck_(26.6.79)-_Leonid_V._Kantorovich_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._113936a.jpeg</a>",
+         "FastLizard4 · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Interface_Message_Processor_Front_Panel.jpg\">https://commons.wikimedia.org/wiki/File:Interface_Message_Processor_Front_Panel.jpg</a>",
+         "Biblioteca del Congreso Nacional de Chile · CC BY 3.0 cl · <a href=\"https://commons.wikimedia.org/wiki/File:Ernesto_Araneda_con_Salvador_Allende..jpg\">https://commons.wikimedia.org/wiki/File:Ernesto_Araneda_con_Salvador_Allende..jpg</a>",
+         "Ynosa · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Alexey_Ivakhnenko.gif\">https://commons.wikimedia.org/wiki/File:Alexey_Ivakhnenko.gif</a>",
+         "Living Computers: Museum+Labs · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Console,_IBM_System_360_Model_65.jpg\">https://commons.wikimedia.org/wiki/File:Console,_IBM_System_360_Model_65.jpg</a>",
+         "155LA3 · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:1%D0%9B%D0%91553_%D0%95%D0%A1_%D0%AD%D0%92%D0%9C_(cropped).jpg\">https://commons.wikimedia.org/wiki/File:1%D0%9B%D0%91553_%D0%95%D0%A1_%D0%AD%D0%92%D0%9C_(cropped).jpg</a>",
+         "Широков Роман (SysCat) · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Elektronika-Mk-60.jpg\">https://commons.wikimedia.org/wiki/File:Elektronika-Mk-60.jpg</a>",
+         "Ivan Petrovich Vtorov · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:1991-Barrikad-BelyDom.jpg\">https://commons.wikimedia.org/wiki/File:1991-Barrikad-BelyDom.jpg</a>",
+         "KabulEX · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Soviet_Store_Shelves.jpg\">https://commons.wikimedia.org/wiki/File:Soviet_Store_Shelves.jpg</a>",
+         "Anthony O'Neil · CC BY-SA 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:AMAZON_warehouse_-_geograph.org.uk_-_6437729.jpg\">https://commons.wikimedia.org/wiki/File:AMAZON_warehouse_-_geograph.org.uk_-_6437729.jpg</a>",
+         "Khoshhat · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Amazon-warehouse-Edmonton.jpg\">https://commons.wikimedia.org/wiki/File:Amazon-warehouse-Edmonton.jpg</a>",
+         "Dottor · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:J_Lucas_Ltd_1.JPG\">https://commons.wikimedia.org/wiki/File:J_Lucas_Ltd_1.JPG</a>",
+         "Willy Pragher · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:30._Tagung_1980_Chemiker;_Studentenabend-_am_Tisch_Friedrich_A._v._Hayek,_Frau_v._Hayek,_Manfred_Eigen,_Ernst_O._Fischer_in_R%C3%BCckansicht_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._117147b.jpeg\">https://commons.wikimedia.org/wiki/File:30._Tagung_1980_Chemiker;_Studentenabend-_am_Tisch_Friedrich_A._v._Hayek,_Frau_v._Hayek,_Manfred_Eigen,_Ernst_O._Fischer_in_R%C3%BCckansicht_-_LABW_-_Staatsarchiv_Freiburg_W_134_Nr._117147b.jpeg</a>",
+         "DALIBRI · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Naschmarkt_Wien_Mariahilf_002.jpg\">https://commons.wikimedia.org/wiki/File:Naschmarkt_Wien_Mariahilf_002.jpg</a>",
+         "Cushing Memorial Library and Archives, Texas A&amp;M · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Changing_control_panel_on_IBM_650_card_reader.jpg\">https://commons.wikimedia.org/wiki/File:Changing_control_panel_on_IBM_650_card_reader.jpg</a>",
+         "Yiğit Can GÜNÖNÜ · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:2._Meclis_Binas%C4%B1.jpg\">https://commons.wikimedia.org/wiki/File:2._Meclis_Binas%C4%B1.jpg</a>",
+         "Віктор Полянко · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Kyiv_-_Iarval_15a_Hlushkov.jpg\">https://commons.wikimedia.org/wiki/File:Kyiv_-_Iarval_15a_Hlushkov.jpg</a>",
+         "MSU80s · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:A.V._Petrosian_and_S.N._Mergelyan_with_Academician_Glushkov_at_the_Computing_Center_of_the_Armenian_Academy_of_Sciences.jpg\">https://commons.wikimedia.org/wiki/File:A.V._Petrosian_and_S.N._Mergelyan_with_Academician_Glushkov_at_the_Computing_Center_of_the_Armenian_Academy_of_Sciences.jpg</a>",
+         "Vladimir Vyatkin / Владимир Вяткин · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:RIAN_archive_872229_Keyboard_operator.jpg\">https://commons.wikimedia.org/wiki/File:RIAN_archive_872229_Keyboard_operator.jpg</a>",
+         "Steve Jurvetson · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg\">https://commons.wikimedia.org/wiki/File:Electronics_factory_in_Shenzhen.jpg</a>",
+         "Kristoffer Trolle · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:CRH_high-speed_train_at_Nanjing_South_Railway_Station_in_evening_light.jpg\">https://commons.wikimedia.org/wiki/File:CRH_high-speed_train_at_Nanjing_South_Railway_Station_in_evening_light.jpg</a>",
+         "Bror Brandt · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Karjaa_Telephone_1958_(JOKAVN4A1I42-2).tif\">https://commons.wikimedia.org/wiki/File:Karjaa_Telephone_1958_(JOKAVN4A1I42-2).tif</a>",
+         "T88288 · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Departure_hall_-_Istanbul_airport.jpg\">https://commons.wikimedia.org/wiki/File:Departure_hall_-_Istanbul_airport.jpg</a>",
+         "Nightflyer at German Wikipedia · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Fernschreiber_T100_Siemens.jpg\">https://commons.wikimedia.org/wiki/File:Fernschreiber_T100_Siemens.jpg</a>",
+         "Sergei Frolov,Soviet calculators Collection,<a href=\"http://www.rk86.com/frolov/\">http://www.rk86.com/frolov/</a> · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:E60M.JPG\">https://commons.wikimedia.org/wiki/File:E60M.JPG</a>",
+         "ehnmark · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg\">https://commons.wikimedia.org/wiki/File:Market_centre_in_Tokyo_stock_exchange.jpg</a>",
+         "Polygoon-Profilti / Nederlands Instituut voor Beeld en Geluid · CC BY-SA 3.0 nl · <a href=\"https://commons.wikimedia.org/wiki/File:Opening_gemeenschappelijk_administratie_kantoor_in_Amsterdam-526065.ogv\">https://commons.wikimedia.org/wiki/File:Opening_gemeenschappelijk_administratie_kantoor_in_Amsterdam-526065.ogv</a>",
+         "Polygoon-Profilti / Nederlands Instituut voor Beeld en Geluid · CC BY-SA 3.0 nl · <a href=\"https://commons.wikimedia.org/wiki/File:Russische_handelstentoonstelling-509064.ogv\">https://commons.wikimedia.org/wiki/File:Russische_handelstentoonstelling-509064.ogv</a>",
+         "Polygoon-Profilti / Nederlands Instituut voor Beeld en Geluid · CC BY-SA 3.0 nl · <a href=\"https://commons.wikimedia.org/wiki/File:Volautomatische_buizenfabriek-515747.ogv\">https://commons.wikimedia.org/wiki/File:Volautomatische_buizenfabriek-515747.ogv</a>",
+         "Konrad Gutkowski · CC BY 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:The_electric_teleprinter_Automatik_Lo_133_(2).webm\">https://commons.wikimedia.org/wiki/File:The_electric_teleprinter_Automatik_Lo_133_(2).webm</a>"
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Animasyon, harita ve grafikler Hegemon'un kendi üretimidir. Son güncelleme: 05.12.2026."
+   }
+  },
+  {
+   "id": "kira-neden-dusmuyor",
+   "no": 4,
+   "baslik": "Bu Kadar Ev Varken Kira Neden Düşmüyor?",
+   "tarih": "2026-11-29",
+   "sure": "24:40",
+   "youtube": "w8x5MwEgsqI",
+   "ozet": "Madrid'de polis, 87 yaşındaki Maricarmen Abascal'ı 70 yıldır yaşadığı evden çıkardı. İstanbul'da altı yılda asgari ücret 12 katına, kira 21 katına çıktı; üstelik konut sayısının hane sayısından yaklaşık 4 milyon fazla olduğu bir ülkede. Herkesin hazır bir suçlusu var: açgözlü ev sahibi, yabancı alıcı, göçmen, faiz. Bölüm dördünü de sorguya çekiyor ve asıl hikâyeyi altlarında buluyor: Son 50 yılda ev, içinde yaşanan bir yer olmaktan çıkıp içinde servet saklanan bir kasaya dönüştü. Bu kasayı piyasa tek başına kurmadı; devletler kurdu.",
+   "kesit": {
+    "yuzey": "Yetişilemeyen bir kira ve kapıya gelen bir tahliye heyeti.",
+    "kurum": "Barınmayı değil, varlığı güvence altına almayı seçmiş bir devlet.",
+    "altyapi": "Kâr edecek yer arayan paranın aktığı toprak ve o toprağın üzerinde birikimini saklayan milyonlarca sıradan aile.",
+    "cevap": "Kira maaşı geçti; çünkü ev bir kasaya dönüştü ve o kasanın değerini korumak, devletin de ev sahibi çoğunluğun da ortak çıkarı.",
+    "soru": "Çoğunluğun serveti evin fiyatındayken, evi ucuzlatmayı isteyecek bir çoğunluk nasıl kurulur?"
+   },
+   "itiraz": {
+    "baslik": "En güçlü itiraz: \"Sorun basit bir kıtlık\"",
+    "metin": "Ortodoks iktisada göre bütün bu kuramlara gerek yok; yeterince ev yapılmıyor, o kadar. Austin'in imar gevşetmesi, İspanya'nın hane-konut açığı ve 112 araştırmalık kira sınırı derlemesiyle sınandı. Sonuç: İtiraz tezi çürütmüyor ama bir yerini düzeltiyor. Ev yapmadan bu sorun çözülmez; kira sınırı tek başına çözüm değil, en fazla zaman kazandırır. Asıl soru evin kaç tane değil, ne için ve kimin için yapıldığı."
+   },
+   "senaryolar": [
+    "Hiçbir şey değişmez: Mülk mirasla el değiştiren bir ayrıcalığa, kiracılık kuşaktan kuşağa geçen bir statüye dönüşür; siyaset İspanya'daki gibi sertleşir.",
+    "Çin'in yolu: Kasa bir gün boşalır ve faturayı en son giren öder.",
+    "En zoru: Evin fiyatını çökertmeden, on yıllara yayarak onu yavaş yavaş kasa olmaktan çıkarmak.",
+    "Ya da özel mülkiyet ve serbest piyasa içinde bu sorunun bir çözümü zaten yoktur."
+   ],
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Yetmiş yıllık kapı"
+    },
+    {
+     "t": "3:02",
+     "baslik": "Dört durak"
+    },
+    {
+     "t": "6:18",
+     "baslik": "Devletin iki yüzü"
+    },
+    {
+     "t": "9:26",
+     "baslik": "Toprağın rantı, şehrin sahibi"
+    },
+    {
+     "t": "12:58",
+     "baslik": "Tapu, sosyal devletin yerine geçti"
+    },
+    {
+     "t": "15:34",
+     "baslik": "Ya mesele sadece ev yapmaksa?"
+    },
+    {
+     "t": "18:39",
+     "baslik": "Çıkış yolları ve dört senaryo"
+    },
+    {
+     "t": "22:47",
+     "baslik": "Tam kesit"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "0:14",
+     "metin": "Madrid Kiracılar Sendikası kaydı: Maricarmen Abascal'ın kapısı."
+    },
+    {
+     "t": "0:30",
+     "metin": "İstanbul: altı yılda asgari ücret 12, kira 21 katına."
+    },
+    {
+     "t": "2:11",
+     "metin": "31 milyon konut, 27 milyon hane: Ev var; mesele evlerin ne olduğu."
+    },
+    {
+     "t": "3:09",
+     "metin": "Dört durak: Engels 1872, Kızıl Viyana 1919, Thatcher 1980, Wall Street 2008."
+    },
+    {
+     "t": "5:38",
+     "metin": "BM Konut Hakkı Özel Raportörü Leilani Farha: 163 trilyon dolar."
+    },
+    {
+     "t": "7:13",
+     "metin": "1984 Toplu Konut Fonu ve kooperatiflerin yükselişi, düşüşü."
+    },
+    {
+     "t": "8:01",
+     "metin": "486 kiracı haneye bir kiralık sosyal konut."
+    },
+    {
+     "t": "9:59",
+     "metin": "Harvey'nin süngeri ve Neil Smith'in rant açığı."
+    },
+    {
+     "t": "10:38",
+     "metin": "Sulukule: 300 aileden 6 ay sonra 27'si kaldı."
+    },
+    {
+     "t": "13:36",
+     "metin": "Varlığa dayalı refah ve büyük takas."
+    },
+    {
+     "t": "16:01",
+     "metin": "Karşı tez: Austin'in imar gevşetmesi."
+    },
+    {
+     "t": "16:59",
+     "metin": "Kira sınırı: 112 araştırmalık derleme."
+    },
+    {
+     "t": "20:04",
+     "metin": "Sovyet ve Çin deneyleri; Evergrande'nin tasfiyesi."
+    },
+    {
+     "t": "21:26",
+     "metin": "Üç ders ve dört senaryo."
+    }
+   ],
+   "muzik": "Kevin MacLeod ve Scott Buckley, CC BY 4.0",
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "kaynaklar",
+      "baslik": "Kaynaklar",
+      "not": "Videodaki her olgusal iddia için kullanılan haber, veri ve akademik kaynaklar, anlatı sırasıyla.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "eldiario.es 25.09.2026; El Diario de Madrid 07.10.2026; Chequeado; en.wikipedia &quot;2026 Spanish housing protests&quot;",
+         "MelillaHoy (hukuki özet); Chequeado; El Diario de Madrid",
+         "Chequeado; MelillaHoy; El Diario de Madrid; moncloa.com",
+         "MelillaHoy; El Diario de Madrid",
+         "El Diario de Madrid; Chequeado; minuto60",
+         "eldiario.es; El Imparcial; Chequeado; El Mundo",
+         "en.wikipedia; minuto60; AP (Fortune 24.10.2026)",
+         "Chequeado; en.wikipedia; Yahoo Noticias",
+         "AP (Fortune 24.10.2026); aroundprague.cz; theukpulse",
+         "marxists.org/archive/marx/works/1872/housing-question/ch02.htm",
+         "Wiener Wohnen, <i>Municipal Housing in Vienna</i> (61.000+); en.wikipedia &quot;Housing in Vienna&quot; (60.000)",
+         "CIH, UK Housing Review 2026 (26.03.2026); HuffPost UK / Inside Housing (2017)",
+         "CoreLogic (BusinessWire 14.03.2017); Calculated Risk",
+         "eldiario.es; Público; Vozpópuli",
+         "UN News 02.03.2017; A/HRC/34/51; TWN / Social Watch",
+         "Eurostat haber 07.04.2026; Brussels Times 07.04.2026",
+         "BETAM, Konut Piyasası Görünümü Ocak 2021; BETAM sahibindex Kiralık Konut Piyasası Görünümü Kasım 2026",
+         "Housing Europe, <i>State of Housing 2025</i> Türkiye (Bakan Yardımcısı, Ekim 2025); Dünya (Bakan Kurum, AA, Ağustos 2025); TÜİK İstatistiklerle Aile 2025",
+         "Dünya; TRT Haber / AA (07.07.2017); TÜİK 2025",
+         "<i>In Defense of Housing</i> (Verso, 2016); Verso blog 22.11.2016",
+         "idealista (md. 47 metni); madrid.es; Anayasa Mahkemesi kararlarında md. 57 lafzı",
+         "H. Koç, <i>İDEALKENT</i> 13(37), 2022, s. 2012–2013; Housing Europe 2025",
+         "Koç 2022, s. 2014–2016",
+         "toki.gov.tr 09.10.2026; Son Dakika",
+         "CNN Türk 25.04.2026; NTV; Housing Europe 2025",
+         "TÜİK İstatistiklerle Aile 2025 (alomaliye 12.05.2026; Habertürk); Sözcü 25.08.2026",
+         "BloombergHT 29.06.2020; Habertürk (TÜİK Temmuz 2020); Medyascope 17.08.2020",
+         "alomaliye 20.01.2026; Dünya; Evrensel 19.05.2025",
+         "TÜİK; Habertürk 12.05.2026; Sözcü; Housing Europe",
+         "A. Aktaş, Ekonomi Gazetesi 22.09.2025; 10Haber 01.01.2025 (TÜİK)",
+         "&quot;The Right to the City&quot;, <i>NLR</i> 53 (2008); <i>Asi Şehirler</i> (Metis) 1. bölüm; <i>The New Imperialism</i> (2003)",
+         "N. Smith, &quot;Toward a Theory of Gentrification&quot;, <i>JAPA</i> 45(4), 1979",
+         "Hürriyet Daily News 26.03.2009 (300 aile, 27 aile); OBC Transeuropa, F. Mat, &quot;The New Istanbul&quot;, 02.09.2009; Babelmed, Ö. Pınar, 16.06.2015",
+         "A. Buğra, <i>IJURR</i> 22(2), 1998; Ç. Keyder",
+         "Kuyucu ve Ünsal, <i>Urban Studies</i> 47(7), 2010, s. 1479–1499",
+         "ANIL; Sénat raporu r20-614",
+         "Wiener Wohnen; en.wikipedia &quot;Housing in Vienna&quot; (2020 tablosu %43,3; &quot;yaklaşık %60&quot;)",
+         "TÜİK (alomaliye 17.01.2023 ve 20.01.2026); Ekonomi Gazetesi",
+         "Infobae 18.06.2026",
+         "INE (Valencia Plaza 30.06.2023); Vozpópuli",
+         "Infobae; Deia; Observatorio Inmobiliario (18.06.2026)",
+         "J. Kemeny, <i>The Myth of Home Ownership</i> (1981); F. Castles, &quot;The Really Big Trade-Off&quot;, <i>Acta Politica</i> 33 (1998)",
+         "TÜİK Hanehalkı Tüketim Harcaması 2025 (alomaliye 02.06.2026; Sözcü; Ekonomim)",
+         "K. Kholodilin, <i>Journal of Housing Economics</i> 63 (2024); DIW; NAHB Eye on Housing",
+         "Diamond, McQuade, Qian, <i>AER</i> 109(9), 2019; NBER w24181",
+         "Pew, 18.03.2026; Texas Tribune",
+         "Housing Europe 2025; NTV; Hukuki Haber",
+         "Emlakkulisi 06.11.2024; BirGün 27.11.2025",
+         "BirGün 17.11.2026; RayHaber; BETAM Kasım 2026",
+         "MSU &quot;Seventeen Moments&quot; (Siegelbaum); Colgate &quot;Communal Living in Russia&quot;; S. Harris, <i>Communism on Tomorrow Street</i> (2013)",
+         "CNN 17.05.2026; Caixin 21.01.2026 (NBS)",
+         "Bloomberg 18.10.2017; China Daily",
+         "Emlak Vergisi Kanunu Genel Tebliği Seri No 88; Dünya",
+         "Ara 07.10.2026; Demócrata; en.wikipedia",
+         "Dünya (N. Bakır); Evrensel 19.05.2025",
+         "Cole, Powell, Sanderson, <i>Sociological Research Online</i> 21(2), 2016; Resolution Foundation, <i>Home Affront</i> (2017)",
+         "The World (PRI) 30.07.2016; HUD User &quot;Vienna&#x27;s Unique Social Housing Program&quot;",
+         "BETAM kiralık konut raporları; Kholodilin 2024 (genel bulgu)",
+         "Habertürk 12.05.2026 (TÜİK)",
+         "SteelRadar (TCMB KFE, Aralık 2020); Capital, &quot;Konut fiyatlarında yıllık artış yüzde 30 oldu&quot;",
+         "Yeni Asır 11.04.2026 (İçişleri Bakanı); NTV 04.05.2026 (İçişleri Bakanlığı); Diken 02.06.2021 (3.672.646)",
+         "Balkan, Tok, Torun, Tümen, &quot;Immigration, Housing Rents, and Residential Segregation: Evidence from Syrian Refugees in Turkey&quot;, IZA DP 11611 (2018)",
+         "voanews.com/terms-use-and-privacy-notice; lamoncloa.gob.es &quot;Legal Notice&quot;; support.google.com/youtube/answer/2797468 ve /6013276; eldiario.es/aviso-legal-eldiario-es; elsaltodiario.com/info/aviso-legal",
+         "Real Decreto, BOE 06.10.2026 (Legal Today); Diario de León",
+         "Dünya, &quot;Tahliye taahhüdünü imzalamayana ev yok&quot;; Sözcü 25.10.2023; Adalet Bakanı açıklaması (Türkiye gazetesi; CNN Türk)",
+         "Pew 18.03.2026; Texas Tribune 22.01.2025; Multifamily Dive; Community Impact",
+         "Eurostat 2024 (Brussels Times; Croatia Week)",
+         "1977 Anayasası metni (Bucknell Üniversitesi arşivi; marxists.org)",
+         "Rossiyskaya Gazeta; RBK",
+         "marxists.org ch02",
+         "Sindicato de Inquilinas e Inquilinos de Madrid (X, 22.09.2026) · <a href=\"https://x.com/InquilinatoMad/status/2102532857331945830\">https://x.com/InquilinatoMad/status/2102532857331945830</a>",
+         "La Moncloa (05.10.2026) · <a href=\"https://www.youtube.com/watch?v=W36hgLBgn4E\">https://www.youtube.com/watch?v=W36hgLBgn4E</a>",
+         "UN Human Rights (OHCHR) · Leilani Farha · <a href=\"https://www.youtube.com/watch?v=wMt8h9rnxYg\">https://www.youtube.com/watch?v=wMt8h9rnxYg</a>",
+         "Congreso de los Diputados (02.10.2026) · <a href=\"https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=400&amp;codSesion=203&amp;idLegislaturaElegida=15&amp;fechaSesion=02/10/2026\">https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=400&amp;codSesion=203&amp;idLegislaturaElegida=15&amp;fechaSesion=02/10/2026</a>",
+         "Sindicato de Inquilinas e Inquilinos de Madrid (X, 26.09.2026) · <a href=\"https://x.com/InquilinatoMad/status/2103837292519448662\">https://x.com/InquilinatoMad/status/2103837292519448662</a>",
+         "Barınamayanlar (X, 19.09.2021; Yoğurtçu Parkı nöbeti) · <a href=\"https://x.com/barinamayanlar/status/1439729704718712832\">https://x.com/barinamayanlar/status/1439729704718712832</a>",
+         "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (YouTube, 27.06.2019; TOKİ Başakşehir-Kayabaşı kura çekimi) · <a href=\"https://www.youtube.com/watch?v=eBgU8rTU66M\">https://www.youtube.com/watch?v=eBgU8rTU66M</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gercek-ses",
+      "baslik": "Gerçek ses kayıtları",
+      "not": "Zaman damgası videodaki yerini gösterir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "0:14 Sindicato de Inquilinas e Inquilinos de Madrid · <a href=\"https://x.com/InquilinatoMad/status/2102532857331945830\">https://x.com/InquilinatoMad/status/2102532857331945830</a>",
+         "0:25 La Moncloa (05.10.2026) · <a href=\"https://www.youtube.com/watch?v=W36hgLBgn4E\">https://www.youtube.com/watch?v=W36hgLBgn4E</a>",
+         "5:38 UN Human Rights (OHCHR) · Leilani Farha · <a href=\"https://www.youtube.com/watch?v=wMt8h9rnxYg\">https://www.youtube.com/watch?v=wMt8h9rnxYg</a>",
+         "7:40 T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı · <a href=\"https://www.youtube.com/watch?v=eBgU8rTU66M\">https://www.youtube.com/watch?v=eBgU8rTU66M</a>",
+         "21:44 Congreso de los Diputados (02.10.2026) · <a href=\"https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=400&amp;codSesion=203&amp;idLegislaturaElegida=15&amp;fechaSesion=02/10/2026\">https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=400&amp;codSesion=203&amp;idLegislaturaElegida=15&amp;fechaSesion=02/10/2026</a>",
+         "23:58 Sindicato de Inquilinas e Inquilinos de Madrid · <a href=\"https://x.com/InquilinatoMad/status/2103837292519448662\">https://x.com/InquilinatoMad/status/2103837292519448662</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "kurum",
+      "baslik": "Kurum ve sivil kuruluş kayıtları",
+      "not": "Kendi yayınlarından kısa alıntı.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Sindicato de Inquilinas e Inquilinos de Madrid · <a href=\"https://x.com/InquilinatoMad/status/2102532857331945830\">https://x.com/InquilinatoMad/status/2102532857331945830</a>",
+         "Sindicato de Inquilinas e Inquilinos de Madrid · <a href=\"https://x.com/InquilinatoMad/status/2102631567600324789\">https://x.com/InquilinatoMad/status/2102631567600324789</a>",
+         "UN Human Rights (OHCHR) · Leilani Farha · <a href=\"https://www.youtube.com/watch?v=wMt8h9rnxYg\">https://www.youtube.com/watch?v=wMt8h9rnxYg</a>",
+         "UN Human Rights (OHCHR) · <a href=\"https://www.youtube.com/watch?v=N0QlmiFd_us\">https://www.youtube.com/watch?v=N0QlmiFd_us</a>",
+         "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı (YouTube, 27.06.2019) · <a href=\"https://www.youtube.com/watch?v=eBgU8rTU66M\">https://www.youtube.com/watch?v=eBgU8rTU66M</a>",
+         "T.C. Toplu Konut İdaresi (TOKİ) · <a href=\"https://www.youtube.com/watch?v=3d-Azv4Ie5Q\">https://www.youtube.com/watch?v=3d-Azv4Ie5Q</a>",
+         "Yükleyen: Nejla Osseiran (Sulukule Çocuk Sanat Atölyesi; künyede Sulukule Platformu) · yapım: &quot;Sulukule: Kimin İçin Dönüşüm?&quot; belgeseli (çekim ≈2008–09; yükleme 11.07.2025) · <a href=\"https://www.youtube.com/watch?v=KK268QyZU88\">https://www.youtube.com/watch?v=KK268QyZU88</a>",
+         "Barınamayanlar Hareketi (@barinamayanlar) · <a href=\"https://x.com/barinamayanlar/status/1439750116366299139\">https://x.com/barinamayanlar/status/1439750116366299139</a>",
+         "Barınamayanlar (X, 19.09.2021) · <a href=\"https://x.com/barinamayanlar/status/1439729704718712832\">https://x.com/barinamayanlar/status/1439729704718712832</a>",
+         "Barınamayanlar Hareketi (@barinamayanlar) · <a href=\"https://x.com/barinamayanlar/status/1439783337778888709\">https://x.com/barinamayanlar/status/1439783337778888709</a>",
+         "T.C. Toplu Konut İdaresi (TOKİ) · <a href=\"https://www.youtube.com/watch?v=cBUhP7AZb8k\">https://www.youtube.com/watch?v=cBUhP7AZb8k</a>",
+         "T.C. Toplu Konut İdaresi (TOKİ) · <a href=\"https://www.youtube.com/watch?v=l64mfrmaNtU\">https://www.youtube.com/watch?v=l64mfrmaNtU</a>",
+         "Sindicato de Inquilinas e Inquilinos de Madrid (X, 26.09.2026) · <a href=\"https://x.com/InquilinatoMad/status/2103837292519448662\">https://x.com/InquilinatoMad/status/2103837292519448662</a>",
+         "Sindicato de Inquilinas e Inquilinos de Madrid (X, 23.09.2026) · <a href=\"https://x.com/InquilinatoMad/status/2102840973177082106\">https://x.com/InquilinatoMad/status/2102840973177082106</a>",
+         "Sindicato de Inquilinas e Inquilinos de Madrid (YouTube, 07.04.2025) · <a href=\"https://www.youtube.com/watch?v=IenFbzUiO38\">https://www.youtube.com/watch?v=IenFbzUiO38</a>",
+         "Sindicat de Llogateres de Catalunya (YouTube, 23.11.2025; 23.11.2024 yürüyüşü) · <a href=\"https://www.youtube.com/watch?v=tkv7mlo24S4\">https://www.youtube.com/watch?v=tkv7mlo24S4</a>",
+         "Sindicat de Llogateres de Catalunya (YouTube, 09.04.2025; 05.04.2025 yürüyüşü) · <a href=\"https://www.youtube.com/watch?v=vUOxtpCQSO8\">https://www.youtube.com/watch?v=vUOxtpCQSO8</a>",
+         "T.C. Toplu Konut İdaresi (TOKİ) · <a href=\"https://www.youtube.com/watch?v=-yh_4bv3uIk\">https://www.youtube.com/watch?v=-yh_4bv3uIk</a>",
+         "T.C. Toplu Konut İdaresi (TOKİ) · <a href=\"https://www.youtube.com/watch?v=uEtnRmiz9-g\">https://www.youtube.com/watch?v=uEtnRmiz9-g</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "film",
+      "baslik": "Film kesitleri",
+      "not": "Eleştiri ve inceleme amacıyla, sessiz, birkaç saniyelik kesitler; resmî fragman ve klip kanallarından.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "The Big Short (2015, Adam McKay) · <a href=\"https://www.youtube.com/watch?v=vgqG3ITMv1Q\">https://www.youtube.com/watch?v=vgqG3ITMv1Q</a>",
+         "99 Homes (2015, Ramin Bahrani) · <a href=\"https://www.youtube.com/watch?v=OkERMkCCd2s\">https://www.youtube.com/watch?v=OkERMkCCd2s</a>",
+         "The Big Short (2015, Adam McKay) · <a href=\"https://www.youtube.com/watch?v=Nxf2NP76zS8\">https://www.youtube.com/watch?v=Nxf2NP76zS8</a>",
+         "Les Misérables (2019, Ladj Ly) · <a href=\"https://www.youtube.com/watch?v=r1kVRhhoLCg\">https://www.youtube.com/watch?v=r1kVRhhoLCg</a>",
+         "I, Daniel Blake (2016, Ken Loach) · <a href=\"https://www.youtube.com/watch?v=ahWgxw9E_h4\">https://www.youtube.com/watch?v=ahWgxw9E_h4</a>",
+         "Rosie (2018, Paddy Breathnach) · <a href=\"https://www.youtube.com/watch?v=uxVmvApi8Wg\">https://www.youtube.com/watch?v=uxVmvApi8Wg</a>",
+         "Techo y comida (2015, Juan Miguel del Castillo) · <a href=\"https://www.youtube.com/watch?v=WhVDP0TuIIQ\">https://www.youtube.com/watch?v=WhVDP0TuIIQ</a>",
+         "Ekümenopolis: Ucu Olmayan Şehir (2011, İmre Azem) · <a href=\"https://www.youtube.com/watch?v=LihJZCH4jzQ\">https://www.youtube.com/watch?v=LihJZCH4jzQ</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "muzik",
+      "baslik": "Müzik",
+      "not": "CC BY 4.0.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "&quot;Lost Time&quot; Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "&quot;Dark Times&quot; Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "&quot;Man Down&quot; Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "&quot;String Impromptu Number 1&quot; Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "&#x27;Hiraeth&#x27; by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "&#x27;Katabasis I&#x27; by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "&#x27;The Long Dark&#x27; by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "&#x27;Anabasis I&#x27; by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "&#x27;Signal to Noise&#x27; by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "&#x27;In This Moment&#x27; by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görsel ve ses atıfları",
+      "not": "Lisans ve yapılan değişiklik her satırda belirtilmiştir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Kapak görselleri: buzkozan (CC BY 3.0), Dor Shabashewitz (CC BY 4.0), Sakaerka (CC BY 4.0), dysturb (CC BY 2.0), W. E. Debenham ve Gustave Doré (kamu malı), Wikimedia Commons; kırpıldı ve renk ayarı yapıldı.",
+         "C.Stadler/Bwag · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Karl-Marx-Hof.JPG\">https://commons.wikimedia.org/wiki/File:D%C3%B6bling_(Wien)_-_Karl-Marx-Hof.JPG</a> · kırpıldı, ton ayarlandı",
+         "Linie29 · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Karl-Marx-Hof_Durchgang.jpg\">https://commons.wikimedia.org/wiki/File:Karl-Marx-Hof_Durchgang.jpg</a> · kırpıldı, ton ayarlandı",
+         "Gerald Wintersperger · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_-_Ansicht_Innenhof.jpg\">https://commons.wikimedia.org/wiki/File:Karl_Marx_Hof_-_Ansicht_Innenhof.jpg</a> · kırpıldı, ton ayarlandı",
+         "Ewald Judt · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:1210_Jedleseerstra%C3%9Fe_66-94_-_Karl_Seitz-Hof_-_Hofuhr_IMG_0594.jpg\">https://commons.wikimedia.org/wiki/File:1210_Jedleseerstra%C3%9Fe_66-94_-_Karl_Seitz-Hof_-_Hofuhr_IMG_0594.jpg</a>",
+         "Jwslubbock · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Algar_House,_Webber_Row_London_County_Council_Estate.jpg\">https://commons.wikimedia.org/wiki/File:Algar_House,_Webber_Row_London_County_Council_Estate.jpg</a> · kırpıldı, ton ayarlandı",
+         "Seraksin · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Ankara_Bat%C4%B1kent_Rekreasyon_Alan%C4%B1_Havuzu.jpg\">https://commons.wikimedia.org/wiki/File:Ankara_Bat%C4%B1kent_Rekreasyon_Alan%C4%B1_Havuzu.jpg</a> · kırpıldı, ton ayarlandı",
+         "Maurice Flesier · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:A_squatter%27s_house_in_Istanbul.jpg\">https://commons.wikimedia.org/wiki/File:A_squatter%27s_house_in_Istanbul.jpg</a> · kırpıldı, ton ayarlandı",
+         "Jwslubbock · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Istanbul_photos_by_J.Lubbock_2015_533.jpg\">https://commons.wikimedia.org/wiki/File:Istanbul_photos_by_J.Lubbock_2015_533.jpg</a> · kırpıldı, ton ayarlandı",
+         "TrainSimFan · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Bloc_P10,_Bucharest.jpg\">https://commons.wikimedia.org/wiki/File:Bloc_P10,_Bucharest.jpg</a> · kırpıldı, ton ayarlandı",
+         "Gabriel · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Bucharest,_Romania_-_panorama_-a.jpg\">https://commons.wikimedia.org/wiki/File:Bucharest,_Romania_-_panorama_-a.jpg</a>",
+         "Windmemories · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:20210305_Residential_buildings_developed_by_Evergrande_in_Yuanyang.jpg\">https://commons.wikimedia.org/wiki/File:20210305_Residential_buildings_developed_by_Evergrande_in_Yuanyang.jpg</a> · kırpıldı, ton ayarlandı",
+         "Thomas Ledl · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Reumannhof,_Durchgang_mit_Bautafel.jpg\">https://commons.wikimedia.org/wiki/File:Reumannhof,_Durchgang_mit_Bautafel.jpg</a> · kırpıldı, ton ayarlandı",
+         "No machine-readable author provided. Nioux assumed (based on copyright claims). · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:GrandeBorneEcoleBuffle2.jpg\">https://commons.wikimedia.org/wiki/File:GrandeBorneEcoleBuffle2.jpg</a> · kırpıldı, ton ayarlandı",
+         "Thomas Taylor Hammond (1920-1993) · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Hammond_Slides_Baku_11.jpg\">https://commons.wikimedia.org/wiki/File:Hammond_Slides_Baku_11.jpg</a> · kırpıldı, ton ayarlandı",
+         "La Moncloa (İspanya Hükümeti resmî kanalı), 05.10.2026 · Attribution: reuse permitted citing source and date (La Moncloa aviso legal) · <a href=\"https://www.youtube.com/watch?v=W36hgLBgn4E\">https://www.youtube.com/watch?v=W36hgLBgn4E</a>",
+         "Kidfly182 · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:745_Seventh_Avenue.jpg\">https://commons.wikimedia.org/wiki/File:745_Seventh_Avenue.jpg</a> · kırpıldı, ton ayarlandı",
+         "Herzi Pinki · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Gemeindebau_Penzinger_Stra%C3%9Fe_33-37,_Vienna_05.jpg\">https://commons.wikimedia.org/wiki/File:Gemeindebau_Penzinger_Stra%C3%9Fe_33-37,_Vienna_05.jpg</a> · kırpıldı, ton ayarlandı",
+         "Vilacor · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Edificio_Girasol_03.jpg\">https://commons.wikimedia.org/wiki/File:Edificio_Girasol_03.jpg</a> · kırpıldı, ton ayarlandı",
+         "Miles Glendinning · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Tower_Block_UK_photo_l21-05.jpg\">https://commons.wikimedia.org/wiki/File:Tower_Block_UK_photo_l21-05.jpg</a>",
+         "Rosso Robot · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:2020-05-16_Hans-Binder-Hof_front_Lindengasse.jpg\">https://commons.wikimedia.org/wiki/File:2020-05-16_Hans-Binder-Hof_front_Lindengasse.jpg</a> · kırpıldı, ton ayarlandı",
+         "Chabe01 · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Rame_Tramway_Station_Tramway_IdF_Ligne_5_Loch%C3%A8res_-_Sarcelles_(FR95)_-_2022-01-01_-_1.jpg\">https://commons.wikimedia.org/wiki/File:Rame_Tramway_Station_Tramway_IdF_Ligne_5_Loch%C3%A8res_-_Sarcelles_(FR95)_-_2022-01-01_-_1.jpg</a> · kırpıldı, ton ayarlandı",
+         "Dtobias · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Austonian-construction.jpg\">https://commons.wikimedia.org/wiki/File:Austonian-construction.jpg</a> · kırpıldı, ton ayarlandı",
+         "Thomas Taylor Hammond (1920-1993) · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Hammond_Slides_Central_Asia_Unlabeled_42.jpg\">https://commons.wikimedia.org/wiki/File:Hammond_Slides_Central_Asia_Unlabeled_42.jpg</a> · kırpıldı, ton ayarlandı",
+         "Homoatrox · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Klumava_Street_social_housing.jpg\">https://commons.wikimedia.org/wiki/File:Klumava_Street_social_housing.jpg</a> · kırpıldı, ton ayarlandı",
+         "İce.MaN070 · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Selami_Ali_%C3%9Csk%C3%BCdar,%C4%B0stanbul.jpg\">https://commons.wikimedia.org/wiki/File:Selami_Ali_%C3%9Csk%C3%BCdar,%C4%B0stanbul.jpg</a> · kırpıldı, ton ayarlandı",
+         "Antoloji · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:An_apartment_in_Balat.jpg\">https://commons.wikimedia.org/wiki/File:An_apartment_in_Balat.jpg</a> · kırpıldı, ton ayarlandı",
+         "Dor Shabashewitz · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Bal%C4%B1kesir_apartment_building_in_Istanbul.jpg\">https://commons.wikimedia.org/wiki/File:Bal%C4%B1kesir_apartment_building_in_Istanbul.jpg</a>",
+         "Ibrahim Husain Meraj · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Buildings_in_Istanbul_00.JPG\">https://commons.wikimedia.org/wiki/File:Buildings_in_Istanbul_00.JPG</a> · kırpıldı, ton ayarlandı",
+         "Larry D. Moore · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Tower_Crane_on_Austin_High_Rise_2020.jpg\">https://commons.wikimedia.org/wiki/File:Tower_Crane_on_Austin_High_Rise_2020.jpg</a>",
+         "Larry D. Moore · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:21st_street_coop_austin_2014.jpg\">https://commons.wikimedia.org/wiki/File:21st_street_coop_austin_2014.jpg</a>",
+         "Luis García (Zaqarbal) · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Calle_de_Espalter_13-15_(Madrid)_01.jpg\">https://commons.wikimedia.org/wiki/File:Calle_de_Espalter_13-15_(Madrid)_01.jpg</a> · kırpıldı, ton ayarlandı",
+         "Luis García (Zaqarbal) · CC BY-SA 3.0 es · <a href=\"https://commons.wikimedia.org/wiki/File:Calle_de_Montalb%C3%A1n_n%C2%BA_5_(Madrid)_01.jpg\">https://commons.wikimedia.org/wiki/File:Calle_de_Montalb%C3%A1n_n%C2%BA_5_(Madrid)_01.jpg</a> · kırpıldı, ton ayarlandı",
+         "Luis García (Zaqarbal) · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Calle_Alcal%C3%A1_121_(Madrid)_01.jpg\">https://commons.wikimedia.org/wiki/File:Calle_Alcal%C3%A1_121_(Madrid)_01.jpg</a> · kırpıldı, ton ayarlandı",
+         "White Cat · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:2007_General_Election_of_Turkey_-_Voting_1_(2007-07-22).jpg\">https://commons.wikimedia.org/wiki/File:2007_General_Election_of_Turkey_-_Voting_1_(2007-07-22).jpg</a> · kırpıldı, ton ayarlandı",
+         "Hegemon · Kendi üretim (Hegemon motoru); harita verisi © OpenStreetMap katkıcıları (ODbL) + JRC GHSL (CC BY 4.0)",
+         "Mostafameraji · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Istanbul_01.ogv\">https://commons.wikimedia.org/wiki/File:Istanbul_01.ogv</a> · kırpıldı, ton ayarlandı",
+         "Lars Plougmann · CC BY-SA 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Austin,_Texas_filmed_with_a_drone.webm\">https://commons.wikimedia.org/wiki/File:Austin,_Texas_filmed_with_a_drone.webm</a> · kırpıldı, ton ayarlandı",
+         "Jwslubbock · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:A_street_in_Tarlaba%C5%9F%C4%B1,_Istanbul.jpg\">https://commons.wikimedia.org/wiki/File:A_street_in_Tarlaba%C5%9F%C4%B1,_Istanbul.jpg</a> · kırpıldı, ton ayarlandı",
+         "Dosseman · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Istanbul_Tarlaba%C5%9F%C4%B1_4668.jpg\">https://commons.wikimedia.org/wiki/File:Istanbul_Tarlaba%C5%9F%C4%B1_4668.jpg</a> · kırpıldı, ton ayarlandı",
+         "Baytownbert · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Austin_Texas_Crane_10-2008.jpg\">https://commons.wikimedia.org/wiki/File:Austin_Texas_Crane_10-2008.jpg</a> · kırpıldı, ton ayarlandı",
+         "Larry D. Moore · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Congress_Avenue_Austin_1600_to_1800_Blocks_Construction.jpg\">https://commons.wikimedia.org/wiki/File:Congress_Avenue_Austin_1600_to_1800_Blocks_Construction.jpg</a>",
+         "LumHoTsing · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Abandoned_building,Huadu,Canton.jpeg\">https://commons.wikimedia.org/wiki/File:Abandoned_building,Huadu,Canton.jpeg</a> · kırpıldı, ton ayarlandı",
+         "Asqueladd · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Calle_del_Alcalde_S%C3%A1inz_de_Baranda.JPG\">https://commons.wikimedia.org/wiki/File:Calle_del_Alcalde_S%C3%A1inz_de_Baranda.JPG</a> · kırpıldı, ton ayarlandı",
+         "Vilacor · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Portal_de_Entrada_al_edificio_de_viviendas_en_la_calle_Antonio_Zapata_7._Barrio_de_Prosperidad._Madrid.jpg\">https://commons.wikimedia.org/wiki/File:Portal_de_Entrada_al_edificio_de_viviendas_en_la_calle_Antonio_Zapata_7._Barrio_de_Prosperidad._Madrid.jpg</a>",
+         "Asqueladd · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Esquina_de_Narv%C3%A1ez_con_Duque_de_Sesto,_Madrid.JPG\">https://commons.wikimedia.org/wiki/File:Esquina_de_Narv%C3%A1ez_con_Duque_de_Sesto,_Madrid.JPG</a> · kırpıldı, ton ayarlandı",
+         "Özgür Arda BAYRAM · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Apartman_%E2%80%94_Rasimpa%C5%9Fa,_Karakolhane,_4.jpg\">https://commons.wikimedia.org/wiki/File:Apartman_%E2%80%94_Rasimpa%C5%9Fa,_Karakolhane,_4.jpg</a> · kırpıldı, ton ayarlandı",
+         "UstunMouintain2007 · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Kad%C4%B1k%C3%B6y%E2%80%99de_Halil_Ethem_Sokak%E2%80%99ta_bulunan_dairesel_apartman.jpg\">https://commons.wikimedia.org/wiki/File:Kad%C4%B1k%C3%B6y%E2%80%99de_Halil_Ethem_Sokak%E2%80%99ta_bulunan_dairesel_apartman.jpg</a> · kırpıldı, ton ayarlandı",
+         "Allen Turner · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:4._Levent_-_panoramio.jpg\">https://commons.wikimedia.org/wiki/File:4._Levent_-_panoramio.jpg</a> · kırpıldı, ton ayarlandı",
+         "Antoloji · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:4._Levent_g%C3%B6kdelenler.jpg\">https://commons.wikimedia.org/wiki/File:4._Levent_g%C3%B6kdelenler.jpg</a> · kırpıldı, ton ayarlandı",
+         "Nemo bis · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:2017_views_of_Vienna_33.jpg\">https://commons.wikimedia.org/wiki/File:2017_views_of_Vienna_33.jpg</a> · kırpıldı, ton ayarlandı",
+         "Nemo bis · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:2017_views_of_Vienna_35.jpg\">https://commons.wikimedia.org/wiki/File:2017_views_of_Vienna_35.jpg</a> · kırpıldı, ton ayarlandı",
+         "Globulenoire · CC BY-SA 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Malatia-SebastiaYerevan.JPG\">https://commons.wikimedia.org/wiki/File:Malatia-SebastiaYerevan.JPG</a> · kırpıldı, ton ayarlandı",
+         "Nikolai Bulykin · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%B9%D0%BA%D0%BE%D0%BD%D1%83%D1%80,_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%91%D0%B2%D0%B0_14.jpg\">https://commons.wikimedia.org/wiki/File:%D0%91%D0%B0%D0%B9%D0%BA%D0%BE%D0%BD%D1%83%D1%80,_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D1%91%D0%B2%D0%B0_14.jpg</a> · kırpıldı, ton ayarlandı",
+         "MottaW · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:M-viviendas-sociales-obras-villadiego-junio-2025-a.jpg\">https://commons.wikimedia.org/wiki/File:M-viviendas-sociales-obras-villadiego-junio-2025-a.jpg</a>",
+         "David Howard · CC BY-SA 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Council_estate_on_Carlton_Vale,_Kilburn_-_geograph.org.uk_-_6738819.jpg\">https://commons.wikimedia.org/wiki/File:Council_estate_on_Carlton_Vale,_Kilburn_-_geograph.org.uk_-_6738819.jpg</a> · kırpıldı, ton ayarlandı",
+         "Jwslubbock · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Dauncey_House,_Webber_Row_London_County_Council_Estate.jpg\">https://commons.wikimedia.org/wiki/File:Dauncey_House,_Webber_Row_London_County_Council_Estate.jpg</a> · kırpıldı, ton ayarlandı",
+         "readingcapital · CC BY 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:David_Harvey2.jpg\">https://commons.wikimedia.org/wiki/File:David_Harvey2.jpg</a>",
+         "Jwslubbock · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:David_Harvey_and_Paul_Mason,_The_World_Transformed_1.jpg\">https://commons.wikimedia.org/wiki/File:David_Harvey_and_Paul_Mason,_The_World_Transformed_1.jpg</a> · kırpıldı, ton ayarlandı",
+         "Ail Subway · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/w/index.php?curid=152737581\">https://commons.wikimedia.org/w/index.php?curid=152737581</a> · kırpıldı, ton ayarlandı",
+         "CZ75 (Yusuf E.) · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:TC-SEHIRCILIK-ANKARA-2021.jpg\">https://commons.wikimedia.org/wiki/File:TC-SEHIRCILIK-ANKARA-2021.jpg</a> · kırpıldı, ton ayarlandı",
+         "Barcex · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/w/index.php?curid=200599329\">https://commons.wikimedia.org/w/index.php?curid=200599329</a> · kırpıldı, ton ayarlandı",
+         "Barcex · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/w/index.php?curid=200608367\">https://commons.wikimedia.org/w/index.php?curid=200608367</a> · kırpıldı, ton ayarlandı",
+         "Barcex · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/w/index.php?curid=200608311\">https://commons.wikimedia.org/w/index.php?curid=200608311</a> · kırpıldı, ton ayarlandı",
+         "Barcex · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/w/index.php?curid=200608290\">https://commons.wikimedia.org/w/index.php?curid=200608290</a> · kırpıldı, ton ayarlandı",
+         "Barcex · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Madrid_-_Maricarmen_Abascal_memorial_at_Sainz_de_Baranda_46_-_261009_144425.jpg\">https://commons.wikimedia.org/wiki/File:Madrid_-_Maricarmen_Abascal_memorial_at_Sainz_de_Baranda_46_-_261009_144425.jpg</a> · kırpıldı, ton ayarlandı",
+         "Barcex · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Madrid_-_Maricarmen_Abascal_memorial_at_Sainz_de_Baranda_46_-_261009_145011.jpg\">https://commons.wikimedia.org/wiki/File:Madrid_-_Maricarmen_Abascal_memorial_at_Sainz_de_Baranda_46_-_261009_145011.jpg</a> · kırpıldı, ton ayarlandı",
+         "Reagan Library · CC BY 3.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Working_Visit_of_Prime_Minister_Thatcher,_Meetings_with_President,_February_20,_1985.webm\">https://commons.wikimedia.org/wiki/File:Working_Visit_of_Prime_Minister_Thatcher,_Meetings_with_President,_February_20,_1985.webm</a>",
+         "Artyom Svetlov · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Moscow_Erevanskaya_street_16_k1_2021-09_1631377586.webm\">https://commons.wikimedia.org/wiki/File:Moscow_Erevanskaya_street_16_k1_2021-09_1631377586.webm</a>",
+         "Congreso de los Diputados (02.10.2026) · Attribution: reuse permitted citing source and date (Congreso de los Diputados aviso legal) · <a href=\"https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=400&amp;codSesion=203&amp;idLegislaturaElegida=15&amp;fechaSesion=02/10/2026\">https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=400&amp;codSesion=203&amp;idLegislaturaElegida=15&amp;fechaSesion=02/10/2026</a>",
+         "Jelican9 · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Adalet_Saray%C4%B1_(%C3%87a%C4%9Flayan).jpg\">https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Adalet_Saray%C4%B1_(%C3%87a%C4%9Flayan).jpg</a> · kırpıldı, ton ayarlandı",
+         "Metuboy · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/w/index.php?curid=119618596\">https://commons.wikimedia.org/w/index.php?curid=119618596</a> · kırpıldı, ton ayarlandı",
+         "Ail Subway · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/w/index.php?curid=152737583\">https://commons.wikimedia.org/w/index.php?curid=152737583</a> · kırpıldı, ton ayarlandı",
+         "Alicembasli (Wikimedia Commons) · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:K%C4%B1rklareli_Ziraat_Bankas%C4%B1_Binas%C4%B1_01.jpg\">https://commons.wikimedia.org/wiki/File:K%C4%B1rklareli_Ziraat_Bankas%C4%B1_Binas%C4%B1_01.jpg</a>"
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Diğer görüntüler: Pexels ve Pixabay lisanslı stok videolar; Wikimedia Commons ve arşivlerden kamu malı ve CC0 görseller. Animasyon, harita ve grafikler Hegemon'un kendi üretimidir."
+   }
+  }
+ ],
+ "referanslar": [
+  {
+   "kat": "kitap",
+   "baslik": "How Not to Network a Nation",
+   "alt": "Benjamin Peters · MIT Press, 2016",
+   "aciklama": "OGAS'ın en bilinen tarihi. Bölümdeki ana tez cümlesi: Sovyet ağı, sosyalistler rekabet eden kapitalistler gibi davrandığı için doğamadı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "9:24"
+    }
+   ],
+   "link": "https://aeon.co/essays/how-the-soviets-invented-the-internet-and-why-it-didn-t-work",
+   "id": "r001"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Use of Knowledge in Society",
+   "alt": "Friedrich A. Hayek · American Economic Review 35(4), 1945",
+   "aciklama": "Bölümün karşı tezi: Ekonomiyi yürüten bilgi zamanın ve yerin özel koşullarına dağılmıştır; fiyat onu kimseye sormadan özetler.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "21:29"
+    }
+   ],
+   "id": "r002"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Cybernetic Revolutionaries",
+   "alt": "Eden Medina · MIT Press, 2011",
+   "aciklama": "Allende Şilisi'nde Cybersyn projesinin tarihi: teleks ağı, harekât odası, 1972 grevi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "10:25"
+    }
+   ],
+   "link": "https://thereader.mitpress.mit.edu/project-cybersyn-chiles-radical-experiment-in-cybernetic-socialism",
+   "id": "r003"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "InterNyet: Why the Soviet Union Did Not Build a Nationwide Computer Network",
+   "alt": "Slava Gerovitch · History and Technology 24(4), 2008",
+   "aciklama": "Bakanlıkların ağı kendi hesap merkezlerine göre yeniden yazması; bilgisayarın \"reformun aracıyken mevcut düzenin direğine\" dönüşmesi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "8:37"
+    }
+   ],
+   "id": "r004"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Cybernetics Scare and the Origins of the Internet",
+   "alt": "Slava Gerovitch · Baltic Worlds II:1, 2009",
+   "aciklama": "Schlesinger'in 1962 notunun aktarıldığı kaynak.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "0:00"
+    }
+   ],
+   "id": "r005"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Pioneers of Soviet Computing",
+   "alt": "Boris Malinovsky · 2010",
+   "aciklama": "Gluşkov'un anıları: 1 Ekim 1970 Politbüro toplantısı, OGAS'ın ölçeği.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "6:46"
+    }
+   ],
+   "id": "r006"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Sovyet İktidarının Güncel Görevleri",
+   "alt": "V. İ. Lenin · Pravda, 28.04.1918",
+   "aciklama": "\"Belirleyici olan, ürünlerin üretimi ve dağıtımı üzerindeki en sıkı, bütün halkı kapsayan bir hesap ve denetimin örgütlenmesidir.\"",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "16:13"
+    }
+   ],
+   "id": "r007"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Sovyet Ekonomisi Tehlikede",
+   "alt": "L. Troçki · 22.10.1932, Büyükada",
+   "aciklama": "\"Evrensel akıl\" pasajı: Bürokrasi böyle bir aklın kendi elinde olduğunu sanır; plan, piyasa ve Sovyet demokrasisi birlikte sayılır.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "16:24"
+    }
+   ],
+   "id": "r008"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Computer and the Market",
+   "alt": "Oskar Lange · 1967",
+   "aciklama": "Sosyalist hesap tartışması: Plan bir denklem sistemidir ve her denklem eninde sonunda çözülür.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "3:40"
+    }
+   ],
+   "id": "r009"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Economics of Shortage",
+   "alt": "János Kornai · North-Holland, 1980",
+   "aciklama": "Kıtlık ekonomisi ve fazlalık ekonomisi: Kuyruk birinde boş rafın, ötekinde dolu deponun önünde birikir.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "3:25"
+    }
+   ],
+   "id": "r010"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Assessing the Impact of Planned Social Change",
+   "alt": "Donald T. Campbell · Evaluation and Program Planning, 1979",
+   "aciklama": "Campbell yasası: Bir sayı karar için ne kadar çok kullanılırsa ölçtüğü şeyi o kadar bozar.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "15:05"
+    }
+   ],
+   "id": "r011"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The New Soviet Incentive Model",
+   "alt": "Martin Weitzman · Bell Journal of Economics 7(1), 1976",
+   "aciklama": "Mandal etkisi ve 1971 prim formülü; Freixas, Guesnerie ve Tirole (1985) ile birlikte.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "14:43"
+    }
+   ],
+   "id": "r012"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Forging success: Soviet managers and accounting fraud, 1943–1962",
+   "alt": "Mark Harrison · Journal of Comparative Economics 39(1), 2011",
+   "aciklama": "Plan şişirmesi yaygın ama küçük ölçekliydi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "14:50"
+    }
+   ],
+   "id": "r013"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Soviet scientific programme on AI",
+   "alt": "Olessia Kirtchik · BJHS Themes 8, 2023",
+   "aciklama": "Sovyet araştırmacıları \"Makine düşünebilir mi?\" yerine \"Makine yönetebilir mi?\" diye sordu.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "12:13"
+    }
+   ],
+   "id": "r014"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Principles of Scientific Management",
+   "alt": "Frederick W. Taylor · 1911",
+   "aciklama": "İşçilerin ne kadar hızlı çalışılabileceğini patrondan sakladığı iddiası ve kronometre.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "18:50"
+    }
+   ],
+   "id": "r015"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Labor and Monopoly Capital",
+   "alt": "Harry Braverman · Monthly Review Press, 1974",
+   "aciklama": "İşçinin bilgisinin işçiden yönetime geçirilmesi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "18:58"
+    }
+   ],
+   "id": "r016"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The People's Republic of Walmart",
+   "alt": "Leigh Phillips, Michal Rozworski · Verso, 2019",
+   "aciklama": "Dev şirketlerin iç planlaması: Lojistikte piyasa değil merkezî plan karar verir.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "18:12"
+    }
+   ],
+   "id": "r017"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Myth of Asia's Miracle",
+   "alt": "Paul Krugman · Foreign Affairs 73(6), 1994",
+   "aciklama": "Asya kaplanlarının büyümesi, Sovyet büyümesi gibi, verimlilikten çok girdi seferberliğine dayanıyordu.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "22:50"
+    }
+   ],
+   "id": "r018"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The rise and decline of the Soviet economy",
+   "alt": "Robert C. Allen · Canadian Journal of Economics 34(4), 2001",
+   "aciklama": "1928–1970 arasında Sovyetler, zengin ülkeler kulübü dışındaki en başarılı ekonomi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "1:59"
+    }
+   ],
+   "id": "r019"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Konut Sorunu (Zur Wohnungsfrage)",
+   "alt": "Friedrich Engels · 1872",
+   "aciklama": "\"Bu yöntemin adı Haussmann'dır\": Burjuvazi konut sorununu çözmez, yalnızca başka bir yere taşır.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "3:09"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "22:25"
+    }
+   ],
+   "link": "https://www.marxists.org/archive/marx/works/1872/housing-question/ch02.htm",
+   "id": "r020"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Right to the City · Asi Şehirler · The New Imperialism",
+   "alt": "David Harvey · NLR 53 (2008); Metis; 2003",
+   "aciklama": "Sermaye fazlasının şehre akması ve mülksüzleştirerek birikim.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "9:29"
+    }
+   ],
+   "id": "r021"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Toward a Theory of Gentrification",
+   "alt": "Neil Smith · JAPA 45(4), 1979",
+   "aciklama": "Rant açığı: Arsanın bugünkü geliri ile en kârlı kullanımdaki geliri arasındaki fark.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "9:59"
+    }
+   ],
+   "id": "r022"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "In Defense of Housing",
+   "alt": "David Madden, Peter Marcuse · Verso, 2016",
+   "aciklama": "Evin iki hayatı: yuva ve gayrimenkul; metalaşma.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "2:25"
+    }
+   ],
+   "id": "r023"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "'Urban Transformation' as State-led Property Transfer",
+   "alt": "Tuna Kuyucu, Özlem Ünsal · Urban Studies 47(7), 2010",
+   "aciklama": "Kentsel dönüşüm projelerinde \"devlet eliyle mülkiyet aktarımı\".",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "11:04"
+    }
+   ],
+   "id": "r024"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Immoral Economy of Housing in Turkey",
+   "alt": "Ayşe Buğra · IJURR 22(2), 1998",
+   "aciklama": "Gecekondu: Devletin barınma sorununu göz yumarak neredeyse bedavaya çözmesi.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "10:25"
+    }
+   ],
+   "id": "r025"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Toplu Konut Fonu ve kooperatifler",
+   "alt": "H. Koç · İDEALKENT 13(37), 2022",
+   "aciklama": "1984 Toplu Konut Fonu, kooperatiflerin payı ve fonun kaldırılması.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "7:13"
+    }
+   ],
+   "id": "r026"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Myth of Home Ownership · The Really Big Trade-Off",
+   "alt": "Jim Kemeny (1981) · Francis Castles, Acta Politica 33 (1998)",
+   "aciklama": "Ev sahipliği yaygınlaştıkça sosyal devlete talep zayıflar: büyük takas; varlığa dayalı refah.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "13:44"
+    }
+   ],
+   "id": "r027"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Kiracı kuşağı (Generation Rent) · Home Affront",
+   "alt": "Cole, Powell, Sanderson, Sociological Research Online 21(2), 2016 · Resolution Foundation, 2017",
+   "aciklama": "İngiltere'de \"kiracı kuşağı\".",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "14:41"
+    }
+   ],
+   "id": "r028"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Rent control effects through the lens of empirical research",
+   "alt": "Konstantin Kholodilin · Journal of Housing Economics 63, 2024",
+   "aciklama": "112 araştırmalık derleme: Sınır kapsadığı evde kirayı düşürüyor, kiralık stoku azaltıyor, sınır dışında kirayı yükseltiyor.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "16:59"
+    }
+   ],
+   "id": "r029"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality",
+   "alt": "Diamond, McQuade, Qian · American Economic Review 109(9), 2019",
+   "aciklama": "San Francisco örneğinde kira sınırının kiracıları koruyup kiralık arzı daraltması.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "16:59"
+    }
+   ],
+   "id": "r030"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Immigration, Housing Rents, and Residential Segregation",
+   "alt": "Balkan, Tok, Torun, Tümen · IZA DP 11611, 2018",
+   "aciklama": "Suriyeli mülteci akınının nitelikli konutlarda kirayı yükseltmesi.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "12:33"
+    }
+   ],
+   "id": "r031"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Communism on Tomorrow Street",
+   "alt": "Steven E. Harris · 2013",
+   "aciklama": "Kruşçev dönemi konut programı: komünal daireden kendi daireye.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "18:47"
+    }
+   ],
+   "id": "r032"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Arthur Schlesinger",
+   "alt": "ABD Başkanı Kennedy'nin danışmanı",
+   "aciklama": "20 Ekim 1962'de Robert Kennedy'ye Sovyet sibernetiği üzerine not yazdı: \"İşimiz bitmiştir.\"",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "0:00"
+    }
+   ],
+   "id": "r033"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Viktor Gluşkov",
+   "alt": "Matematikçi · Kiev Sibernetik Enstitüsü (1923–1982)",
+   "aciklama": "OGAS'ın tasarımcısı. 06:16'da sesi, Sovyet belgesel kaydından.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "4:35"
+    },
+    {
+     "id": "sovyet-interneti",
+     "t": "6:16"
+    }
+   ],
+   "id": "r034"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Anatoli Kitov",
+   "alt": "Mühendis albay (1920–2005)",
+   "aciklama": "7 Ocak 1959'da Kruşçev'e ekonomiyi bilgisayar ağıyla yönetme önerisini yazdı; partiden çıkarıldı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "4:05"
+    }
+   ],
+   "id": "r035"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Leonid Kantoroviç",
+   "alt": "Matematikçi, 1975 Nobel iktisat ödülü",
+   "aciklama": "1939'da kıt kaynakların en verimli dağıtımını hesaplamanın yolunu buldu.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "3:50"
+    }
+   ],
+   "id": "r036"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Oskar Lange",
+   "alt": "Polonyalı iktisatçı (1904–1965)",
+   "aciklama": "Sosyalist hesap tartışmasında planlamanın savunucusu.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "3:40"
+    }
+   ],
+   "id": "r037"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Friedrich A. Hayek",
+   "alt": "Avusturyalı iktisatçı (1899–1992)",
+   "aciklama": "Bölümün karşı tezi; 21:59'da Free To Choose söyleşisinden sesi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "21:29"
+    },
+    {
+     "id": "sovyet-interneti",
+     "t": "21:59"
+    }
+   ],
+   "id": "r038"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Aleksey Kosigin",
+   "alt": "SSCB Başbakan Yardımcısı, sonra Başbakan",
+   "aciklama": "Kasım 1962'de Gluşkov'u Moskova'ya çağırıp çalışmanın önünü açtı; 1 Ekim 1970'te Kahire'deydi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "5:15"
+    }
+   ],
+   "id": "r039"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Vasili Garbuzov",
+   "alt": "SSCB Maliye Bakanı",
+   "aciklama": "1970 Politbüro toplantısında Minsk'teki bilgisayarlı tavuk kümesini örnek gösterdi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "7:05"
+    }
+   ],
+   "id": "r040"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Stafford Beer",
+   "alt": "İngiliz sibernetikçi (1926–2002)",
+   "aciklama": "Şili'de Cybersyn projesinin mimarı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "10:29"
+    }
+   ],
+   "id": "r041"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Salvador Allende",
+   "alt": "Şili Devlet Başkanı (1970–1973)",
+   "aciklama": "Devletleştirilen fabrikaları teleks ağıyla bağlayan hükümetin lideri.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "10:13"
+    }
+   ],
+   "id": "r042"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Vladimir Vapnik",
+   "alt": "Matematikçi",
+   "aciklama": "Makine öğrenmesinin kuramsal temelini atan; 30 yıla yakın Moskova Denetim Bilimleri Enstitüsü'nde çalıştı, 1990'da ayrıldı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "12:26"
+    }
+   ],
+   "id": "r043"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Aleksey Pajitnov",
+   "alt": "Programcı, Tetris'in yaratıcısı",
+   "aciklama": "1980'lerin ortasında Bilimler Akademisi hesap merkezinde Tetris'i yazdı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "13:15"
+    }
+   ],
+   "id": "r044"
+  },
+  {
+   "kat": "isim",
+   "baslik": "V. İ. Lenin",
+   "alt": "",
+   "aciklama": "\"Hesap ve denetim\" formülü, Nisan 1918.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "16:13"
+    }
+   ],
+   "id": "r045"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Lev Troçki",
+   "alt": "",
+   "aciklama": "1932'de Büyükada'da \"evrensel akıl\" pasajını yazdı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "16:24"
+    }
+   ],
+   "id": "r046"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Nikita Kruşçev",
+   "alt": "SSCB lideri",
+   "aciklama": "Kitov'un 1959 mektubunun muhatabı; kira bölümünde konut programıyla.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "4:08"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "18:47"
+    }
+   ],
+   "id": "r047"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Cahit Arf",
+   "alt": "Matematikçi (1910–1997)",
+   "aciklama": "1959 Erzurum konferansı; TÜBİTAK Bilim Kurulu'nun ilk başkanı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "24:55"
+    }
+   ],
+   "id": "r048"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Maricarmen Abascal",
+   "alt": "Madrid, 1956'dan beri aynı dairenin kiracısı",
+   "aciklama": "87 yaşında evinden çıkarıldı; İspanya'da protesto dalgasının simgesi oldu.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "0:00"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "23:45"
+    }
+   ],
+   "id": "r049"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Friedrich Engels",
+   "alt": "(1820–1895)",
+   "aciklama": "Konut Sorunu (1872).",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "3:13"
+    }
+   ],
+   "id": "r050"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Georges-Eugène Haussmann",
+   "alt": "Paris valisi (1853–1870)",
+   "aciklama": "Paris'i yıkıp bulvarlarla yeniden kuran vali; Engels'e göre sorunun yer değiştirmesinin adı.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "3:44"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "11:30"
+    }
+   ],
+   "id": "r051"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Margaret Thatcher",
+   "alt": "Birleşik Krallık Başbakanı (1979–1990)",
+   "aciklama": "1980 Right to Buy: belediye kiracılarına evlerini indirimle satın alma hakkı.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "4:29"
+    }
+   ],
+   "id": "r052"
+  },
+  {
+   "kat": "isim",
+   "baslik": "David Harvey",
+   "alt": "Coğrafyacı",
+   "aciklama": "Sermaye fazlası, şehirleşme ve mülksüzleştirerek birikim.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "9:29"
+    }
+   ],
+   "id": "r053"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Neil Smith",
+   "alt": "Coğrafyacı (1954–2012)",
+   "aciklama": "Rant açığı kavramı.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "9:59"
+    }
+   ],
+   "id": "r054"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Leilani Farha",
+   "alt": "BM Konut Hakkı Özel Raportörü (2014–2020)",
+   "aciklama": "2017 raporu: Konut toplumsal işlevini yitirdi; servet büyütmenin aracı oldu. 05:38'de sesi.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "5:38"
+    }
+   ],
+   "id": "r055"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Şi Cinping",
+   "alt": "Çin Devlet Başkanı",
+   "aciklama": "\"Ev oturmak içindir, spekülasyon için değil.\"",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "19:57"
+    }
+   ],
+   "id": "r056"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Dr. Strangelove",
+   "alt": "Stanley Kubrick, 1964",
+   "aciklama": "Soğuk Savaş paniği; açılış kesiti.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "0:17"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=0rF5XftjRGM",
+   "id": "r057"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Slujebnıy roman (Ofis Romansı)",
+   "alt": "Eldar Ryazanov · Mosfilm, 1977",
+   "aciklama": "Sovyet bürosunun gündelik hayatı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "7:59"
+    },
+    {
+     "id": "sovyet-interneti",
+     "t": "16:02"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=hR-1QGMK75c",
+   "id": "r058"
+  },
+  {
+   "kat": "medya",
+   "baslik": "La batalla de Chile",
+   "alt": "Patricio Guzmán, 1975–79",
+   "aciklama": "Allende Şilisi ve 1972 grevi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "10:41"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=bbJvBEzThzs",
+   "id": "r059"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Tetris (oyun)",
+   "alt": "Aleksey Pajitnov, 1984",
+   "aciklama": "Fikir vardı, onu yurttaşa ulaştıracak ağ yoktu: oyun disketlerle dolaştı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "13:15"
+    }
+   ],
+   "id": "r060"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Tetris (film)",
+   "alt": "Jon S. Baird · Apple TV+, 2023",
+   "aciklama": "Tetris'in yurt dışına satış hikâyesi; resmî klip.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "13:12"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=sMz4b5i49Io",
+   "id": "r061"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Atomic Heart",
+   "alt": "Mundfish, 2023 (oyun)",
+   "aciklama": "Sovyetler'in robotlarını ve fabrikalarını tek ağdan yöneten \"Kollektiv\": OGAS kurulsaydı?",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "14:10"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=ZXSi4EcxnuY",
+   "id": "r062"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Chernobyl",
+   "alt": "HBO / Sky, 2019 · 1. bölüm",
+   "aciklama": "Planın önündeki toplantı: rakamın yukarı doğru düzeltilmesi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "14:50"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=uL8ZmYf9pX4",
+   "id": "r063"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Garaj",
+   "alt": "Eldar Ryazanov · Mosfilm, 1979",
+   "aciklama": "Sovyet kurullarında söz: onaylayan toplantılar.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "17:33"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=Xqsa4u00GXM",
+   "id": "r064"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Nomadland",
+   "alt": "Chloé Zhao · Searchlight, 2020",
+   "aciklama": "Gerçek bir Amazon deposunda bant başı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "18:34"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=Mm5kAQRZCsg",
+   "id": "r065"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Modern Times",
+   "alt": "Charlie Chaplin, 1936",
+   "aciklama": "Patron ekrandan işçiyi izliyor: göz.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "18:55"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=6n9ESFJTnHs",
+   "id": "r066"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Sorry We Missed You",
+   "alt": "Ken Loach, 2019",
+   "aciklama": "El terminaliyle ölçülen kurye.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "19:10"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=OoI7CQGEJvU",
+   "id": "r067"
+  },
+  {
+   "kat": "medya",
+   "baslik": "The Big Short",
+   "alt": "Adam McKay, 2015",
+   "aciklama": "2008: paketlenen ev kredileri ve hacizler.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "5:02"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=vgqG3ITMv1Q",
+   "id": "r068"
+  },
+  {
+   "kat": "medya",
+   "baslik": "99 Homes",
+   "alt": "Ramin Bahrani, 2015",
+   "aciklama": "Tahliye sahnesi.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "5:08"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=OkERMkCCd2s",
+   "id": "r069"
+  },
+  {
+   "kat": "medya",
+   "baslik": "I, Daniel Blake",
+   "alt": "Ken Loach, 2016",
+   "aciklama": "Sosyal yardım ofisi.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "4:51"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=ahWgxw9E_h4",
+   "id": "r070"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Les Misérables",
+   "alt": "Ladj Ly, 2019",
+   "aciklama": "Montfermeil: şehrin dışındaki dev bloklar.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "11:41"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=r1kVRhhoLCg",
+   "id": "r071"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Rosie",
+   "alt": "Paddy Breathnach, 2018",
+   "aciklama": "Dublin'de evsiz bir aile.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "14:37"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=uxVmvApi8Wg",
+   "id": "r072"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Techo y comida",
+   "alt": "Juan Miguel del Castillo, 2015",
+   "aciklama": "İspanya'da tahliye ile yüz yüze bir anne.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "15:07"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=WhVDP0TuIIQ",
+   "id": "r073"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Ekümenopolis: Ucu Olmayan Şehir",
+   "alt": "İmre Azem, 2011",
+   "aciklama": "İstanbul'un büyümesi, sanayi ve göç.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "9:39"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "10:34"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=LihJZCH4jzQ",
+   "id": "r074"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Viktor Gluşkov · Sovyet belgesel kaydı",
+   "alt": "1970'ler · gerçek ses",
+   "aciklama": "Gluşkov'un kendi sesi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "6:16"
+    }
+   ],
+   "etiket": "Ses",
+   "id": "r075"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Amazon depo tanıtım kaydı",
+   "alt": "Amazon News · gerçek ses",
+   "aciklama": "Şirketin kendi anlatımıyla depo ve yazılımla planlama.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "18:44"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=-l8gTvuXVkw",
+   "etiket": "Ses",
+   "id": "r076"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Friedrich Hayek söyleşisi",
+   "alt": "Free To Choose Network · gerçek ses",
+   "aciklama": "Karşı tezin sahibi kendi sesiyle.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "21:59"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=fLesJIRL4Rg",
+   "etiket": "Ses",
+   "id": "r077"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Schlesinger'in Robert Kennedy'ye notu",
+   "alt": "20.10.1962",
+   "aciklama": "\"İşimiz bitmiştir\" uyarısı; Gerovitch (2009) aktarımıyla.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "0:00"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r078"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "OGAS (Ülke Çapında Otomatik Sistem)",
+   "alt": "Taslak 1964",
+   "aciklama": "Moskova'da ana merkez, 200'e kadar bölge merkezi, 20.000'e kadar uç nokta.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "6:23"
+    }
+   ],
+   "etiket": "Proje",
+   "id": "r079"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "ARPANET'in ilk mesajı: \"lo\"",
+   "alt": "29.10.1969, Los Angeles",
+   "aciklama": "\"login\" yazılmaya çalışıldı; iki harf gitti, sistem çöktü.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "9:40"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r080"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kaissa",
+   "alt": "1974 Dünya Bilgisayar Satranç Şampiyonası, Stockholm",
+   "aciklama": "Şampiyon Sovyet programı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "12:00"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r081"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Relcom",
+   "alt": "1 Ağustos 1990, Moskova",
+   "aciklama": "Programcı kooperatifi ve Kurçatov Enstitüsü'nün ağı; Ağustos 1991 darbesinde 70 şehri bağlıyordu.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "13:41"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r082"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Özbek pamuk skandalı",
+   "alt": "Moscow News, 03.04.1988 · V. Loşak",
+   "aciklama": "Tek yılda 1 milyon tona yakın pamuk kâğıt üzerinde hasat edildi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "14:57"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r083"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "ABD Senatosu HELP Komitesi Amazon raporu",
+   "alt": "\"The 'Injury-Productivity Trade-off'\", Aralık 2024",
+   "aciklama": "Mandalın izi depoda; 2023'te Amazon depolarında yaralanma oranı sektör ortalamasından %30'dan fazla yüksek.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "19:14"
+    }
+   ],
+   "etiket": "Rapor",
+   "id": "r084"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Lucas Aerospace Planı",
+   "alt": "Ocak 1976, İngiltere",
+   "aciklama": "Sendika temsilcilerinin anketi: rüzgâr türbini, hibrit motor, diyaliz makinesi dahil 150 kadar yeni ürün. BBC / Open University belgeseli (1978).",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "19:48"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=0pgQqfpub-c",
+   "etiket": "Olay",
+   "id": "r085"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Betriebsverfassungsgesetz § 87",
+   "alt": "Almanya, İşyeri Teşkilat Yasası",
+   "aciklama": "Çalışanı izleyen teknik düzenek iş yeri konseyinin ortak kararına bağlı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "20:24"
+    }
+   ],
+   "link": "https://www.gesetze-im-internet.de/betrvg/__87.html",
+   "etiket": "Yasa",
+   "id": "r086"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Walmart sonuç bildirimi",
+   "alt": "SEC, 19.02.2026",
+   "aciklama": "Yıllık gelir 700 milyar doların üzerinde; 2 milyondan fazla çalışan.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "18:12"
+    }
+   ],
+   "link": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000032/earningsreleasefy26q4.htm",
+   "etiket": "Veri",
+   "id": "r087"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "1933 ABD: işsizlik ve domuz kesimi",
+   "alt": "Kongre Araştırma Servisi R40655; Minneapolis Fed",
+   "aciklama": "İşsizlik %25'e dayanırken fiyat yükselsin diye 6 milyondan fazla domuz kesildi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "2:57"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r088"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Çin 15. Beş Yıllık Plan",
+   "alt": "Mart 2026",
+   "aciklama": "Planı bırakmayan istisna.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "23:11"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r089"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Madrid Kiracılar Sendikası kayıtları",
+   "alt": "Sindicato de Inquilinas e Inquilinos de Madrid · gerçek ses",
+   "aciklama": "Abascal'ın kapısındaki direniş ve hastaneden kaydettiği mesaj.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "0:14"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "23:58"
+    }
+   ],
+   "link": "https://x.com/InquilinatoMad/status/2102532857331945830",
+   "etiket": "Ses",
+   "id": "r090"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "La Moncloa basın kaydı",
+   "alt": "İspanya Hükümeti, 05.10.2026 · gerçek ses",
+   "aciklama": "Parlamentonun feshi ve erken seçim.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "0:25"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=W36hgLBgn4E",
+   "etiket": "Ses",
+   "id": "r091"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "BM Konut Hakkı Özel Raportörü raporu",
+   "alt": "A/HRC/34/51, 2017 · Leilani Farha",
+   "aciklama": "Dünyadaki konutların toplam değeri 163 trilyon dolar; dünya ekonomisinin iki katından fazla.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "5:44"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=wMt8h9rnxYg",
+   "etiket": "Rapor",
+   "id": "r092"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "TOKİ kura çekimi kaydı",
+   "alt": "T.C. Çevre, Şehircilik ve İklim Değişikliği Bakanlığı, 27.06.2019 · gerçek ses",
+   "aciklama": "Başakşehir-Kayabaşı kurası.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "7:40"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=eBgU8rTU66M",
+   "etiket": "Ses",
+   "id": "r093"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Congreso de los Diputados",
+   "alt": "İspanya Parlamentosu, 02.10.2026 · gerçek ses",
+   "aciklama": "Kanun hükmünde kararnamenin yürürlükten kalkması.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "21:44"
+    }
+   ],
+   "link": "https://app.congreso.es/AudiovisualCongreso/audiovisualEmisionSemiDirecto?codOrgano=400&codSesion=203&idLegislaturaElegida=15&fechaSesion=02/10/2026",
+   "etiket": "Ses",
+   "id": "r094"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kızıl Viyana sosyal konut modeli",
+   "alt": "1919–1934 · Wiener Wohnen",
+   "aciklama": "Zenginlerden alınan konut vergisiyle 15 yılda 60 binden fazla belediye konutu; bugün şehrin kabaca yarısı piyasa fiyatının dışında.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "3:59"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "20:28"
+    }
+   ],
+   "etiket": "Model",
+   "id": "r095"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Right to Buy",
+   "alt": "Birleşik Krallık, 1980",
+   "aciklama": "2 milyondan fazla kamu konutu satıldı; satılanların yaklaşık %40'ı bugün kiralık mülk.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "4:29"
+    }
+   ],
+   "etiket": "Yasa",
+   "id": "r096"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "2008 krizi ve hacizler",
+   "alt": "CoreLogic, 2017",
+   "aciklama": "ABD'de on yılda yaklaşık 7,8 milyon ev hacizle el değiştirdi.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "4:59"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r097"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Blackstone · Madrid 2013",
+   "alt": "Madrid Belediyesi",
+   "aciklama": "1860 sosyal konut tek kalemde Amerikan yatırım fonuna satıldı.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "5:30"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r098"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "AB'de ev fiyatları",
+   "alt": "Eurostat, 07.04.2026",
+   "aciklama": "On yılda yaklaşık %65 artış.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "1:34"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r099"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Fransa SRU yasası",
+   "alt": "2000",
+   "aciklama": "Belirli büyüklükteki her belediye konutlarının en az %25'ini sosyal konuta ayırmak zorunda.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "11:39"
+    }
+   ],
+   "etiket": "Yasa",
+   "id": "r100"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Austin imar gevşetmesi",
+   "alt": "Pew, 18.03.2026; Texas Tribune",
+   "aciklama": "On yılda konut stoku %30 (ABD %9); reel kiralar 2021–2025 arasında %19 düştü; 350 milyon dolarlık uygun fiyatlı konut tahvili.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "16:01"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "16:38"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r101"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "İspanya hane-konut açığı",
+   "alt": "Banco de España",
+   "aciklama": "Yılda 240 bin yeni hane, 92 binin altında bitirilen konut.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "16:45"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r102"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Sovyet konut deneyi ve ev sahipliği",
+   "alt": "Rosstat; Eurostat 2024",
+   "aciklama": "Rusya'da ev sahipliği %91,6; Romanya %94, Slovakya %93, Macaristan %92; AB ortalaması %68.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "19:18"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "19:30"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r103"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Çin konut piyasası ve Evergrande krizi",
+   "alt": "CNN 17.05.2026; Caixin 21.01.2026",
+   "aciklama": "Evergrande 2024'te tasfiye edildi; yeni konut satışları zirvenin yaklaşık yarısına indi.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "20:04"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r104"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kevin MacLeod · \"Lost Time\", \"Dark Times\", \"Man Down\", \"String Impromptu Number 1\"",
+   "alt": "incompetech.com · CC BY 4.0",
+   "aciklama": "Kira bölümünün müzikleri. Licensed under Creative Commons: By Attribution 4.0 License.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "0:00"
+    }
+   ],
+   "link": "http://creativecommons.org/licenses/by/4.0/",
+   "etiket": "Müzik",
+   "id": "r105"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Kevin MacLeod · \"SCP-x6x (Hopes)\", \"Clean Soul\"",
+   "alt": "incompetech.com · CC BY 4.0",
+   "aciklama": "Sovyet bölümünün müzikleri. Licensed under Creative Commons: By Attribution 4.0 License.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "0:00"
+    }
+   ],
+   "link": "http://creativecommons.org/licenses/by/4.0/",
+   "etiket": "Müzik",
+   "id": "r106"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Scott Buckley · \"Hiraeth\", \"Katabasis I\", \"Anabasis I\", \"The Long Dark\", \"Signal to Noise\", \"In This Moment\" ve diğerleri",
+   "alt": "scottbuckley.com.au · CC BY 4.0",
+   "aciklama": "İki bölümde de kullanılan müzikler; tam liste bölüm kaynakçalarında.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "0:00"
+    },
+    {
+     "id": "sovyet-interneti",
+     "t": "0:00"
+    }
+   ],
+   "link": "https://www.scottbuckley.com.au",
+   "etiket": "Müzik",
+   "id": "r107"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Makine Düşünebilir mi ve Nasıl Düşünebilir?",
+   "alt": "Cahit Arf · Atatürk Üniversitesi Halk Konferansları, Erzurum 1959, s. 91–103",
+   "aciklama": "Türkiye'de yapay zekâ üzerine bilinen ilk çalışma. Ülkede henüz tek bir bilgisayar yokken.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "24:55"
+    }
+   ],
+   "etiket": "Metin",
+   "id": "r108"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Türkiye'nin ilk bilgisayarı",
+   "alt": "Karayolları Genel Müdürlüğü, 1960",
+   "aciklama": "Halk ona \"elektronik beyin\" dedi; bordro ve yol hesabı yaptı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "25:39"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r109"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Devlet Planlama Teşkilatı (DPT)",
+   "alt": "1960 · 91 sayılı Kanun",
+   "aciklama": "Türkiye beş yıllık planlar dönemine girdi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "25:41"
+    }
+   ],
+   "etiket": "Kurum",
+   "id": "r110"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "TÜBİTAK",
+   "alt": "1963",
+   "aciklama": "Bilim Kurulu'nun ilk başkanı Cahit Arf.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "25:49"
+    }
+   ],
+   "etiket": "Kurum",
+   "id": "r111"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Devletin çip şirketi",
+   "alt": "1976 kuruluş · 1995 özelleştirme",
+   "aciklama": "Çip üretimini de hedefleyen şirket, özelleştirme programında satıldı.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "26:12"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r112"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Türkiye internete bağlanıyor",
+   "alt": "Nisan 1993",
+   "aciklama": "Relcom'dan yaklaşık üç yıl sonra.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "26:21"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r113"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Beyin göçü ve e-Devlet",
+   "alt": "TÜİK 2025; e-Devlet 68 milyon kayıtlı kullanıcı",
+   "aciklama": "Bugün kaçan şey makine değil, insan; devlet ülkenin en zengin veri havuzlarından birini tutuyor.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "26:41"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r114"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Yapay Zekâ Eylem Planı (2026–2030)",
+   "alt": "2026/9 sayılı Genelge, Resmî Gazete 18.08.2026",
+   "aciklama": "En az 1 gigavat veri merkezi, en az 10 milyar dolar yatırım ve en az 2.000 kamu veri setinin makinece okunabilir yayımlanması.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "26:50"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r115"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Karadeniz'de palamut, 2026",
+   "alt": "Habertürk/İHA 16.09.2026; Köroğlu 07.09.2026",
+   "aciklama": "Fiyatlar düşmesin diye av durdurma talebi ve dökülen kasalar: fazlalık ekonomisi.",
+   "bolumler": [
+    {
+     "id": "sovyet-interneti",
+     "t": "3:07"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r116"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "İstanbul'da kira ve asgari ücret",
+   "alt": "BETAM, 2020–2026",
+   "aciklama": "Aralık 2020: kira 2.170 TL, asgari ücret 2.325 TL. Ekim 2026: asgari ücret 28.075 TL, aynı evin kirası 46 bin TL.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "0:30"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "1:46"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r117"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "31 milyon konut, 27 milyon hane",
+   "alt": "Bakanlık verisi; TÜİK",
+   "aciklama": "Son on yılda 7 milyona yakın daire tamamlandı, hane sayısı 5 milyon kadar arttı.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "2:11"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r118"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Anayasa md. 57",
+   "alt": "T.C. Anayasası",
+   "aciklama": "Devlet konut ihtiyacını karşılayacak tedbirleri alır, toplu konut teşebbüslerini destekler.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "6:59"
+    }
+   ],
+   "etiket": "Yasa",
+   "id": "r119"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "1984 Toplu Konut Fonu",
+   "alt": "Koç 2022",
+   "aciklama": "Seksenlerin ikinci yarısında ruhsatlı her üç konuttan biri kooperatifin işiydi; fon 2001'de kaldırıldı, kooperatiflerin payı %1'e indi.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "7:13"
+    }
+   ],
+   "etiket": "Kurum",
+   "id": "r120"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "TOKİ: 1 milyon 770 bin konut",
+   "alt": "toki.gov.tr, 09.10.2026",
+   "aciklama": "Kiraya değil, taksitle satış.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "7:40"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r121"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "15.000 kiralık sosyal konut",
+   "alt": "İstanbul, 2026",
+   "aciklama": "7 milyondan fazla kiracı haneye karşı: 486 haneye bir kiralık sosyal konut.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "7:51"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "20:46"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r122"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "2020 düşük faizli kredi kampanyası",
+   "alt": "BloombergHT; TÜİK; TCMB",
+   "aciklama": "Aylık faiz %0,64; Temmuz'da 229 bin satış. Yıl sonunda reel konut fiyatları ~%14 arttı.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "8:19"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r123"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Tapu kayıtları: krediyle satış ve ev sahipliği",
+   "alt": "TÜİK 2014–2024",
+   "aciklama": "Krediyle satış üçte birden onda bire; kendi evinde oturan haneler %61'den %56'ya; yoksul hanelerde kiracılık %25'ten %37'ye.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "8:55"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r124"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Sulukule dönüşümü",
+   "alt": "2000'lerin ortası",
+   "aciklama": "Yaklaşık 300 aile 40 km uzaktaki Taşoluk'a; altı ay sonra 27 aile kalmıştı.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "10:38"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=KK268QyZU88",
+   "etiket": "Olay",
+   "id": "r125"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Yabancıya satış ve göç",
+   "alt": "TÜİK; İçişleri Bakanlığı",
+   "aciklama": "Yabancıya satış 2022 zirvesinde %4,5, geçen yıl %1,3; geçici korumadaki Suriyeliler 3,7 milyondan 2,3 milyonun altına indi, kira yükselmeyi sürdürdü.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "12:13"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r126"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Ev sahipliği ve konut harcaması",
+   "alt": "TÜİK 2025",
+   "aciklama": "Hanelerin %57'si ev sahibi; en yoksul %20'nin harcamasında konut payı %39, en zengin %20'de %26.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "13:14"
+    },
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "14:48"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r127"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "%25 kira artış sınırı",
+   "alt": "Haziran 2022 – Temmuz 2024",
+   "aciklama": "İçerideki kiracıyı korudu, ev arayanı koruyamadı; tahliye taahhütnameleri ve arabuluculuk dosyaları.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "17:10"
+    }
+   ],
+   "etiket": "Yasa",
+   "id": "r128"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "TCMB Kira ve Konut Fiyat Endeksi",
+   "alt": "Ekim 2026",
+   "aciklama": "Reel olarak yeni kiracı kiraları %4, konut fiyatları %7 geriledi; İstanbul ilan kiraları hâlâ enflasyonun üzerinde.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "18:15"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r129"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Değerli konut vergisi",
+   "alt": "Emlak Vergisi Kanunu Genel Tebliği Seri No 88",
+   "aciklama": "Olağan emlak vergisinin ötesindeki başlıca araç; yalnız çok pahalı evlere.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "21:15"
+    }
+   ],
+   "etiket": "Yasa",
+   "id": "r130"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Kirada oturan nüfus +7 milyon",
+   "alt": "TÜİK verisinden hesap",
+   "aciklama": "Son on yılda kirada oturan nüfus yaklaşık 7 milyon, kendi evinde oturan yalnızca yarım milyon arttı.",
+   "bolumler": [
+    {
+     "id": "kira-neden-dusmuyor",
+     "t": "22:11"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r131"
+  }
+ ]
 }
