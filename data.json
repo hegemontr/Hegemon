@@ -29,6 +29,428 @@
  ],
  "bolumler": [
   {
+   "id": "hegemonya",
+   "no": 6,
+   "baslik": "Erdoğan Kültürel İktidarı Gerçekten Kuramadı mı?",
+   "tarih": "2026-12-13",
+   "sure": "12:17",
+   "youtube": "VIDEO_ID",
+   "ozet": "28 Mayıs 2017'de Erdoğan bir kürsüden kültürel iktidar konusunda hâlâ sıkıntıları olduğunu söyledi; üç yıl sonra fikrî iktidarı hâlâ kuramadıklarını tekrarladı. Oysa aynı yıllarda bir dizinin yayını yarıda kesildi, bir YouTube esprisi iki kişiyi cezaevine gönderdi ve iktidara en öfkeli gençler onun kelimeleriyle konuşmaya başladı. Bölüm, Antonio Gramsci'nin hapishane defterlerindeki soruyla Türkiye'ye bakıyor: cami, okul ve ekranda rıza nasıl üretiliyor; ödül, ibret ve otosansürle \"makul\" nasıl çiziliyor; mülkiyet, geçim ve gurur bu rızayı nasıl taşıyor. Son durak muhalefet: iktidara karşı olmak, iktidarın kurduğu çerçevenin dışında olmak demek mi?",
+   "kesit": {
+    "yuzey": "Bitmeyen bir kültür kavgası ve iktidarın kendi itirafı: kuramadık.",
+    "kurum": "Cami, okul, ekran ve bir üst kurul. Ödül rızayı büyütür, ceza sınırı çizer; zor azınlığa uygulanır, çoğunluğa gösterilir.",
+    "altyapi": "Banka kredisiyle el değiştiren medya, bir lütuf gibi ulaşan sosyal yardım ve fabrikası, maaşı olan bir gurur. En dipte de hepimizin \"tabii ki\" dediği şeyler.",
+    "cevap": "Erdoğan yarı yarıya haklı. Sevdiremedi; sevdiremediğini zorla tuttu. Ama neyin makul sayılacağını, rakipleri için bile, büyük ölçüde onun iktidarı belirledi.",
+    "soru": "Rıza ile çaresizliği dışarıdan nasıl ayırırız? Susan biri ikna mı olmuştur, yoksa yalnızca yorulmuş mudur?"
+   },
+   "itiraz": {
+    "baslik": "En güçlü itiraz: Bu rıza değil, düz tahakküm",
+    "metin": "İnsanlar çizgiye onu makul buldukları için değil, yalnızca korktukları ya da geçim derdine düştükleri için uyuyorsa, karşımızdaki şey hegemonya değil, düz tahakkümdür. Tanığın kendisi \"kuramadık\" diyor; sandık da öyle: 31 Mart 2024'te AKP kurulduğundan beri ilk kez bir seçimi ikinci bitirdi. Bölümün vardığı yer: Tablo ikiye ayrılıyor. Kültürde ve yaşam tarzında itiraz haklı; rıza üretilemedi, boşluğu zor dolduruyor, Gramsci'nin deyişiyle artık yönetmeyen, yalnızca hükmeden bir iktidar. Ama güvenlik, ordu ve yerlilikte, bir de \"Erdoğan değişmez\" kabulünde çerçeve, iktidarı eleştirenin kafasında bile yerine oturuyor."
+   },
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Kuramadık"
+    },
+    {
+     "t": "0:54",
+     "baslik": "Gramsci'nin sorusu"
+    },
+    {
+     "t": "2:15",
+     "baslik": "Cami, okul, ekran"
+    },
+    {
+     "t": "3:27",
+     "baslik": "Makul: ödül, ibret, otosansür"
+    },
+    {
+     "t": "5:21",
+     "baslik": "Mülkiyet, geçim, gurur"
+    },
+    {
+     "t": "6:45",
+     "baslik": "Muhalifin makulü"
+    },
+    {
+     "t": "9:21",
+     "baslik": "Muhalefetin payı"
+    },
+    {
+     "t": "10:14",
+     "baslik": "En güçlü itiraz"
+    },
+    {
+     "t": "11:01",
+     "baslik": "Tam kesit"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "0:08",
+     "metin": "Erdoğan'ın sesi, 28 Mayıs 2017: \"Hâlâ sosyal ve kültürel iktidarımız konusunda sıkıntılarımız var.\""
+    },
+    {
+     "t": "0:54",
+     "metin": "Roma, 8 Kasım 1926: Gramsci dokunulmazlığına rağmen tutuklanıyor."
+    },
+    {
+     "t": "1:48",
+     "metin": "Hegemonya: zırhını zordan alan rıza."
+    },
+    {
+     "t": "2:00",
+     "metin": "Sağduyu: \"tabii ki öyle\" dediğimiz şey."
+    },
+    {
+     "t": "2:31",
+     "metin": "Diyanet: 2026 bütçesi 174 milyar lira, 143 bin çalışan, tek merkezde yazılan hutbe."
+    },
+    {
+     "t": "2:57",
+     "metin": "Erdoğan'ın sesi, TRT World açılışı, 15 Kasım 2016: aslan ve avcı atasözü."
+    },
+    {
+     "t": "3:11",
+     "metin": "İletişim Başkanlığı, Temmuz 2018: komuta merkezi."
+    },
+    {
+     "t": "3:37",
+     "metin": "Aile Yılı ve RTÜK'ün \"aile dostu\" dizilere ödülleri: akıl, aile, ahlak."
+    },
+    {
+     "t": "3:54",
+     "metin": "Beş dosya: Gülşen, Kızılcık Şerbeti, Manifest, Boğaç Soydemir, Deniz Göktaş."
+    },
+    {
+     "t": "4:37",
+     "metin": "Twitter, Haziran 2020: 7.340 hesap kapatıldı; Mart 2025'te 985 X hesabına erişim engeli."
+    },
+    {
+     "t": "5:26",
+     "metin": "Doğan Medya'nın Demirören Holding'e satışı ve Ziraat Bankası kredisi."
+    },
+    {
+     "t": "6:04",
+     "metin": "TCG Anadolu ve TEKNOFEST: gururun fabrikası ve maaşı."
+    },
+    {
+     "t": "6:59",
+     "metin": "Erdoğan'ın sesi, 15 Ağustos 2022: \"yerli ve milli muhalefet açığı\"."
+    },
+    {
+     "t": "7:36",
+     "metin": "Milliyetçi gençler araştırması (İGAM ve Friedrich Ebert Vakfı, 2025)."
+    },
+    {
+     "t": "7:54",
+     "metin": "Erlik ve öfkenin yönü."
+    },
+    {
+     "t": "9:00",
+     "metin": "Cambaza bak: HABAŞ patlaması ve \"Türk mü, Türkiyeli mi?\" tartışması."
+    },
+    {
+     "t": "9:39",
+     "metin": "Ana muhalefetin genel başkanı yargı kararıyla değişiyor; Ekrem İmamoğlu tutuklu."
+    },
+    {
+     "t": "10:08",
+     "metin": "\"Otlağı geniş, çiti görünmez.\""
+    },
+    {
+     "t": "10:14",
+     "metin": "\"Bu tezi en çok zayıflatacak bulgu şu olurdu...\""
+    },
+    {
+     "t": "10:28",
+     "metin": "31 Mart 2024: AKP ilk kez bir seçimi ikinci bitiriyor."
+    },
+    {
+     "t": "11:18",
+     "metin": "\"Erdoğan yarı yarıya haklı.\""
+    },
+    {
+     "t": "12:00",
+     "metin": "\"Çiti görmek, oradan çıkmanın ilk adımı.\""
+    }
+   ],
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "temel",
+      "baslik": "Temel kaynaklar",
+      "not": "Videonun dayandığı ana metinler, birincil kaynaklar, akademik çalışmalar, karşı tez ve veri kaynakları.",
+      "gruplar": [
+       {
+        "baslik": "Ana metinler",
+        "ogeler": [
+         "Antonio Gramsci, <i>Selections from the Prison Notebooks</i>, ed. ve çev. Quintin Hoare ve Geoffrey Nowell Smith (Lawrence &amp; Wishart, 1971): siper benzetmesi s. 238; rıza ve zor s. 263; sağduyu s. 419; \"artık yöneten değil, yalnızca hükmeden\" s. 275–276",
+         "Peter Ives ve Nadia Urbinati (ed.), \"Antonio Gramsci\", <i>Stanford Encyclopedia of Philosophy</i> · <a href=\"https://plato.stanford.edu/entries/gramsci/\">https://plato.stanford.edu/entries/gramsci/</a>",
+         "International Gramsci Society, Gramsci kronolojisi (tutuklanma 08.11.1926, ceza 04.06.1928, ölüm 27.04.1937)",
+         "Cihan Tuğal, <i>Passive Revolution: Absorbing the Islamic Challenge to Capitalism</i> (Stanford University Press, 2009); Türkçesi <i>Pasif Devrim</i> (Koç Üniversitesi Yayınları)"
+        ]
+       },
+       {
+        "baslik": "Birincil kaynaklar",
+        "ogeler": [
+         "Recep Tayyip Erdoğan, Ensar Vakfı 38. Genel Kurulu konuşması, İstanbul, 28.05.2017 (AK Parti kaydı) · <a href=\"https://www.youtube.com/watch?v=0CZePa18Mg4\">https://www.youtube.com/watch?v=0CZePa18Mg4</a>",
+         "Recep Tayyip Erdoğan, İbn Haldun Üniversitesi külliye açılışı, 19.10.2020 (Cumhurbaşkanlığı kaydı) · <a href=\"https://www.youtube.com/watch?v=ENDrAuWxhtg\">https://www.youtube.com/watch?v=ENDrAuWxhtg</a>",
+         "Recep Tayyip Erdoğan, TRT World tanıtım gecesi, 15.11.2016 (TRT Avaz kaydı) · <a href=\"https://www.youtube.com/watch?v=VHZOrXp1cKU\">https://www.youtube.com/watch?v=VHZOrXp1cKU</a>",
+         "Recep Tayyip Erdoğan, AK Parti Genişletilmiş İl Başkanları Toplantısı, Ankara, 15.08.2022 (AK Parti kaydı) · <a href=\"https://www.youtube.com/watch?v=4YW96BbCo74\">https://www.youtube.com/watch?v=4YW96BbCo74</a>",
+         "14 sayılı Cumhurbaşkanlığı Kararnamesi (İletişim Başkanlığı), 24.07.2018",
+         "TBMM Plan ve Bütçe Komisyonu tutanağı, 01.12.2025 (2026 bütçesi)",
+         "Erlik, YouTube yayınları: 03.11.2026 · <a href=\"https://www.youtube.com/watch?v=No6obTluKA8\">https://www.youtube.com/watch?v=No6obTluKA8</a> · 08.11.2026 · <a href=\"https://www.youtube.com/watch?v=bRm1TOO23u4\">https://www.youtube.com/watch?v=bRm1TOO23u4</a> · 06.12.2026 · <a href=\"https://www.youtube.com/watch?v=qO_ZwRJkeIY\">https://www.youtube.com/watch?v=qO_ZwRJkeIY</a>",
+         "Ankara Bölge Adliye Mahkemesi 36. Hukuk Dairesi, CHP 38. Olağan Kurultayı kararı, 21.05.2026 (Bianet, 17.07.2026; NTV, 25.08.2026 aktarımıyla)"
+        ]
+       },
+       {
+        "baslik": "Hakemli ve akademik çalışmalar",
+        "ogeler": [
+         "Cihan Tuğal (2009), yukarıda; kitap eleştirisi: <i>New Perspectives on Turkey</i> (Cambridge University Press)",
+         "Stanford Internet Observatory (Haziran 2020), Twitter'ın kapattığı Türkiye ağı üzerine rapor",
+         "İGAM ve Friedrich Ebert Vakfı, <i>Milliyetçiliğin Dönüşümü ve \"Genç\" Yüzleri</i> (Nisan 2025; 18–30 yaş, 6 il, 49 derinlemesine görüşme)"
+        ]
+       },
+       {
+        "baslik": "Karşı tez",
+        "ogeler": [
+         "Nicholas Abercrombie, Stephen Hill ve Bryan S. Turner, <i>The Dominant Ideology Thesis</i> (Allen &amp; Unwin, 1980): egemen ideoloji tezinin eleştirisi",
+         "James C. Scott, <i>Domination and the Arts of Resistance</i> (Yale University Press, 1990)",
+         "Karşı kesitin sınaması: \"rıza değil, düz tahakküm\" itirazı; videodaki dayanakları 31.03.2024 seçim sonucu ve Erdoğan'ın kendi \"kuramadık\" ifadesi"
+        ]
+       },
+       {
+        "baslik": "Veri kaynakları",
+        "ogeler": [
+         "Sınır Tanımayan Gazeteciler (RSF), Türkiye sayfası ve 22.03.2018 açıklaması (Doğan Medya satışı)",
+         "İFÖD, EngelliWeb 2025 raporu (19 Mart 2025 sonrası erişim engelleri)",
+         "Sayıştay, Diyanet İşleri Başkanlığı 2025 denetim raporu (143.440 çalışan; soL, 30.10.2026 aktarımı)",
+         "Aile ve Sosyal Hizmetler Bakanlığı, 2024 Faaliyet Raporu (4.575.000 hane; Habertürk, 17.04.2025 aktarımı)",
+         "Savunma Sanayii Başkanlığı, 2025 savunma ve havacılık ihracatı (10,05 milyar dolar)",
+         "Yüksek Seçim Kurulu, 31.03.2024 mahallî idareler seçimi kesin sonuçları",
+         "CORE araştırması (2025), gençlerde kurumlara güven (Serbestiyet, 02.11.2025)"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Kaynak notları",
+      "not": "Videodaki olgusal iddiaların kaynakları, anlatı sırasıyla. Numaralar senaryonun teyit tablosundaki sıra numaralarıdır; metinden çıkan satırlar listede yer almaz. Yorum satırlarında dayandıkları olgular gösterilir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "<b>1</b><span>Vatan, 29.05.2017; Hürriyet Daily News, 29.05.2017; konuşmanın kaydı: AK Parti resmî YouTube kanalı</span>",
+         "<b>3</b><span>Yorum; dayanağı Kasım 2015 seçimiyle oluşan Meclis çoğunluğu ve 16.04.2017 halk oylaması</span>",
+         "<b>2</b><span>Bianet, 19.10.2020; soL, 19.10.2020. Metinde özetle, tırnaksız</span>",
+         "<b>47</b><span>Yorum; dayanağı 36, 37 ve 82 numaralı satırlar</span>",
+         "<b>4</b><span><i>Stanford Encyclopedia of Philosophy</i>, \"Antonio Gramsci\"; International Gramsci Society kronolojisi (bazı kaynaklar 9 Kasım yazar; bu iki kaynak 8 Kasım)</span>",
+         "<b>5</b><span>International Gramsci Society; Hoare ve Nowell Smith (1971), giriş. Lafız çeviriye göre değiştiği için aktarım olarak, tırnaksız</span>",
+         "<b>6</b><span><i>Stanford Encyclopedia of Philosophy</i>; International Gramsci Society (karar 04.06.1928)</span>",
+         "<b>7</b><span><i>Stanford Encyclopedia of Philosophy</i>; \"Prison Notebooks\" (İngilizce Vikipedi): 33 defter, yaklaşık 3.000 sayfa, 1929–1935</span>",
+         "<b>9</b><span>Gramsci, <i>Hapishane Defterleri</i> (SPN s. 238); <i>Stanford Encyclopedia of Philosophy</i></span>",
+         "<b>10</b><span>SPN s. 263; <i>Stanford Encyclopedia of Philosophy</i></span>",
+         "<b>11</b><span><i>Stanford Encyclopedia of Philosophy</i> (SPN s. 419)</span>",
+         "<b>70</b><span>Cihan Tuğal, <i>Passive Revolution</i> (Stanford University Press, 2009); <i>Pasif Devrim</i> (Koç Üniversitesi Yayınları). Ekranda künye</span>",
+         "<b>61</b><span>Diyanet'in 2026 bütçesi 174 milyar 389 milyon TL: Diken, 01.12.2025; soL, 30.10.2026</span>",
+         "<b>62</b><span>143.440 çalışan (2025 sonu): Sayıştay 2025 raporu, soL 30.10.2026 aktarımı</span>",
+         "<b>63</b><span>e-Devlet, \"Diyanet İşleri Cuma ve Bayram Hutbeleri\" hizmeti; CNN Türk, 11.07.2025</span>",
+         "<b>64</b><span>Hürriyet, 02.02.2012 (\"Dindar nesil yetiştireceğiz\"); Diken; Bianet. Metinde özetle, tırnaksız</span>",
+         "<b>65</b><span>ÇEDES (MEB, Diyanet ve Gençlik ve Spor Bakanlığı, 2021): Bianet; Sözcü, 2023; BirGün, 03.12.2024</span>",
+         "<b>65b</b><span>Yorum; dayandığı olgu MEB'in vakıf ve dernek protokolleri (Medyascope, 26.12.2023 ve 13.09.2024; Bianet). Tarikat mensuplarının \"manevi danışman\" unvanıyla görevlendirildiğine dair resmî kayıt yoktur; cümle eleştirel değerlendirmedir</span>",
+         "<b>18</b><span>Cumhuriyet, 15.11.2016; Sözcü, 15.11.2016. İki haberde lafız farklı; videoda Erdoğan'ın kendi sesi (TRT Avaz kaydı)</span>",
+         "<b>19</b><span>Diriliş: Ertuğrul, TRT 1, beş sezon; final 29.05.2019 (150. bölüm): CNN Türk ve Habertürk, Mayıs 2019</span>",
+         "<b>15</b><span>14 sayılı Cumhurbaşkanlığı Kararnamesi, 24.07.2018; Bianet, 24.07.2018</span>",
+         "<b>15b</b><span>Fahrettin Altun, Temmuz 2018 – 10.07.2025: Medyascope, 10.07.2025; Diken; Türkgün</span>",
+         "<b>16</b><span>İletişim Başkanlığı 2026 bütçesi 7 milyar 564 milyon TL: TBMM Plan ve Bütçe Komisyonu tutanağı, 01.12.2025; Diken, 01.12.2025</span>",
+         "<b>54</b><span>Aile Yılı ve \"Aile ve Çocuk Dostu Yapım ve Dizi Teşvik Ödülleri\" (toplam 18 milyon TL): Yeni Asır, 02.08.2025; A Haber, 04.03.2026</span>",
+         "<b>55</b><span>RTÜK Başkanı Mehmet Daniş, Mart 2026 (\"Aklın, Ailenin, Ahlakın Korunması\"): A Haber, 04.03.2026; Türkgün</span>",
+         "<b>20</b><span>Gülşen: 30.04.2022 sahne sözü; 25.08.2022 tutuklama; 29.08.2022 ev hapsiyle tahliye; 10 ay hapis, hükmün açıklanmasının geri bırakılması (Mayıs 2023): NTV, 03.05.2023; Diken; BirGün</span>",
+         "<b>21</b><span>Kızılcık Şerbeti: RTÜK kararları (Mart 2023; açıklanan gerekçe kadına şiddet sahnesi), yayının 14.04.2023'te kesilmesi: Diken, 22.03.2023; soL, 14.04.2023; Medyascope, 15.04.2023. Mahkeme 07.04 ve 26.04.2023'te yürütmeyi durdurdu (Serbestiyet; Medyascope)</span>",
+         "<b>22</b><span>Manifest: 06.09.2025 konseri, soruşturma; 3 ay 22 gün hapis, hükmün açıklanmasının geri bırakılması (Aralık 2025): Euronews Türkçe, 10.09, 11.09 ve 15.12.2025; Bianet</span>",
+         "<b>23</b><span>Boğaç Soydemir ve konuğu: 23.09.2025 tutuklama, 24.10.2025 tahliye; 7 ay 15 gün, hükmün açıklanmasının geri bırakılması: Bianet ve Medyascope, 23.09 ve 24.10.2025; DHA</span>",
+         "<b>23b</b><span>Deniz Göktaş: \"Ölü Deniz\" 24.06.2026'da YouTube'da yayımlandı; 03.07.2026 tutuklama: Euronews Türkçe, 03.07.2026; NTV; Medyascope, 03.07.2026; Evrensel; Gazete Oksijen, 28.08.2026</span>",
+         "<b>24</b><span>20, 22 ve 23 numaralı satırlar</span>",
+         "<b>26</b><span>Yorum; dayanağı 20–23 numaralı olgular</span>",
+         "<b>27</b><span>Twitter, Haziran 2020 açıklaması (7.340 hesap): Stanford Internet Observatory; Al Jazeera, 12.06.2020; VOA</span>",
+         "<b>27b</b><span>Fahrettin Altun'un karara tepkisi, 12.06.2020: Bianet; memurlar.net; VOA; Cumhuriyet</span>",
+         "<b>28</b><span>İFÖD, EngelliWeb 2025; Diken, 17.06.2026. Ekranda kaynak satırı</span>",
+         "<b>29</b><span>Doğan Medya Grubu'nun Demirören Holding'e satışı ve en çok izlenen on kanal: RSF, 22.03.2018; Bianet, 28.03.2023</span>",
+         "<b>30</b><span>Satışın Ziraat Bankası kredisiyle finansmanı: Evrensel, 21.03.2018; BirGün; Bianet, 28.03.2023; soL. Tutar kaynaklarda farklı olduğu için metinde \"büyük kısmı\"</span>",
+         "<b>31</b><span>Mart 2025 – Kasım 2026 arasında yönetimi TMSF'ye geçen 11 medya kuruluşu: Gazete Oksijen, 17.11.2026; Milli Gazete; Diken, 17.11.2026; Medyascope. Gerekçeler dosyadan dosyaya farklıdır</span>",
+         "<b>68</b><span>2024'te 4.575.000 hane: Aile ve Sosyal Hizmetler Bakanlığı 2024 Faaliyet Raporu (Habertürk, 17.04.2025 aktarımı)</span>",
+         "<b>69</b><span>Yorum; sosyal yardım ile oy arasında nedensel bağ iddia edilmiyor</span>",
+         "<b>32</b><span>TCG Anadolu, Sarayburnu, 17.04–02.05.2023, 140.055 ziyaretçi; seçim 14.05.2023: Defence Turkey; Vatan/İHA</span>",
+         "<b>33b</b><span>T3 Vakfı mütevelli heyeti başkanı Selçuk Bayraktar; 14.05.2016 evliliği: Habertürk; Daily Sabah, 14.05.2016</span>",
+         "<b>33c</b><span>Yorum; dayanağı 33b</span>",
+         "<b>34</b><span>Savunma ve havacılık ihracatı 2025: 10,05 milyar dolar (2024: 7,1): Savunma Sanayii Başkanlığı açıklaması (Daily Sabah); DonanımHaber</span>",
+         "<b>35</b><span>Yorum; dayanağı 32–34 numaralı olgular</span>",
+         "<b>36</b><span>Anadolu Ajansı, 15.08.2022; Sabah, 16.08.2022; videoda Erdoğan'ın kendi sesi (AK Parti kaydı, 13:45–13:58)</span>",
+         "<b>37</b><span>İGAM ve Friedrich Ebert Vakfı raporu (Nisan 2025); Bianet, 09.04.2025</span>",
+         "<b>82</b><span>Aynı rapor, s. 5 (gençlerin iktidarın milliyetçi söylem ve politikalarını büyük ölçüde normalleştirmesi); Bianet, 09.04.2025</span>",
+         "<b>39</b><span>Erlik: anonim YouTube kanalı, 455 bin abone (Ekim 2024): Posta, 07.10.2024; TGRT Haber, 13.11.2022; Milli Gazete, 02.11.2026. Ekranda künye</span>",
+         "<b>72</b><span>Erlik, 06.12.2026 yayını, 39:29–41:50 · <a href=\"https://www.youtube.com/watch?v=qO_ZwRJkeIY\">https://www.youtube.com/watch?v=qO_ZwRJkeIY</a></span>",
+         "<b>96</b><span>Fon krizi, 15–16 Eylül 2026; SPK'nın 131 fonun tasfiyesini duyurması: Euronews, 26.09.2026; Medyascope, 01.10.2026; Diken; NTV</span>",
+         "<b>97</b><span>Erlik, 03.11.2026 ve 08.11.2026 yayınları (öfkenin Adalet Bakanı'na yönelmesi). \"Erdoğan'a değil\" anlatıcının değerlendirmesi</span>",
+         "<b>98</b><span>Akın Gürlek'in Cumhurbaşkanı kararıyla Adalet Bakanlığına atanması, Şubat 2026: Diken; Habertürk; Bloomberg HT; Medyascope, 11.02.2026</span>",
+         "<b>74</b><span>Yorum; dayanağı Erlik'in 03.11, 14.11, 22.11 ve 06.12.2026 yayınları</span>",
+         "<b>95</b><span>Yorum; dayanağı 74 ve 97</span>",
+         "<b>43</b><span>Yorum (\"cambaza bak\", \"AKP'nin güttüğü bir öfke\"); dayanağı 37 numaralı rapor ve Erlik'in yayınları. Sınır: kanalın içeriği sistemli olarak taranmadı</span>",
+         "<b>89</b><span>HABAŞ patlaması (Aliağa, İzmir, Kasım 2026): soL, 09.11.2026; Diken; Evrensel, 10–14.11.2026</span>",
+         "<b>100</b><span>\"Türk mü, Türkiyeli mi?\" tartışması aynı dönemde: artizan, \"3–16 Kasım 2026 Gündem Değerlendirmesi\"; Medyascope, 19.11.2026 (\"Türk sineması mı, Türkiye sineması mı?\")</span>",
+         "<b>90</b><span>Yorum; ölçüm yapılmadı (haber sayısı, arama hacmi ya da yayın süresi karşılaştırılmadı)</span>",
+         "<b>91</b><span>19 Mart 2025 sonrası eylemler, miting ve imza kampanyası: Bianet (\"Saraçhane'ye veda\"); soL; Medyascope, 27.08.2025. \"Yönlendirdi\" anlatıcının değerlendirmesi</span>",
+         "<b>84</b><span>CHP 38. Olağan Kurultayı için \"mutlak butlan\" kararı, Ankara Bölge Adliye Mahkemesi 36. Hukuk Dairesi, 21.05.2026: Bianet, 17.07.2026; NTV, 25.08.2026; Milliyet</span>",
+         "<b>93</b><span>84 numaralı satır</span>",
+         "<b>85</b><span>Ekrem İmamoğlu 23.03.2025'ten beri tutuklu: Medyascope, 12.11.2026; NTV</span>",
+         "<b>92</b><span>Yorum (\"tek figür\", \"bu sebeple\"); dayandığı olgu 85</span>",
+         "<b>86</b><span>10.08.2026 \"çerçeve yasa\" oylaması: soL, 10.08 ve 11.08.2026; Evrensel, 10.08.2026. Sınır: ana muhalefet grubunun çoğu ret oyu verdi</span>",
+         "<b>94</b><span>86 numaralı satır; Meclis'e 2017'den beri tasarı değil teklif geldiği için \"kanun teklifleri\"</span>",
+         "<b>87</b><span>Yorum; dayanağı 84 ve 86</span>",
+         "<b>48</b><span>31.03.2024: CHP %37,8, AKP %35,5: YSK kesin sonuçları; NTV</span>",
+         "<b>50</b><span>Gramsci, SPN s. 275–276 (Defter 3, §34); Open University (OpenLearn)</span>",
+         "<b>51</b><span>Yorum; dayanağı 1, 2, 34, 37 ve 48. Ordu için ayrıca CORE 2025, gençlerde orduya güven 6,6/10 (Serbestiyet, 02.11.2025; İlke TV, 31.10.2025)</span>",
+         "<b>52</b><span><i>Stanford Encyclopedia of Philosophy</i>; International Gramsci Society (27.04.1937)</span>",
+         "<b>53</b><span>Anlatıcının çağrısı; olgu iddiası taşımaz</span>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gercek-ses",
+      "baslik": "Gerçek ses kayıtları",
+      "not": "Zaman damgası videodaki yerini gösterir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "0:08 Recep Tayyip Erdoğan · Ensar Vakfı 38. Genel Kurulu, 28.05.2017 · AK Parti resmî kanalı · <a href=\"https://www.youtube.com/watch?v=0CZePa18Mg4\">https://www.youtube.com/watch?v=0CZePa18Mg4</a>",
+         "2:57 Recep Tayyip Erdoğan · TRT World açılışı, 15.11.2016 · TRT Avaz · <a href=\"https://www.youtube.com/watch?v=VHZOrXp1cKU\">https://www.youtube.com/watch?v=VHZOrXp1cKU</a>",
+         "6:59 Recep Tayyip Erdoğan · AK Parti Genişletilmiş İl Başkanları Toplantısı, 15.08.2022 · AK Parti resmî kanalı · <a href=\"https://www.youtube.com/watch?v=4YW96BbCo74\">https://www.youtube.com/watch?v=4YW96BbCo74</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "film",
+      "baslik": "Film ve dizi kesitleri",
+      "not": "Yorum ve eleştiri amacıyla, seslendirme altında, yapımın müziği olmadan, birkaç saniyelik kesitler. Zaman videodaki yeridir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Payitaht Abdülhamid (2017–2021, TRT 1) · 0:31 · <a href=\"https://www.youtube.com/watch?v=a3urVZ9zWUo\">https://www.youtube.com/watch?v=a3urVZ9zWUo</a>",
+         "M. Il figlio del secolo (2025, Joe Wright; Sky Studios / The Apartment) · 0:58, 1:53 · <a href=\"https://www.youtube.com/watch?v=gNrk4fncnH8\">https://www.youtube.com/watch?v=gNrk4fncnH8</a>",
+         "Una giornata particolare (1977, Ettore Scola) · 1:55 · <a href=\"https://www.youtube.com/watch?v=KloWrqcHAF0\">https://www.youtube.com/watch?v=KloWrqcHAF0</a>",
+         "Amarcord (1973, Federico Fellini) · 2:03 · <a href=\"https://www.youtube.com/watch?v=BtG9ZM-ZHnY\">https://www.youtube.com/watch?v=BtG9ZM-ZHnY</a>",
+         "Diriliş: Ertuğrul (2014–2019, TRT 1) · 0:32, 3:06 · <a href=\"https://www.youtube.com/watch?v=3yjO6yfHLcU\">https://www.youtube.com/watch?v=3yjO6yfHLcU</a>",
+         "Kızılcık Şerbeti (2022–, Show TV) · 3:30–3:58 · <a href=\"https://www.youtube.com/watch?v=X_yBRarj8lE\">https://www.youtube.com/watch?v=X_yBRarj8lE</a>",
+         "Network (1976, Sidney Lumet) · 8:36 · <a href=\"https://www.youtube.com/watch?v=D-VF24H4Xrc\">https://www.youtube.com/watch?v=D-VF24H4Xrc</a>",
+         "Sirk / The Circus (1928, Charles Chaplin; © Roy Export S.A.S.) · 8:59 · <a href=\"https://www.youtube.com/watch?v=_Cfr7iv78o4\">https://www.youtube.com/watch?v=_Cfr7iv78o4</a>",
+         "The Truman Show (1998, Peter Weir; Paramount) · 10:01 · <a href=\"https://www.youtube.com/watch?v=TcG157VFbuY\">https://www.youtube.com/watch?v=TcG157VFbuY</a>",
+         "The Truman Show, kapanış sahnesi (çarpma ve duvardaki el) · 11:58–12:17 · <a href=\"https://www.youtube.com/watch?v=_XRKcUtOkbs\">https://www.youtube.com/watch?v=_XRKcUtOkbs</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "kurum",
+      "baslik": "Arşiv ve kurum kayıtları",
+      "not": "Kurumların ve kişilerin kendi yayınlarından kısa kesitler; arşiv ve kamu malı kayıtlar.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "AK Parti resmî kanalı: Ensar Vakfı 38. Genel Kurulu (28.05.2017) · <a href=\"https://www.youtube.com/watch?v=0CZePa18Mg4\">https://www.youtube.com/watch?v=0CZePa18Mg4</a> · Genişletilmiş İl Başkanları Toplantısı (15.08.2022) · <a href=\"https://www.youtube.com/watch?v=4YW96BbCo74\">https://www.youtube.com/watch?v=4YW96BbCo74</a> · Büyük İstanbul Mitingi (2023) · <a href=\"https://www.youtube.com/watch?v=gp1qfNSdlTM\">https://www.youtube.com/watch?v=gp1qfNSdlTM</a>",
+         "T.C. Cumhurbaşkanlığı: İbn Haldun Üniversitesi açılışı (19.10.2020) · <a href=\"https://www.youtube.com/watch?v=ENDrAuWxhtg\">https://www.youtube.com/watch?v=ENDrAuWxhtg</a> · Aile Yılı tanıtım programı (13.01.2025) · <a href=\"https://www.youtube.com/watch?v=LUfzTYSC1Uw\">https://www.youtube.com/watch?v=LUfzTYSC1Uw</a>",
+         "Recep Tayyip Erdoğan resmî kanalı: TCG Anadolu teslim töreni (10.04.2023) · <a href=\"https://www.youtube.com/watch?v=u_Y0yyq0DDQ\">https://www.youtube.com/watch?v=u_Y0yyq0DDQ</a> · grup toplantısı (21.01.2026) · <a href=\"https://www.youtube.com/watch?v=KpYsRQIlVfU\">https://www.youtube.com/watch?v=KpYsRQIlVfU</a> · Samsun (14.09.2026) · <a href=\"https://www.youtube.com/watch?v=Z0bdebEqOAA\">https://www.youtube.com/watch?v=Z0bdebEqOAA</a>",
+         "TBMM resmî kanalı · <a href=\"https://www.youtube.com/watch?v=aYrQN9EM91o\">https://www.youtube.com/watch?v=aYrQN9EM91o</a> · <a href=\"https://www.youtube.com/watch?v=01EqBCWO6v4\">https://www.youtube.com/watch?v=01EqBCWO6v4</a>",
+         "TRT Avaz: TRT World açılış töreni (15.11.2016) · <a href=\"https://www.youtube.com/watch?v=VHZOrXp1cKU\">https://www.youtube.com/watch?v=VHZOrXp1cKU</a>",
+         "DiyanetTV: Cuma hutbesi (02.10.2026) · <a href=\"https://www.youtube.com/watch?v=u7YOHJOsD7c\">https://www.youtube.com/watch?v=u7YOHJOsD7c</a>",
+         "T.C. İletişim Başkanlığı: Türkiye Ulus Markalama Forumu (13.01.2023) · <a href=\"https://www.youtube.com/watch?v=GwcAeGtQsYo\">https://www.youtube.com/watch?v=GwcAeGtQsYo</a>",
+         "Aile ve Sosyal Hizmetler Bakanlığı: SYDV tanıtım filmi (2022) · <a href=\"https://www.youtube.com/watch?v=w6HaSAK8j7Y\">https://www.youtube.com/watch?v=w6HaSAK8j7Y</a>",
+         "T.C. Adalet Bakanlığı · <a href=\"https://www.youtube.com/watch?v=8qggbw9W3I0\">https://www.youtube.com/watch?v=8qggbw9W3I0</a>",
+         "Türk Silahlı Kuvvetleri · <a href=\"https://www.youtube.com/watch?v=wD28HwBG0Wc\">https://www.youtube.com/watch?v=wD28HwBG0Wc</a> · TEKNOFEST · <a href=\"https://www.youtube.com/watch?v=lwBAj7lf3zM\">https://www.youtube.com/watch?v=lwBAj7lf3zM</a> · <a href=\"https://www.youtube.com/watch?v=CYuRQWM0-XE\">https://www.youtube.com/watch?v=CYuRQWM0-XE</a>",
+         "Baykar · <a href=\"https://www.youtube.com/watch?v=UEec_EbJgfU\">https://www.youtube.com/watch?v=UEec_EbJgfU</a> · <a href=\"https://www.youtube.com/watch?v=_xpCxsRqwbs\">https://www.youtube.com/watch?v=_xpCxsRqwbs</a> · Selçuk Bayraktar · <a href=\"https://www.youtube.com/watch?v=MYzFCLO-6zE\">https://www.youtube.com/watch?v=MYzFCLO-6zE</a>",
+         "Ekrem İmamoğlu resmî kanalı (Saraçhane, 31 Mart 2024, \"Barikat: Demokrasi Sınavında 1 Yıl\") · <a href=\"https://www.youtube.com/watch?v=wTlMLb5ybEw\">https://www.youtube.com/watch?v=wTlMLb5ybEw</a> · <a href=\"https://www.youtube.com/watch?v=kRidG_rWQ7E\">https://www.youtube.com/watch?v=kRidG_rWQ7E</a> · <a href=\"https://www.youtube.com/watch?v=nvr-8DxsT5o\">https://www.youtube.com/watch?v=nvr-8DxsT5o</a> · <a href=\"https://www.youtube.com/watch?v=ac3ksYEW8AM\">https://www.youtube.com/watch?v=ac3ksYEW8AM</a>",
+         "Özgür Özel kendi kanalı · <a href=\"https://www.youtube.com/watch?v=8vpNpqI2jYE\">https://www.youtube.com/watch?v=8vpNpqI2jYE</a> · CHP resmî kanalı (Kemal Kılıçdaroğlu) · <a href=\"https://www.youtube.com/watch?v=dAuvUCPynXo\">https://www.youtube.com/watch?v=dAuvUCPynXo</a>",
+         "manifest resmî kanalı · <a href=\"https://www.youtube.com/watch?v=0pg0raFMNIU\">https://www.youtube.com/watch?v=0pg0raFMNIU</a> · Deniz Göktaş kanalı · <a href=\"https://www.youtube.com/watch?v=ksaVzHyClto\">https://www.youtube.com/watch?v=ksaVzHyClto</a> · ERLİK kanalı · <a href=\"https://www.youtube.com/watch?v=qO_ZwRJkeIY\">https://www.youtube.com/watch?v=qO_ZwRJkeIY</a>",
+         "Haluk Bilginer söyleşisi: Filmfestival Türkei/Deutschland (FFTD26), 06.03.2026 · <a href=\"https://www.youtube.com/watch?v=B9aLSo0Nzro\">https://www.youtube.com/watch?v=B9aLSo0Nzro</a>",
+         "1960'lar balo görüntüsü: arşiv filmi (Odatv yüklemesi; asıl hak sahibi belirtilmemiş) · <a href=\"https://www.youtube.com/watch?v=TNbQVfnjmsY\">https://www.youtube.com/watch?v=TNbQVfnjmsY</a>",
+         "Saraçhane, Mart 2025 (X kayıtları): Serkan Ocak, 22.03.2025 · <a href=\"https://x.com/serkanocakkk/status/1903570422920355997\">https://x.com/serkanocakkk/status/1903570422920355997</a> · Gazete Pencere, 23.03.2025 · <a href=\"https://x.com/gazetepencere/status/1903910408781467845\">https://x.com/gazetepencere/status/1903910408781467845</a> · Cumhuriyet (görüntü Kemal Aslan), 27.03.2025 · <a href=\"https://x.com/cumhuriyetgzt/status/1905279500738232617\">https://x.com/cumhuriyetgzt/status/1905279500738232617</a>",
+         "Kamu malı: U.S. Army Signal Corps, 1918 siper görüntüsü (archive.org) · <a href=\"https://archive.org/details/AmericaG1918_2\">https://archive.org/details/AmericaG1918_2</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "muzik",
+      "baslik": "Müzik",
+      "not": "CC BY 4.0.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "\"String Impromptu Number 1\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "\"SCP-x6x (Hopes)\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Dark Times\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Decline\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "\"Metaphysik\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "\"End of the Era\" Kevin MacLeod (incompetech.com) · Licensed under Creative Commons: By Attribution 4.0 License · <a href=\"http://creativecommons.org/licenses/by/4.0/\">http://creativecommons.org/licenses/by/4.0/</a>",
+         "'Signal to Noise' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'Memories Of Stone' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'Passage Of Time' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
+         "'In This Moment' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görsel atıfları",
+      "not": "Yazar, lisans ve kaynak bağlantısı. Görseller video kadrajına göre kırpılmış ve renk ayarı yapılmış olabilir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Antonio Gramsci, 1922 · bilinmeyen fotoğrafçı · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Gramsci_1922.jpg\">https://commons.wikimedia.org/wiki/File:Gramsci_1922.jpg</a>",
+         "Gramsci'nin sicil fotoğrafı, 1933 · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Gramsci_foto_segnaletica.jpg\">https://commons.wikimedia.org/wiki/File:Gramsci_foto_segnaletica.jpg</a>",
+         "Gramsci, dört hapishane defteri · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Antonio_Gramsci_-_Quattro_quaderni_del_carcere.jpg\">https://commons.wikimedia.org/wiki/File:Antonio_Gramsci_-_Quattro_quaderni_del_carcere.jpg</a>",
+         "Gramsci, ilk defter (8 Şubat 1929) · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Antonio_Gramsci_-_Primo_quaderno_-_8._febbraio_1929_-_Note_e_appunti-_Prison_notebook.jpg\">https://commons.wikimedia.org/wiki/File:Antonio_Gramsci_-_Primo_quaderno_-_8._febbraio_1929_-_Note_e_appunti-_Prison_notebook.jpg</a>",
+         "Gramsci, defterler sergide · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Antonio_Gramsci_-_Quaderni_-_Exhibition_display.jpg\">https://commons.wikimedia.org/wiki/File:Antonio_Gramsci_-_Quaderni_-_Exhibition_display.jpg</a>",
+         "Roma Yürüyüşü, Quirinale, 1922 · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:March_on_Rome_1922_-_Quirinale.jpg\">https://commons.wikimedia.org/wiki/File:March_on_Rome_1922_-_Quirinale.jpg</a>",
+         "Faşist genelkurmay, 1922 · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Stato_maggiore_fascista_1922.jpg\">https://commons.wikimedia.org/wiki/File:Stato_maggiore_fascista_1922.jpg</a>",
+         "Napoli faşist mitingi, 24 Ekim 1922 · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Naples_Fascist_rally_on_24_October_1922_(2).jpg\">https://commons.wikimedia.org/wiki/File:Naples_Fascist_rally_on_24_October_1922_(2).jpg</a>",
+         "Viktor Bulla, Nevski Bulvarı, Temmuz 1917 · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg\">https://commons.wikimedia.org/wiki/File:19170704_Riot_on_Nevsky_prosp_Petrograd.jpg</a>",
+         "2427999 · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-10666/\">https://pixabay.com/videos/id-10666/</a>",
+         "Coverr-Free-Footage · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-1630/\">https://pixabay.com/videos/id-1630/</a>",
+         "B_A · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-7558/\">https://pixabay.com/videos/id-7558/</a>",
+         "xat-ch · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-53902/\">https://pixabay.com/videos/id-53902/</a>",
+         "E_S_Mayorga · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-88738/\">https://pixabay.com/videos/id-88738/</a>",
+         "hulkiokantabak · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-26920/\">https://pixabay.com/videos/id-26920/</a>",
+         "alexborodai · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-84973/\">https://pixabay.com/videos/id-84973/</a>",
+         "ilbellodelweb · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-33517/\">https://pixabay.com/videos/id-33517/</a>",
+         "Engin_Akyurt · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-29552/\">https://pixabay.com/videos/id-29552/</a>",
+         "Engin_Akyurt (Antalya, Cumhuriyet Meydanı) · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-99430/\">https://pixabay.com/videos/id-99430/</a>",
+         "magicmore (karanlıkta telefon) · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-169445/\">https://pixabay.com/videos/id-169445/</a>",
+         "Matthias_Groeneveld (koyun sürüsü) · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-120739/\">https://pixabay.com/videos/id-120739/</a>",
+         "Guyjass (koyun sürüsü) · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-50706/\">https://pixabay.com/videos/id-50706/</a>",
+         "jLasWilson (koyun sürüsü) · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-2680/\">https://pixabay.com/videos/id-2680/</a>",
+         "Eaktas06 (koyun sürüsü) · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-112761/\">https://pixabay.com/videos/id-112761/</a>",
+         "adege (koyun sürüsü) · Pixabay İçerik Lisansı · <a href=\"https://pixabay.com/videos/id-291478/\">https://pixabay.com/videos/id-291478/</a>",
+         "Animasyon dokuları ve modelleri: Poly Haven ve ambientCG · CC0",
+         "Yazı tipleri: Bodoni Moda, Cinzel (SIL OFL 1.1), Special Elite (Apache 2.0)"
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Animasyonlar (hapishane hücresindeki masa ve pano), harita ve grafikler Hegemon'un kendi üretimidir. Son güncelleme: 12.12.2026."
+   }
+  },
+  {
    "id": "sovyet-interneti",
    "no": 5,
    "baslik": "ABD'yi Korkutan Sovyet İnterneti",
@@ -3563,6 +3985,14 @@
     {
      "id": "yeni-yalta",
      "t": "8:42"
+    },
+    {
+     "id": "hegemonya",
+     "t": "0:55"
+    },
+    {
+     "id": "hegemonya",
+     "t": "11:31"
     }
    ],
    "id": "r155"
@@ -4255,6 +4685,748 @@
    ],
    "etiket": "Veri",
    "id": "r202"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Selections from the Prison Notebooks",
+   "alt": "Antonio Gramsci · ed. Q. Hoare ve G. Nowell Smith · Lawrence & Wishart, 1971",
+   "aciklama": "Hapishane defterlerinden seçki. Siper ve tahkimat benzetmesi, zırhını zordan alan rıza, sağduyu ve \"artık yöneten değil, yalnızca hükmeden\" sınıf.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "1:35"
+    },
+    {
+     "id": "hegemonya",
+     "t": "1:49"
+    },
+    {
+     "id": "hegemonya",
+     "t": "10:47"
+    }
+   ],
+   "id": "r203"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Antonio Gramsci (Stanford Encyclopedia of Philosophy)",
+   "alt": "Peter Ives ve Nadia Urbinati · SEP",
+   "aciklama": "Gramsci'nin hayatı, tutuklanması ve hegemonya kavramı için başvuru maddesi.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "0:55"
+    }
+   ],
+   "link": "https://plato.stanford.edu/entries/gramsci/",
+   "id": "r204"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Passive Revolution",
+   "alt": "Cihan Tuğal · Stanford University Press, 2009 · Türkçesi Pasif Devrim (Koç Üniversitesi Yayınları)",
+   "aciklama": "AKP'nin İslami muhalefeti sisteme nasıl kattığını Gramsci'nin kavramlarıyla okuyan çalışma. Ekranda künye.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "2:16"
+    }
+   ],
+   "id": "r205"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Milliyetçiliğin Dönüşümü ve \"Genç\" Yüzleri",
+   "alt": "İGAM ve Friedrich Ebert Vakfı · Nisan 2025",
+   "aciklama": "18–30 yaş milliyetçi gençlerle 49 derinlemesine görüşme: otoriterliğe karşılar, devleti başarısız buluyorlar, iktidarın milliyetçi söylemini büyük ölçüde normalleştirmişler.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "7:37"
+    }
+   ],
+   "id": "r206"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Benito Mussolini",
+   "alt": "İtalya başbakanı (1922–1943)",
+   "aciklama": "Gramsci'yi tutuklatan faşist rejimin başı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "0:55"
+    }
+   ],
+   "id": "r207"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Recep Tayyip Erdoğan",
+   "alt": "Cumhurbaşkanı",
+   "aciklama": "2017'de \"kültürel iktidarımız konusunda sıkıntılarımız var\" dedi; bölümün sorusu bu cümleden çıkıyor. Videoda üç gerçek ses kaydı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "0:02"
+    },
+    {
+     "id": "hegemonya",
+     "t": "2:55"
+    },
+    {
+     "id": "hegemonya",
+     "t": "6:54"
+    }
+   ],
+   "id": "r208"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Fahrettin Altun",
+   "alt": "İletişim Başkanı (2018–2025)",
+   "aciklama": "İletişim Başkanlığının yedi yıllık başkanı; Twitter'ın 2020 kararına itiraz etti.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "3:17"
+    },
+    {
+     "id": "hegemonya",
+     "t": "4:45"
+    }
+   ],
+   "id": "r209"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Mehmet Daniş",
+   "alt": "RTÜK Başkanı",
+   "aciklama": "\"Aile dostu\" dizi ödüllerinin formülünü üç kelimeyle koydu: akıl, aile, ahlak.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "3:47"
+    }
+   ],
+   "id": "r210"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Gülşen",
+   "alt": "Şarkıcı",
+   "aciklama": "Sahnedeki bir imam hatip esprisi yüzünden 2022'de tutuklandı; 10 ay hapis, hükmün açıklanması geri bırakıldı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "3:54"
+    }
+   ],
+   "id": "r211"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Manifest",
+   "alt": "Müzik grubu",
+   "aciklama": "Eylül 2025 konserinden günler sonra soruşturma açıldı; 3 ay 22 gün, hükmün açıklanması geri bırakıldı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "4:02"
+    }
+   ],
+   "id": "r212"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Boğaç Soydemir",
+   "alt": "YouTube programcısı",
+   "aciklama": "Bir espri yüzünden konuğuyla birlikte bir ay cezaevinde kaldı (Eylül–Ekim 2025).",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "4:06"
+    }
+   ],
+   "id": "r213"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Deniz Göktaş",
+   "alt": "Komedyen",
+   "aciklama": "\"Ölü Deniz\" gösterisi yayımlandıktan dokuz gün sonra, Temmuz 2026'da tutuklandı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "4:10"
+    }
+   ],
+   "id": "r214"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Selçuk Bayraktar",
+   "alt": "Baykar; T3 Vakfı mütevelli heyeti başkanı",
+   "aciklama": "Bayraktar İHA'larının tasarımcısı, TEKNOFEST'i düzenleyen vakfın başı, Erdoğan'ın damadı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "6:16"
+    }
+   ],
+   "id": "r215"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Erlik",
+   "alt": "Anonim YouTube yorumcusu",
+   "aciklama": "İktidarı eleştiriyor, Erdoğan'ı savunmuyor; bölüm öfkesinin hangi hedeflere yöneldiğine bakıyor.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "8:00"
+    },
+    {
+     "id": "hegemonya",
+     "t": "8:05"
+    }
+   ],
+   "id": "r216"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Akın Gürlek",
+   "alt": "Adalet Bakanı (Şubat 2026'dan beri)",
+   "aciklama": "Fon krizinde Erlik'in öfkesinin yöneldiği bakan; koltuğa Erdoğan'ın kararıyla oturdu.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "8:18"
+    }
+   ],
+   "id": "r217"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Ekrem İmamoğlu",
+   "alt": "İstanbul Büyükşehir Belediye Başkanı",
+   "aciklama": "23 Mart 2025'ten beri tutuklu; bölümün değerlendirmesiyle muhalefet sınırlarını aşabilecek tek figür.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "9:43"
+    }
+   ],
+   "id": "r218"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Haluk Bilginer",
+   "alt": "Oyuncu",
+   "aciklama": "\"Türk mü, Türkiyeli mi?\" tartışmasının çıkış noktası olan söyleşi. Görüntü: FFTD26 festival söyleşisi, 06.03.2026.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "9:07"
+    }
+   ],
+   "id": "r219"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Özgür Özel",
+   "alt": "YENİ Parti genel başkanı",
+   "aciklama": "Görüntüde; \"muhalefet partilerinin de payı var\" cümlesinin üstünde.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "9:26"
+    }
+   ],
+   "id": "r220"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Kemal Kılıçdaroğlu",
+   "alt": "CHP genel başkanı",
+   "aciklama": "21.05.2026 mahkeme kararıyla CHP genel başkanlığına döndü; görüntüde.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "9:38"
+    }
+   ],
+   "id": "r221"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Payitaht Abdülhamid",
+   "alt": "TRT 1, 2017–2021",
+   "aciklama": "Devlet kanalının tarih dizisi; açılıştaki bölünmüş ekranın alt yarısı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "0:31"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=a3urVZ9zWUo",
+   "id": "r222"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Diriliş: Ertuğrul",
+   "alt": "TRT 1, 2014–2019",
+   "aciklama": "Devlet kanalında beş sezon süren dizi.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "0:32"
+    },
+    {
+     "id": "hegemonya",
+     "t": "3:07"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=3yjO6yfHLcU",
+   "id": "r223"
+  },
+  {
+   "kat": "medya",
+   "baslik": "M. Il figlio del secolo",
+   "alt": "Joe Wright · Sky Studios / The Apartment, 2025",
+   "aciklama": "Mussolini'nin yükselişi; Roma 1926 sahnelerinin canlandırması.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "0:58"
+    },
+    {
+     "id": "hegemonya",
+     "t": "1:53"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=gNrk4fncnH8",
+   "id": "r224"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Una giornata particolare",
+   "alt": "Ettore Scola, 1977",
+   "aciklama": "Faşist İtalya'da gündelik hayat.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "1:55"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=KloWrqcHAF0",
+   "id": "r225"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Amarcord",
+   "alt": "Federico Fellini, 1973",
+   "aciklama": "Taşrada faşizmin sıradanlığı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "2:03"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=BtG9ZM-ZHnY",
+   "id": "r226"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Kızılcık Şerbeti",
+   "alt": "Show TV, 2022–",
+   "aciklama": "Yayını 14.04.2023'te bir akşam yarıda kesilen dizi.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "3:59"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=X_yBRarj8lE",
+   "id": "r227"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Network",
+   "alt": "Sidney Lumet, 1976",
+   "aciklama": "Öfkenin ekranda nasıl yönlendirildiği.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "8:36"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=D-VF24H4Xrc",
+   "id": "r228"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Sirk (The Circus)",
+   "alt": "Charles Chaplin, 1928",
+   "aciklama": "\"Cambaza bak\": dikkatin başka yere çekilmesi.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "8:59"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=_Cfr7iv78o4",
+   "id": "r229"
+  },
+  {
+   "kat": "medya",
+   "baslik": "The Truman Show",
+   "alt": "Peter Weir · Paramount, 1998",
+   "aciklama": "Görünmeyen çitin imgesi: gökyüzü bir duvar, kapanışta duvardaki el.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "10:01"
+    },
+    {
+     "id": "hegemonya",
+     "t": "11:58"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=TcG157VFbuY",
+   "id": "r230"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Erdoğan · Ensar Vakfı 38. Genel Kurulu",
+   "alt": "AK Parti resmî kanalı, 28.05.2017 · gerçek ses",
+   "aciklama": "\"Hâlâ sosyal ve kültürel iktidarımız konusunda sıkıntılarımız var.\"",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "0:08"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=0CZePa18Mg4",
+   "etiket": "Ses",
+   "id": "r231"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Erdoğan · TRT World açılışı",
+   "alt": "TRT Avaz, 15.11.2016 · gerçek ses",
+   "aciklama": "Aslan ve avcı atasözü.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "2:57"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=VHZOrXp1cKU",
+   "etiket": "Ses",
+   "id": "r232"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Erdoğan · AK Parti Genişletilmiş İl Başkanları Toplantısı",
+   "alt": "AK Parti resmî kanalı, 15.08.2022 · gerçek ses",
+   "aciklama": "\"Yerli ve milli muhalefet açığı.\"",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "6:59"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=4YW96BbCo74",
+   "etiket": "Ses",
+   "id": "r233"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Cuma hutbesi",
+   "alt": "DiyanetTV, 02.10.2026",
+   "aciklama": "Tek merkezde yazılıp bütün camilerde okunan hutbe.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "2:37"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=u7YOHJOsD7c",
+   "etiket": "Kayıt",
+   "id": "r234"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "14 sayılı Cumhurbaşkanlığı Kararnamesi",
+   "alt": "24.07.2018",
+   "aciklama": "İletişim Başkanlığını kuran kararname.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "3:14"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r235"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Twitter'ın Türkiye ağı açıklaması",
+   "alt": "Twitter ve Stanford Internet Observatory, 12.06.2020",
+   "aciklama": "AKP gençlik kollarına bağlandığı söylenen 7.340 hesap kapatıldı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "4:36"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r236"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "EngelliWeb 2025",
+   "alt": "İFÖD",
+   "aciklama": "19 Mart 2025'i izleyen günlerde 985 X hesabına erişim engeli.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "4:47"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r237"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Sınır Tanımayan Gazeteciler · Türkiye",
+   "alt": "RSF, 22.03.2018",
+   "aciklama": "Doğan Medya satışından sonra en çok izlenen on kanalın dokuzu hükümete yakın iş insanlarında.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "5:36"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r238"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Aile ve Sosyal Hizmetler Bakanlığı 2024 Faaliyet Raporu",
+   "alt": "Habertürk, 17.04.2025 aktarımı",
+   "aciklama": "2024'te 4.575.000 hane sosyal yardım aldı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "5:51"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r239"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Erlik · 06.12.2026 yayını",
+   "alt": "ERLİK YouTube kanalı · 39:29–41:50",
+   "aciklama": "\"Adam teflon tava gibi, istediğin kadar eleştir.\"",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "8:05"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=qO_ZwRJkeIY",
+   "etiket": "Kayıt",
+   "id": "r240"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Gramsci'nin hapishane defterleri",
+   "alt": "Wikimedia Commons · kamu malı",
+   "aciklama": "İlk defter (8 Şubat 1929) ve sergideki defterler; videonun iz nesnesi.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "1:14"
+    },
+    {
+     "id": "hegemonya",
+     "t": "11:31"
+    }
+   ],
+   "link": "https://commons.wikimedia.org/wiki/File:Antonio_Gramsci_-_Quattro_quaderni_del_carcere.jpg",
+   "etiket": "Görsel",
+   "id": "r241"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Diyanet İşleri Başkanlığı",
+   "alt": "2026 bütçesi 174 milyar TL · 143 bin çalışan",
+   "aciklama": "Gramsci'nin \"kilise\" sütununun Türkiye'deki karşılığı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "2:31"
+    }
+   ],
+   "etiket": "Kurum",
+   "id": "r242"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "ÇEDES",
+   "alt": "MEB, Diyanet ve Gençlik ve Spor Bakanlığı · 2021",
+   "aciklama": "Din görevlilerinin okullara \"manevi danışman\" olarak girdiği proje.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "2:48"
+    }
+   ],
+   "etiket": "Program",
+   "id": "r243"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "İletişim Başkanlığı",
+   "alt": "2018 · 2026 bütçesi 7,5 milyar TL",
+   "aciklama": "\"Komuta merkezi\": basın kartını veren kurum.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "3:11"
+    }
+   ],
+   "etiket": "Kurum",
+   "id": "r244"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "RTÜK aile dostu dizi ödülleri",
+   "alt": "RTÜK ve iki bakanlık · 2025 Aile Yılı · 18 milyon TL",
+   "aciklama": "Ödülün rızayı büyüttüğü örnek: akıl, aile, ahlak.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "3:38"
+    }
+   ],
+   "etiket": "Program",
+   "id": "r245"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Doğan Medya'nın Demirören Holding'e satışı",
+   "alt": "Mart 2018 · Ziraat Bankası kredisi",
+   "aciklama": "Hürriyet, Kanal D ve CNN Türk el değiştirdi.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "5:27"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r246"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "TMSF'ye geçen medya kuruluşları",
+   "alt": "Mart 2025 – Kasım 2026 · 11 kuruluş",
+   "aciklama": "Yönetimi devletin mevduat sigorta fonuna geçen medya.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "5:45"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r247"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "TCG Anadolu Sarayburnu'nda",
+   "alt": "Nisan 2023 · 140.055 ziyaretçi",
+   "aciklama": "Seçimden dört hafta önce halka açılan gemi.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "6:07"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r248"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "TEKNOFEST ve T3 Vakfı",
+   "alt": "Vakfın başında Selçuk Bayraktar",
+   "aciklama": "\"Gururun fabrikası ve maaşı.\"",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "6:12"
+    }
+   ],
+   "etiket": "Kurum",
+   "id": "r249"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Fon krizi",
+   "alt": "Eylül 2026 · SPK 131 fonun tasfiyesi",
+   "aciklama": "Erlik'in öfkesinin Erdoğan'a değil Adalet Bakanı'na yöneldiği an.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "8:13"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r250"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "HABAŞ patlaması",
+   "alt": "Aliağa, İzmir · Kasım 2026",
+   "aciklama": "Aynı günlerde \"Türk mü, Türkiyeli mi?\" tartışması gündemi kapladı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "9:04"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r251"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "CHP kurultay davası",
+   "alt": "Ankara BAM 36. Hukuk Dairesi · 21.05.2026 · \"mutlak butlan\"",
+   "aciklama": "Ana muhalefet partisinin genel başkanı yargı kararıyla değişti.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "9:39"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r252"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "31 Mart 2024 yerel seçimleri",
+   "alt": "CHP %37,8 · AKP %35,5",
+   "aciklama": "AKP kurulduğundan beri ilk kez bir seçimi ikinci bitirdi; karşı kesitin dayanağı.",
+   "bolumler": [
+    {
+     "id": "hegemonya",
+     "t": "10:29"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r253"
   }
  ]
 }
