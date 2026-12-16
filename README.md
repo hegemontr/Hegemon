@@ -14,9 +14,9 @@ Saf HTML + CSS + JavaScript; dış kütüphane, yazı tipi servisi ya da izleme 
 ```
 python yeni_bolum_ekle.py --sablon yeni_bolum.json
 # yeni_bolum.json dosyasını doldur
-python yeni_bolum_ekle.py yeni_bolum.json --srt EP06_tr.srt --kaynakca KAYNAKCA_EP06.html
+python yeni_bolum_ekle.py yeni_bolum.json --srt EP07_tr.srt --kaynakca KAYNAKCA_EP07.html
 git add -A
-git commit -m "Bölüm 06"
+git commit -m "Bölüm 07"
 git push
 ```
 Zaman alanına `"?Hayek'ten"` gibi soru işaretiyle başlayan bir anahtar kelime yazılırsa, araç altyazıda o kelimenin geçtiği ilk satırın zamanını kendisi bulur.

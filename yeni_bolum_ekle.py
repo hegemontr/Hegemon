@@ -4,7 +4,7 @@ Kullanım:
   python yeni_bolum_ekle.py --sablon yeni_bolum.json
       Doldurulacak boş bir şablon yazar.
 
-  python yeni_bolum_ekle.py yeni_bolum.json [--srt EP06_tr.srt] [--kaynakca KAYNAKCA_EP06.html]
+  python yeni_bolum_ekle.py yeni_bolum.json [--srt EP07_tr.srt] [--kaynakca KAYNAKCA_EP07.html]
       Şablondaki bölümü data.json'a ekler, kısa link klasörünü (<id>/index.html) açar.
       --srt verilirse "t" alanı "?anahtar kelime" biçimindeki her zaman, altyazıda o
       kelimenin geçtiği ilk satırın saniyesiyle doldurulur.
@@ -23,7 +23,7 @@ KATEGORILER = {"kitap", "isim", "medya", "arsiv", "turkiye"}
 SABLON = {
     "bolum": {
         "id": "kisa-link-adi",
-        "no": 6,
+        "no": 7,
         "baslik": "Bölüm başlığı",
         "tarih": "2026-12-20",
         "sure": "25:00",
