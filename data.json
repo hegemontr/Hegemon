@@ -29,6 +29,379 @@
  ],
  "bolumler": [
   {
+   "id": "dune-mesih",
+   "no": 7,
+   "baslik": "Dune: Mesih Nasıl Üretilir?",
+   "tarih": "2026-12-18",
+   "sure": "24:14",
+   "youtube": "VIDEO_ID",
+   "ozet": "Dune: Bölüm İki'nin finalinde çöl halkı kazanır, imparator diz çöker ve salon alkışlar. Frank Herbert sonraki kitabını o alkışın faturasını kesmek için yazdı: Dune Messiah'ta Paul 12 yıldır imparatordur ve adına yürütülen kutsal savaş 61 milyar insanı öldürmüştür. Bölüm, bir kurtarıcının nasıl üretildiğine hayal perdesinin iki yanından bakıyor: Fremenlerin arkasındaki gerçek halklar, Cezayir'de Frantz Fanon, Hicaz'da Lawrence, Afganistan'da gizli bir bütçe, zaferden sonra el değiştiren iktidar. Sonra itirazlar geliyor: Mandela, Hindistan, İsmet İnönü ve Hannah Arendt. Dune romanları ve filmleri hakkında sürprizbozan içerir.",
+   "kesit": {
+    "yuzey": "Bir seçilmiş kişi masalı: iyi bir genç, iktidarla bozuldu.",
+    "kurum": "Perdenin arkasında gölgeyi kesen ve ışığı yakanlar: bir tarikat, bir imparatorluk subayı, gizli bir bütçe.",
+    "altyapi": "Ezilenlerin gücü bir kişinin adında toplanır ve zaferden sonra o kişinin elinde kalır.",
+    "cevap": "Kurtarıcıyı çöl doğurmaz; düzen eker. Ve o düzenin içinden çıkan kurtarıcı zinciri kırmaz; eline alır.",
+    "soru": "Ezilenlerin gücü, bir kurtarıcıya devredilmeden kendi ellerinde kalabilir mi?"
+   },
+   "itiraz": {
+    "baslik": "En güçlü itiraz: Tacı bırakanlar da vardı",
+    "metin": "Nelson Mandela tek dönem görev yaptı ve çekildi. Hindistan'da bağımsızlığın partisi seçimi kaybetti ve gitti; İsmet İnönü iktidarı seçimden sonra devretti. Tezi en çok zayıflatacak bulgu, kurtuluş hareketlerinden doğan yönetimlerin çoğunun iktidarı seçimle devrettiğini gösteren bir karşılaştırma olurdu. Bölümün dayandığı karşılaştırma tersini söylüyor: silahlı devrimden doğan rejimler en uzun ömürlüler arasında. Bölümün vardığı yer: Belirleyici olan kurtarıcının niyeti değil, zaferin nasıl kazanıldığı olabilir."
+   },
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Neden alkışladık?"
+    },
+    {
+     "t": "3:54",
+     "baslik": "Fremenler kimin hikâyesi?"
+    },
+    {
+     "t": "5:28",
+     "baslik": "Cezayir'deki hastane"
+    },
+    {
+     "t": "8:03",
+     "baslik": "Kehaneti çöle kim ekti?"
+    },
+    {
+     "t": "11:22",
+     "baslik": "Efsanenin bütçesi"
+    },
+    {
+     "t": "14:39",
+     "baslik": "Zafer kimin eline geçti?"
+    },
+    {
+     "t": "17:07",
+     "baslik": "61 milyarın faturası"
+    },
+    {
+     "t": "19:55",
+     "baslik": "Tacı bırakanlar da vardı"
+    },
+    {
+     "t": "21:52",
+     "baslik": "Işık sönünce salonda kim kalır?"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "0:00",
+     "metin": "Bölüm İki'nin finali: imparator diz çöker, salon alkışlar."
+    },
+    {
+     "t": "0:46",
+     "metin": "Paris, 1804: Napolyon tacı kendi elleriyle başına koyar."
+    },
+    {
+     "t": "1:17",
+     "metin": "Hayal perdesi: bir gölge izlediğini söyleyen oyun."
+    },
+    {
+     "t": "2:26",
+     "metin": "Karizma: Weber'e göre kişide değil, ona inananlarda."
+    },
+    {
+     "t": "4:09",
+     "metin": "Fremenlerin Kafkasya'daki kaynağı."
+    },
+    {
+     "t": "4:59",
+     "metin": "Asabiyet: çölün kurduğu dayanışma."
+    },
+    {
+     "t": "6:01",
+     "metin": "Blida-Joinville: Fanon iki tarafı da tedavi ediyor."
+    },
+    {
+     "t": "8:14",
+     "metin": "Ekilmiş kehanet: tarikat efsaneyi bırakır ve bekler."
+    },
+    {
+     "t": "8:41",
+     "metin": "Lawrence, vaatler ve gizli anlaşma."
+    },
+    {
+     "t": "9:29",
+     "metin": "27 maddelik kılavuz."
+    },
+    {
+     "t": "11:56",
+     "metin": "Şubat 1983: savaşçıların liderleri Oval Ofis'te."
+    },
+    {
+     "t": "13:38",
+     "metin": "\"Din halkların afyonudur\" cümlesinin öncesi."
+    },
+    {
+     "t": "14:56",
+     "metin": "Devralma: zincir kırılmaz, el değiştirir."
+    },
+    {
+     "t": "15:41",
+     "metin": "Cezayir'de üç yıl süren işçi özyönetimi."
+    },
+    {
+     "t": "16:35",
+     "metin": "Farok denizi görmek için cihada katılır."
+    },
+    {
+     "t": "17:17",
+     "metin": "61 milyar ölü: Paul kendi hesabını çıkarır."
+    },
+    {
+     "t": "18:52",
+     "metin": "Bush'un sesi, 16 Eylül 2001."
+    },
+    {
+     "t": "20:07",
+     "metin": "Tacı takmayanlar: Mandela, Hindistan, İnönü."
+    },
+    {
+     "t": "20:32",
+     "metin": "Bu tezi en çok zayıflatacak bulgu."
+    },
+    {
+     "t": "21:18",
+     "metin": "Arendt'in Fanon'a itirazı."
+    },
+    {
+     "t": "23:07",
+     "metin": "1871'den bir dize: yüce kurtarıcı yok."
+    }
+   ],
+   "muzik": "Kevin MacLeod ve Scott Buckley, CC BY 4.0",
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "temel",
+      "baslik": "Temel kaynaklar",
+      "not": "Videodaki bilgi ve yorumların dayandığı ana metinler, belgeler, araştırmalar, karşı tez ve veri.",
+      "gruplar": [
+       {
+        "baslik": "Ana metinler",
+        "ogeler": [
+         "Frank Herbert, <i>Dune</i> (1965) ve <i>Dune Messiah</i> (1969).",
+         "Frank Herbert, \"Dune Genesis\", <i>Omni</i>, Temmuz 1980. \"Mesihçi kasılmalar\", Kennedy ve Patton örnekleri, \"süper kahramanlar felakettir\" ve ikinci kitabın ilkini tersyüz etmesi bu yazıdandır.",
+         "Frank Herbert, <i>Chapterhouse: Dune</i> (1985): iktidarın yozlaşmaya yatkın olanı çektiği düşüncesi."
+        ]
+       },
+       {
+        "baslik": "Kuramsal dayanak",
+        "ogeler": [
+         "Max Weber, <i>Ekonomi ve Toplum</i>: karizma ve karizmanın rutinleşmesi.",
+         "Frantz Fanon, <i>Les damnés de la terre</i> (1961); Türkçesi <i>Yeryüzünün Lanetlileri</i>. Vakalar: 5. bölüm, A serisi, 4. ve 5. vaka (La Découverte 2002, s. 253–258). Millîleştirme (s. 147) ve liderin \"perde\" oluşu (s. 161): ulusal bilincin çıkmazları bölümü.",
+         "Edward Said, <i>Orientalism</i> (1978); Türkçesi <i>Şarkiyatçılık</i>.",
+         "Antonio Gramsci, <i>Hapishane Defterleri</i>: rıza.",
+         "Karl Marx, \"Hegel'in Hukuk Felsefesinin Eleştirisine Katkı: Giriş\" (1844); Uluslararası İşçi Birliği Genel Tüzüğü (1864).",
+         "İbn Haldun, <i>Mukaddime</i>: asabiyet."
+        ]
+       },
+       {
+        "baslik": "Birincil kaynaklar ve belgeler",
+        "ogeler": [
+         "T. E. Lawrence, <i>Seven Pillars of Wisdom</i>: giriş bölümü (vaatler üzerine alıntı; çeviri bize ait) ve 1. bölüm (Arap giysisi ve İngiliz benliği).",
+         "T. E. Lawrence, \"Twenty-Seven Articles\", <i>The Arab Bulletin</i>, sayı 60, 20 Ağustos 1917.",
+         "Ronald Reagan, Bildiri 5034, 21 Mart 1983 (<i>Federal Register</i> 48/60).",
+         "George W. Bush, 16 Eylül 2001, Beyaz Saray arşivi.",
+         "Élysée Sarayı bildirisi, 13 Eylül 2018 (Maurice Audin ve işkence sistemi).",
+         "Cezayir Resmî Gazetesi, sayı 17, 29 Mart 1963 (özyönetim kararnameleri).",
+         "İran İslam Cumhuriyeti Anayasası, 5. madde."
+        ]
+       },
+       {
+        "baslik": "Araştırmalar ve başvuru kaynakları",
+        "ogeler": [
+         "Timothy O'Reilly, <i>Frank Herbert</i> (1981): Paul'ün yönetiminin eski imparatorluğun yöntemlerini tekrarlaması; Campbell'ın <i>Dune Messiah</i>'ı reddetmesi.",
+         "Lesley Blanch, <i>The Sabres of Paradise</i> (1960) ve Will Collins, <i>Los Angeles Review of Books</i>, 16 Eylül 2017: Dune'daki Kafkasya kaynakları.",
+         "Ali Karjoo-Ravary, Al Jazeera, 2020: Dune'un Arapça ve İslami sözcükleri.",
+         "Hobsbawm, <i>Primitive Rebels</i> (1959) ve Adas, <i>Prophets of Rebellion</i> (1979): mesihçi isyanlar için genel çerçeve. Videodaki Libya, Sudan ve Kafkasya örneklerinin doğrudan kaynağı değildir.",
+         "Steve Coll, Democracy Now, 10 Haziran 2004, ve <i>Mother Jones</i>, Mayıs 2009: Afganistan'daki gizli yardım programı ve Suudi katkısı.",
+         "Andrew Higgins, <i>Wall Street Journal</i>, 24 Ocak 2009: Mücemma ve \"İsrail'in eseri\" sözü (Avner Cohen).",
+         "MERIP, <i>Middle East Report</i>, Eylül 1990: Cezayir'de işçi özyönetimi.",
+         "Gerhard Böwering, \"Baqāʾ wa fanāʾ\", <i>Encyclopaedia Iranica</i>: tasavvufta benliğin aşılması.",
+         "Solmaz, \"Perde Gazelleri\", <i>Uluslararası Sosyal Araştırmalar Dergisi</i> 9/43 (2016) ve UNIMA Dünya Kukla Sanatları Ansiklopedisi, \"Karagöz\": hayal perdesi.",
+         "<i>Encyclopaedia Britannica</i>: Şamil, Cezayir'in bağımsızlığı, Bumedyen, Mugabe, Lawrence, Mandela, Paris Komünü, Güney Afrika 2024 seçimi maddeleri."
+        ]
+       },
+       {
+        "baslik": "Karşı tez",
+        "ogeler": [
+         "Jean Lachapelle, Steven Levitsky, Lucan A. Way ve Adam E. Casey, \"Social Revolution and Authoritarian Durability\", <i>World Politics</i> 72(4), 2020, s. 557–600; Levitsky ve Way, <i>Revolution and Dictatorship</i> (2022).",
+         "Hannah Arendt, <i>On Violence</i> (1970): şiddet iktidarı yıkabilir, kuramaz.",
+         "Kabasakal, \"14 Mayıs 1950: İnönü ve Demokrasi\", <i>Cumhuriyet</i>.",
+         "Dune üzerine şarkiyatçılık tartışması: Mahabir, \"Frank Herbert's Dune and Orientalism\" (Kent Üniversitesi, 2022); \"Is Dune an example of a white saviour narrative – or a critique of it?\", The Conversation."
+        ]
+       },
+       {
+        "baslik": "Veri",
+        "ogeler": [
+         "Brown Üniversitesi, Savaşın Maliyeti (Costs of War): 11 Eylül sonrası savaşlarda doğrudan 900 binden fazla, dolaylı ölümlerle birlikte 4,5 milyon ölüm.",
+         "61 milyar ölü ve kısırlaştırılmış 90 gezegen: <i>Dune Messiah</i>, kurmaca."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Notlar",
+      "not": "Videodaki bazı anlara ilişkin kaynak notları.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Fanon'un kitabında çığlık duyan polis ile işkenceye vicdanı sızlamadan devam etmek isteyen müfettiş iki ayrı vakadır (4. ve 5. vaka); videoda tek anlatıda birleştirilmiştir.",
+         "6:38, Fanon'un Blida'daki görevinden ayrılışı: 1956 tarihli istifa mektubu; sonraki yıllarda Tunus'ta hekimlik (Encyclopaedia Britannica; Stanford Encyclopedia of Philosophy; <i>AJP Residents' Journal</i>, 2021).",
+         "12:51, Mücemma ve Hamas: Hamas'ın 1987'deki kuruluşu için Ahmed Yasin ve Mücemma'nın altı üyesi anılır (Higgins, <i>Wall Street Journal</i>, 2009).",
+         "13:14, \"Yeşil Kuşak\": dönemin stratejisi için sonradan kullanılan ad (Gil Guerrero, <i>Journal of Cold War Studies</i>, 2017; Kürkçü, <i>Middle East Report</i>, 1996). 1980'lerde desteklenen gruplardan Hekmatyar 2003'te, Hakkani ağı 2012'de ABD'nin terör listelerine girdi."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "film",
+      "baslik": "Film, dizi ve arşiv kayıtları",
+      "not": "Yorum ve eleştiri amacıyla kısa kesitler. Zaman, videodaki yeridir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Dune: Bölüm İki · Warner Bros. / Legendary, 2024 · 0:00, 0:16, 0:26, 0:30, 0:34, 1:55, 2:38, 3:07, 3:17, 3:34, 3:38, 3:43, 3:48, 3:54, 4:28, 4:31, 5:03, 5:14, 7:17, 7:45, 9:43, 9:49, 10:24, 10:53, 12:27, 13:34, 13:46, 14:18, 14:23, 14:31, 14:35, 15:09, 15:17, 15:24, 16:31, 16:45, 16:50, 16:54, 17:07, 17:15, 17:27, 17:41, 17:47, 17:58, 18:20, 18:35, 22:03, 22:24, 22:30, 22:37, 22:41, 22:51, 23:37, 23:42",
+         "Dune: Bölüm Üç · Warner Bros. / Legendary, 2026 · 0:14, 10:24, 11:18, 16:25, 16:35, 17:01, 17:24, 17:34, 17:54, 19:55, 22:30",
+         "Napoleon · Apple / Sony, 2023 · 0:41, 0:44",
+         "Patton · 20th Century Fox, 1970 · 2:17",
+         "Dune · Warner Bros. / Legendary, 2021 · 2:48, 2:55, 3:01, 3:11, 3:21, 3:25, 3:28, 3:30, 5:27, 7:50, 8:00, 8:03, 8:34, 10:42, 13:34, 14:28, 16:13, 16:39, 17:34",
+         "Cezayir Savaşı · Igor Film / Casbah Film, 1966 · 5:50, 5:55, 6:11, 6:27, 7:03, 7:40, 15:26, 16:02, 20:32",
+         "Fanon · Special Touch Studios, 2024 · 6:14, 6:21, 6:31, 6:47",
+         "Çöl Aslanı · Falcon International, 1981 · 7:23",
+         "Dune: Prophecy · HBO, 2024 · 8:18",
+         "Arabistanlı Lawrence · Columbia, 1962 · 8:39, 8:52, 9:10, 10:18, 10:30, 11:15",
+         "Avatar · 20th Century Fox, 2009 · 10:46",
+         "Son Samuray · Warner Bros., 2003 · 10:50",
+         "Rambo III · Carolco, 1988 · 12:07, 12:10",
+         "Game of Thrones · HBO, 2019 · 18:27, 18:33",
+         "George W. Bush · Beyaz Saray kaydı · 18:42, 18:52",
+         "Washington Yürüyüşü, 28 Ağustos 1963 · USIA, The March · 21:22, 23:51",
+         "Yeni Babil · Sovkino, 1929 · 23:21, 23:32"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "muzik",
+      "baslik": "Müzik",
+      "not": "CC BY 4.0 · creativecommons.org/licenses/by/4.0",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Kevin MacLeod (incompetech.com): Wounded · Lost Time · Man Down · SCP-x6x (Hopes) · End of the Era",
+         "Scott Buckley (scottbuckley.com.au): Katabasis I · Anabasis I · Memories Of Stone · Passage Of Time · The Long Dark · Hiraeth · In This Moment · A Kind Of Hope"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görsel atıfları",
+      "not": "Yazar, lisans ve kaynak bağlantısı. Görseller video kadrajına göre kırpılmış olabilir.",
+      "gruplar": [
+       {
+        "baslik": "Atıf gerektiren görseller",
+        "ogeler": [
+         "La Muqaddima d'Ibn Khaldoun · Riad Salih · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:La_Muqaddima_d%27Ibn_Khaldoun.jpg\">https://commons.wikimedia.org/wiki/File:La_Muqaddima_d%27Ibn_Khaldoun.jpg</a>",
+         "At-Turaif District in ad-Dir'iyah (12) · Radosław Botev · CC BY 3.0 pl · <a href=\"https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_(12).jpg\">https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_(12).jpg</a>",
+         "At-Turaif District in ad-Dir'iyah (9) · Radosław Botev · CC BY 3.0 pl · <a href=\"https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_(9).jpg\">https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_(9).jpg</a>",
+         "The White House North Lawn and Fountain in Washington, D.C · Harrison Keely · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:The_White_House_North_Lawn_and_Fountain_in_Washington,_D.C.jpg\">https://commons.wikimedia.org/wiki/File:The_White_House_North_Lawn_and_Fountain_in_Washington,_D.C.jpg</a> (fotoğraf 10 Ekim 2023 tarihlidir)",
+         "Frantz Fanon hospital in 1933 · amekinfo · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Frantz_Fanon_hospital_in_1933.jpg\">https://commons.wikimedia.org/wiki/File:Frantz_Fanon_hospital_in_1933.jpg</a>",
+         "Qom, Persia, Panorama towards the sanctuary of Fatima Masoumeh (A52839S) · Frédéric Gadmer · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Qom,_Persia,_Panorama_towards_the_sanctuary_of_Fatima_Masoumeh_(A52839S).jpg\">https://commons.wikimedia.org/wiki/File:Qom,_Persia,_Panorama_towards_the_sanctuary_of_Fatima_Masoumeh_(A52839S).jpg</a>",
+         "Grand Erg Occidental 01 · Bernard Gagnon · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Grand_Erg_Occidental_01.jpg\">https://commons.wikimedia.org/wiki/File:Grand_Erg_Occidental_01.jpg</a>",
+         "Intifada in Gaza Strip, 1987 IX Dan Hadani Archive · Efi Sharir / Dan Hadani Arşivi · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Intifada_in_Gaza_Strip,_1987_IX_Dan_Hadani_Archive.jpg\">https://commons.wikimedia.org/wiki/File:Intifada_in_Gaza_Strip,_1987_IX_Dan_Hadani_Archive.jpg</a>",
+         "Intifada in Gaza Strip, 1987 V Dan Hadani Archive · Efi Sharir / Dan Hadani Arşivi · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Intifada_in_Gaza_Strip,_1987_V_Dan_Hadani_Archive.jpg\">https://commons.wikimedia.org/wiki/File:Intifada_in_Gaza_Strip,_1987_V_Dan_Hadani_Archive.jpg</a>"
+        ]
+       },
+       {
+        "baslik": "Öbür arşiv görselleri ve belgeler",
+        "ogeler": [
+         "Frank Herbet by George Westbeau circa 1969 · George Westbeau · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Frank_Herbet_by_George_Westbeau_circa_1969.jpg\">https://commons.wikimedia.org/wiki/File:Frank_Herbet_by_George_Westbeau_circa_1969.jpg</a>",
+         "Frank Herbert 1984 · Fotoğrafçısı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Frank_Herbert_1984.jpg\">https://commons.wikimedia.org/wiki/File:Frank_Herbert_1984.jpg</a>",
+         "Ben Bella afgezet hier zijn opvolger kolonel Boumadienn, Bestanddeelnr 917-8819 · Anefo · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Ben_Bella_afgezet_hier_zijn_opvolger_kolonel_Boumadienn,_Bestanddeelnr_917-8819.jpg\">https://commons.wikimedia.org/wiki/File:Ben_Bella_afgezet_hier_zijn_opvolger_kolonel_Boumadienn,_Bestanddeelnr_917-8819.jpg</a>",
+         "Robert Mugabe, Bestanddeelnr 930-4987 · Koen Suyk / Anefo · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Mugabe,_Bestanddeelnr_930-4987.jpg\">https://commons.wikimedia.org/wiki/File:Robert_Mugabe,_Bestanddeelnr_930-4987.jpg</a>",
+         "Imam Shamil by Vasily Timm · Vasily Timm · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Imam_Shamil_by_Vasily_Timm.jpg\">https://commons.wikimedia.org/wiki/File:Imam_Shamil_by_Vasily_Timm.jpg</a>",
+         "Handwriting of Ibn Khaldūn, al-Muqaddima, MS Atıf Efendi 1936, f. 7a · Ibn Khaldūn · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Handwriting_of_Ibn_Khald%C5%ABn,_al-Muqaddima,_MS_At%C4%B1f_Efendi_1936,_f._7a.png\">https://commons.wikimedia.org/wiki/File:Handwriting_of_Ibn_Khald%C5%ABn,_al-Muqaddima,_MS_At%C4%B1f_Efendi_1936,_f._7a.png</a>",
+         "El Moudjahid Fr (10) - 01-09-1957 - L'indépendance nationale, seule issue possible · Front de libération nationale · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:El_Moudjahid_Fr_(10)_-_01-09-1957_-_L%27ind%C3%A9pendance_nationale,_seule_issue_possible.jpg\">https://commons.wikimedia.org/wiki/File:El_Moudjahid_Fr_(10)_-_01-09-1957_-_L%27ind%C3%A9pendance_nationale,_seule_issue_possible.jpg</a>",
+         "Sakiet journal 15011958 · bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Sakiet_journal_15011958.jpg\">https://commons.wikimedia.org/wiki/File:Sakiet_journal_15011958.jpg</a>",
+         "Photograph of Frantz Fanon from Black Skin White Masks (1967) dust jacket · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp\">https://commons.wikimedia.org/wiki/File:Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp</a>",
+         "Frantz Fanon Les damnés de la terre 1961 cover · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Frantz_Fanon_Les_damn%C3%A9s_de_la_terre_1961_cover.jpg\">https://commons.wikimedia.org/wiki/File:Frantz_Fanon_Les_damn%C3%A9s_de_la_terre_1961_cover.jpg</a>",
+         "The story of the greatest nations; a comprehensive history, extending from the earliest times to the present, founded on the most modern authorities, and including chronological summaries and (14596551060) · Internet Archive Book Images · bilinen kısıtlama yok · <a href=\"https://commons.wikimedia.org/wiki/File:The_story_of_the_greatest_nations;_a_comprehensive_history,_extending_from_the_earliest_times_to_the_present,_founded_on_the_most_modern_authorities,_and_including_chronological_summaries_and_(14596551060).jpg\">https://commons.wikimedia.org/wiki/File:The_story_of_the_greatest_nations;_a_comprehensive_history,_extending_from_the_earliest_times_to_the_present,_founded_on_the_most_modern_authorities,_and_including_chronological_summaries_and_(14596551060).jpg</a>",
+         "Illustreret Tidende 1859 - Imam Shamil · Unknown artist of the time · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Illustreret_Tidende_1859_-_Imam_Shamil.png\">https://commons.wikimedia.org/wiki/File:Illustreret_Tidende_1859_-_Imam_Shamil.png</a>",
+         "Lcamel · British official photographer · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Lcamel.jpg\">https://commons.wikimedia.org/wiki/File:Lcamel.jpg</a>",
+         "T E LAWRENCE AND THE ARAB REVOLT 1916 - 1918 - IWM Q 58817 · S. F. Newcombe · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:T_E_LAWRENCE_AND_THE_ARAB_REVOLT_1916_-_1918_-_IWM_Q_58817.jpg\">https://commons.wikimedia.org/wiki/File:T_E_LAWRENCE_AND_THE_ARAB_REVOLT_1916_-_1918_-_IWM_Q_58817.jpg</a>",
+         "T E LAWRENCE 1888-1935 - IWM Q 60102 · Lloyd George · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:T_E_LAWRENCE_1888-1935_-_IWM_Q_60102.jpg\">https://commons.wikimedia.org/wiki/File:T_E_LAWRENCE_1888-1935_-_IWM_Q_60102.jpg</a>",
+         "T. E. Lawrence · Goslett Raymond (Capt.) · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:T._E._Lawrence.jpg\">https://commons.wikimedia.org/wiki/File:T._E._Lawrence.jpg</a>",
+         "Houari-Boumediene-in-his-office-142341993699 · Fotoğrafçısı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Houari-Boumediene-in-his-office-142341993699.jpg\">https://commons.wikimedia.org/wiki/File:Houari-Boumediene-in-his-office-142341993699.jpg</a>",
+         "Nelson Mandela, 2000 (4) · Flickr Commons · bilinen kısıtlama yok · <a href=\"https://commons.wikimedia.org/wiki/File:Nelson_Mandela,_2000_(4).jpg\">https://commons.wikimedia.org/wiki/File:Nelson_Mandela,_2000_(4).jpg</a>",
+         "Dune Messiah (1969) cover · Jack Gaughan · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Dune_Messiah_(1969)_cover.jpg\">https://commons.wikimedia.org/wiki/File:Dune_Messiah_(1969)_cover.jpg</a>",
+         "Guy Cordon · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Guy_Cordon.jpg\">https://commons.wikimedia.org/wiki/File:Guy_Cordon.jpg</a>",
+         "Ben S. Fisher, Alex Barry, James Mott, Guy Cordoni LCCN2016874695 · Harris &amp; Ewing, photographer · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Ben_S._Fisher,_Alex_Barry,_James_Mott,_Guy_Cordoni_LCCN2016874695.jpg\">https://commons.wikimedia.org/wiki/File:Ben_S._Fisher,_Alex_Barry,_James_Mott,_Guy_Cordoni_LCCN2016874695.jpg</a>",
+         "Frantz Fanon with medical team at Blida 1953-1956 · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Frantz_Fanon_with_medical_team_at_Blida_1953-1956.jpg\">https://commons.wikimedia.org/wiki/File:Frantz_Fanon_with_medical_team_at_Blida_1953-1956.jpg</a>",
+         "02 Frantz-Fanon-lors-dune-conférence-de-presse-du-Congrès-des-écrivains-à-Tunis-1959 · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:02_Frantz-Fanon-lors-dune-conf%C3%A9rence-de-presse-du-Congr%C3%A8s-des-%C3%A9crivains-%C3%A0-Tunis-1959.jpg\">https://commons.wikimedia.org/wiki/File:02_Frantz-Fanon-lors-dune-conf%C3%A9rence-de-presse-du-Congr%C3%A8s-des-%C3%A9crivains-%C3%A0-Tunis-1959.jpg</a>",
+         "Omar Mokhtar arrested by Italian Officials · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Omar_Mokhtar_arrested_by_Italian_Officials.jpg\">https://commons.wikimedia.org/wiki/File:Omar_Mokhtar_arrested_by_Italian_Officials.jpg</a>",
+         "Pro-Khomeini demonstration in Mashhad - 1978 · iichs.ir (unknown photographer) · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Pro-Khomeini_demonstration_in_Mashhad_-_1978.jpg\">https://commons.wikimedia.org/wiki/File:Pro-Khomeini_demonstration_in_Mashhad_-_1978.jpg</a>",
+         "Eid al-Fitr prayer, Qom - 4 September 1978 02 · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Qom_-_4_September_1978_02.jpg\">https://commons.wikimedia.org/wiki/File:Eid_al-Fitr_prayer,_Qom_-_4_September_1978_02.jpg</a>",
+         "Houari-Boumediene-addressing-people-142353279373 · Fotoğrafçısı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Houari-Boumediene-addressing-people-142353279373.jpg\">https://commons.wikimedia.org/wiki/File:Houari-Boumediene-addressing-people-142353279373.jpg</a>",
+         "Hannah Arendt 1933 · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Hannah_Arendt_1933.jpg\">https://commons.wikimedia.org/wiki/File:Hannah_Arendt_1933.jpg</a>",
+         "John Fitzgerald Kennedy official White House portrait (July 1963) · Cecil W. Stoughton · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:John_Fitzgerald_Kennedy_official_White_House_portrait_(July_1963).jpg\">https://commons.wikimedia.org/wiki/File:John_Fitzgerald_Kennedy_official_White_House_portrait_(July_1963).jpg</a>",
+         "Portrait of General George Patton · Bolesław Czedekowski · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Portrait_of_General_George_Patton.jpg\">https://commons.wikimedia.org/wiki/File:Portrait_of_General_George_Patton.jpg</a>",
+         "MPK1-426 Sykes Picot Agreement Map signed 8 May 1916 · Royal Geographical Society (Map), Mark Sykes &amp; François Georges-Picot (Annotations) · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg\">https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg</a>",
+         "President Ronald Reagan Meeting with Afghan Freedom Fighters in The Oval Office to Discuss Soviet Atrocities in Afghanistan - DPLA - 30870f77aa80ae7d7173cfcff056870b · President (1981-1989 : Reagan). White House Photographic Office. 1981-1989 · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Meeting_with_Afghan_Freedom_Fighters_in_The_Oval_Office_to_Discuss_Soviet_Atrocities_in_Afghanistan_-_DPLA_-_30870f77aa80ae7d7173cfcff056870b.jpg\">https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Meeting_with_Afghan_Freedom_Fighters_in_The_Oval_Office_to_Discuss_Soviet_Atrocities_in_Afghanistan_-_DPLA_-_30870f77aa80ae7d7173cfcff056870b.jpg</a>",
+         "Gramsci · Yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Gramsci.png\">https://commons.wikimedia.org/wiki/File:Gramsci.png</a>",
+         "Barricade Voltaire Lenoir Commune Paris 1871 · Bruno Braquehais · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Barricade_Voltaire_Lenoir_Commune_Paris_1871.jpg\">https://commons.wikimedia.org/wiki/File:Barricade_Voltaire_Lenoir_Commune_Paris_1871.jpg</a>",
+         "Commune de Paris, barricade du faubourg Saint-Antoine · Fotoğrafçısı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Commune_de_Paris,_barricade_du_faubourg_Saint-Antoine.jpg\">https://commons.wikimedia.org/wiki/File:Commune_de_Paris,_barricade_du_faubourg_Saint-Antoine.jpg</a>",
+         "USAF CCT Bart Decker on horseback, Afghanistan, 2001 · U.S. Army photo · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:USAF_CCT_Bart_Decker_on_horseback,_Afghanistan,_2001.jpg\">https://commons.wikimedia.org/wiki/File:USAF_CCT_Bart_Decker_on_horseback,_Afghanistan,_2001.jpg</a>",
+         "Soldiers from the 1st Battalion, 187th Infantry Regiment, 101st Airborne Division (Air Assault), scan the ridgeline for enemy forces during Operation Anaconda, March 4, 2002 · Specialist David Marck, Jr., U.S. Army · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Soldiers_from_the_1st_Battalion,_187th_Infantry_Regiment,_101st_Airborne_Division_(Air_Assault),_scan_the_ridgeline_for_enemy_forces_during_Operation_Anaconda,_March_4,_2002.jpg\">https://commons.wikimedia.org/wiki/File:Soldiers_from_the_1st_Battalion,_187th_Infantry_Regiment,_101st_Airborne_Division_(Air_Assault),_scan_the_ridgeline_for_enemy_forces_during_Operation_Anaconda,_March_4,_2002.jpg</a>",
+         "Last American Soldier leaves Afghanistan · Master Sgt. Alexander Burnett, U.S. Central Command Public Affairs · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Last_American_Soldier_leaves_Afghanistan.jpg\">https://commons.wikimedia.org/wiki/File:Last_American_Soldier_leaves_Afghanistan.jpg</a>",
+         "August 19 2021 Evacuation at Hamid Karzai International Airport 2 · U.S. Marine Corps photo by Staff Sgt. Victor Mancilla · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:August_19_2021_Evacuation_at_Hamid_Karzai_International_Airport_2.jpg\">https://commons.wikimedia.org/wiki/File:August_19_2021_Evacuation_at_Hamid_Karzai_International_Airport_2.jpg</a>",
+         "Buckingham Palace (18142792744) · Valentine &amp; Sons · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Buckingham_Palace_(18142792744).jpg\">https://commons.wikimedia.org/wiki/File:Buckingham_Palace_(18142792744).jpg</a>",
+         "Sahara Sunrise, Morocco - Flickr - Mustang Joe · Mustang Joe · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Sahara_Sunrise,_Morocco_-_Flickr_-_Mustang_Joe.jpg\">https://commons.wikimedia.org/wiki/File:Sahara_Sunrise,_Morocco_-_Flickr_-_Mustang_Joe.jpg</a>",
+         "Deutsch Franz Jahrbücher (Ruge Marx) 072 · Arnold Ruge und Karl Marx · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Deutsch_Franz_Jahrb%C3%BCcher_(Ruge_Marx)_072.jpg\">https://commons.wikimedia.org/wiki/File:Deutsch_Franz_Jahrb%C3%BCcher_(Ruge_Marx)_072.jpg</a>",
+         "Bildiri 5034 fr 12683 · Office of the Federal Register, Federal Register 48/60 s. 12683 · kamu malı (ABD hükümeti) · <a href=\"https://archive.org/details/sim_federal-register-find_1983-03-28_48_60\">https://archive.org/details/sim_federal-register-find_1983-03-28_48_60</a>",
+         "Jora 1963 17 1 · Journal officiel de la République algérienne, no 17 · Kamu malı (resmî metin, Cezayir Resmî Gazetesi); sayfada ayrı lisans beyanı yok · <a href=\"https://www.joradp.dz/FTP/Jo-Francais/1963/F1963017.pdf\">https://www.joradp.dz/FTP/Jo-Francais/1963/F1963017.pdf</a>",
+         "Jora 1963 17 2 · Journal officiel de la République algérienne, no 17 · Kamu malı (resmî metin, Cezayir Resmî Gazetesi); sayfada ayrı lisans beyanı yok · <a href=\"https://www.joradp.dz/FTP/Jo-Francais/1963/F1963017.pdf\">https://www.joradp.dz/FTP/Jo-Francais/1963/F1963017.pdf</a>",
+         "The Seven Pillars of Wisdom (1926) · T. E. Lawrence · kamu malı · <a href=\"https://en.wikisource.org/wiki/File:The_Seven_Pillars_of_Wisdom_(1926).djvu\">https://en.wikisource.org/wiki/File:The_Seven_Pillars_of_Wisdom_(1926).djvu</a>",
+         "Dune by Frank Herbert first edition cover · John Schoenherr · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Dune_by_Frank_Herbert_first_edition_cover.jpg\">https://commons.wikimedia.org/wiki/File:Dune_by_Frank_Herbert_first_edition_cover.jpg</a>",
+         "Bush 2001 09 16 · The White House (arsiv: George W. Bush White House) · kamu malı (ABD hükümeti) · <a href=\"https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010916-2.html\">https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010916-2.html</a>",
+         "0,25 Labours - Algerian Stamp 1964 · Cezayir posta idaresi; Wikimedia Commons · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:0,25_Labours_-_Algerian_Stamp_1964.jpg\">https://commons.wikimedia.org/wiki/File:0,25_Labours_-_Algerian_Stamp_1964.jpg</a>",
+         "Arab bulletin 60 kapak · British Library, IOR/L/PS/10/657; Qatar Digital Library · Kamu malı (1917) · <a href=\"https://iiif.qdl.qa/iiif/images/81055/vdc_100000000419.0x000228/IOR_L_PS_10_657_1164.jp2/full/full/0/default.jpg\">https://iiif.qdl.qa/iiif/images/81055/vdc_100000000419.0x000228/IOR_L_PS_10_657_1164.jp2/full/full/0/default.jpg</a>",
+         "Arab bulletin 60 s347 · British Library, IOR/L/PS/10/657; Qatar Digital Library · Kamu malı (1917) · <a href=\"https://iiif.qdl.qa/iiif/images/81055/vdc_100000000419.0x000228/IOR_L_PS_10_657_1166.jp2/full/full/0/default.jpg\">https://iiif.qdl.qa/iiif/images/81055/vdc_100000000419.0x000228/IOR_L_PS_10_657_1166.jp2/full/full/0/default.jpg</a>",
+         "Robert Mugabe met links Peter van Staal van het Komitee Zuidelijk Afrika, Bestanddeelnr 930-4989 · Koen Suyk / Anefo · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Robert_Mugabe_met_links_Peter_van_Staal_van_het_Komitee_Zuidelijk_Afrika,_Bestanddeelnr_930-4989.jpg\">https://commons.wikimedia.org/wiki/File:Robert_Mugabe_met_links_Peter_van_Staal_van_het_Komitee_Zuidelijk_Afrika,_Bestanddeelnr_930-4989.jpg</a>",
+         "Le puits de la découverte de pétrole ,MD1 · Sonatrach (Commons: Riad Salih), PD-Algeria-photo-except · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Le_puits_de_la_d%C3%A9couverte_de_p%C3%A9trole_,MD1.png\">https://commons.wikimedia.org/wiki/File:Le_puits_de_la_d%C3%A9couverte_de_p%C3%A9trole_,MD1.png</a>",
+         "The march usia 1963 · United States Information Agency; yönetmen James Blue · kamu malı · <a href=\"https://archive.org/details/the-march\">https://archive.org/details/the-march</a>",
+         "Ruhollah Khomeini with Ghotbzadeh during a press conference, Qom - 1979 · iichs.ir, fotoğrafçı bilinmiyor · kamu malı (PD-1996) · <a href=\"https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_with_Ghotbzadeh_during_a_press_conference,_Qom_-_1979.jpg\">https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_with_Ghotbzadeh_during_a_press_conference,_Qom_-_1979.jpg</a>",
+         "Ruhollah Khomeini on the roof of his residence, Qom · iichs.ir, fotoğrafçı bilinmiyor · kamu malı (PD-1996) · <a href=\"https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_on_the_roof_of_his_residence,_Qom.jpg\">https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_on_the_roof_of_his_residence,_Qom.jpg</a>",
+         "WhSouthLawn · PHC C. M. Fitzpatrick / ABD Savunma Bakanlığı · kamu malı (ABD hükümeti) · <a href=\"https://commons.wikimedia.org/wiki/File:WhSouthLawn.JPEG\">https://commons.wikimedia.org/wiki/File:WhSouthLawn.JPEG</a>",
+         "YuanEmperorAlbumGenghisPortrait · Yuan hanedanı saray albümü, Ulusal Saray Müzesi, Taipei · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg\">https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg</a>",
+         "Stars &amp; Stripes &amp; Hitler Dead2 · US Army, Stars and Stripes · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Stars_%26_Stripes_%26_Hitler_Dead2.jpg\">https://commons.wikimedia.org/wiki/File:Stars_%26_Stripes_%26_Hitler_Dead2.jpg</a>",
+         "Nuremberg in Ruins 1945 HD-SN-99-02986 · Keystone / Second Roberts Commission · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Nuremberg_in_Ruins_1945_HD-SN-99-02986.JPEG\">https://commons.wikimedia.org/wiki/File:Nuremberg_in_Ruins_1945_HD-SN-99-02986.JPEG</a>",
+         "Mujahideen village · ABD Savunma Bakanlığı · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Mujahideen_village.JPEG\">https://commons.wikimedia.org/wiki/File:Mujahideen_village.JPEG</a> (çekim tarihi arşiv kaydında yok)",
+         "Inonu Ismet (cropped) · resmî portre (Cumhurbaşkanlığı) · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Inonu_Ismet_(cropped).jpg\">https://commons.wikimedia.org/wiki/File:Inonu_Ismet_(cropped).jpg</a>",
+         "Roosevelt Inönü and Churchill in Cairo cph.3b15312 · U.S. Army Signal Corps / Library of Congress · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Roosevelt_In%C3%B6n%C3%BC_and_Churchill_in_Cairo_cph.3b15312.jpg\">https://commons.wikimedia.org/wiki/File:Roosevelt_In%C3%B6n%C3%BC_and_Churchill_in_Cairo_cph.3b15312.jpg</a>",
+         "342-usaf-11075 Physical Damage-Hiroshima · ABD Hava Kuvvetleri (342-USAF-11075), NARA · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:342-usaf-11075_Physical_Damage-Hiroshima.webm\">https://commons.wikimedia.org/wiki/File:342-usaf-11075_Physical_Damage-Hiroshima.webm</a>",
+         "Guardias Rojos junto al palacio de invierno, otoño de 1917 · Albert Rhys Williams, Through the Russian Revolution, 1921 · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Guardias_Rojos_junto_al_palacio_de_invierno,_oto%C3%B1o_de_1917.jpg\">https://commons.wikimedia.org/wiki/File:Guardias_Rojos_junto_al_palacio_de_invierno,_oto%C3%B1o_de_1917.jpg</a>",
+         "Company of Red Guards (Bolsheviki) guarding the State bank in Petrograd, Russian, one of the most important financial institutions in the country - NARA - 31477958 · ABD Ulusal Arşivi (NARA 31477958) · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Company_of_Red_Guards_(Bolsheviki)_guarding_the_State_bank_in_Petrograd,_Russian,_one_of_the_most_important_financial_institutions_in_the_country_-_NARA_-_31477958.jpg\">https://commons.wikimedia.org/wiki/File:Company_of_Red_Guards_(Bolsheviki)_guarding_the_State_bank_in_Petrograd,_Russian,_one_of_the_most_important_financial_institutions_in_the_country_-_NARA_-_31477958.jpg</a>",
+         "F.W. de Klerk, left, the last president of apartheid-era South Africa, and Nelson Mandela, his successor, wait to speak in Philadelphia, Pennsylvania LCCN2011634245 · Carol M. Highsmith / Kongre Kütüphanesi · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:F.W._de_Klerk,_left,_the_last_president_of_apartheid-era_South_Africa,_and_Nelson_Mandela,_his_successor,_wait_to_speak_in_Philadelphia,_Pennsylvania_LCCN2011634245.jpg\">https://commons.wikimedia.org/wiki/File:F.W._de_Klerk,_left,_the_last_president_of_apartheid-era_South_Africa,_and_Nelson_Mandela,_his_successor,_wait_to_speak_in_Philadelphia,_Pennsylvania_LCCN2011634245.jpg</a>",
+         "The Royal Procession of the Regalia (1) · John Benjamin Stone · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:The_Royal_Procession_of_the_Regalia_(1).jpg\">https://commons.wikimedia.org/wiki/File:The_Royal_Procession_of_the_Regalia_(1).jpg</a>",
+         "EXCOMM meeting, Cuban Missile Crisis, 29 October 1962 · Cecil Stoughton / Beyaz Saray, JFK Kütüphanesi · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:EXCOMM_meeting,_Cuban_Missile_Crisis,_29_October_1962.jpg\">https://commons.wikimedia.org/wiki/File:EXCOMM_meeting,_Cuban_Missile_Crisis,_29_October_1962.jpg</a>"
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Gölge perdesi sahneleri, haritalar ve grafikler Hegemon yapımıdır. Yapay zekâ üretimi görsel kullanılmamıştır. Son güncelleme: 16.12.2026."
+   }
+  },
+  {
    "id": "hegemonya",
    "no": 6,
    "baslik": "Erdoğan Kültürel İktidarı Gerçekten Kuramadı mı?",
@@ -3993,6 +4366,10 @@
     {
      "id": "hegemonya",
      "t": "11:31"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "14:02"
     }
    ],
    "id": "r155"
@@ -4053,6 +4430,14 @@
     {
      "id": "cyberpunk-teknofeodalizm",
      "t": "25:07"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "13:38"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "23:13"
     }
    ],
    "id": "r159"
@@ -5427,6 +5812,795 @@
    ],
    "etiket": "Olay",
    "id": "r253"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Dune",
+   "alt": "Frank Herbert · 1965",
+   "aciklama": "Arrakis, baharat ve bir çöl halkının kurtarıcısı. Bölümün kurmaca zemini.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "2:49"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "8:14"
+    }
+   ],
+   "id": "r254"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Dune Messiah",
+   "alt": "Frank Herbert · 1969",
+   "aciklama": "Zaferden 12 yıl sonrası: imparator Paul, Kizarat ve 61 milyar ölü.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "0:14"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "17:17"
+    }
+   ],
+   "id": "r255"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Dune Genesis",
+   "alt": "Frank Herbert · Omni, Temmuz 1980",
+   "aciklama": "Herbert'in kendi romanlarını anlattığı yazı: mesihçi kasılmalar, Kennedy ve Patton, \"süper kahramanlar felakettir\".",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "1:55"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "18:05"
+    }
+   ],
+   "id": "r256"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Chapterhouse: Dune",
+   "alt": "Frank Herbert · 1985",
+   "aciklama": "İktidarın yozlaşmaya yatkın olanı çektiği düşüncesi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "21:42"
+    }
+   ],
+   "id": "r257"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Ekonomi ve Toplum",
+   "alt": "Max Weber",
+   "aciklama": "Karizma ve karizmanın rutinleşmesi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "2:26"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "16:07"
+    }
+   ],
+   "id": "r258"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Yeryüzünün Lanetlileri (Les damnés de la terre)",
+   "alt": "Frantz Fanon · 1961",
+   "aciklama": "Sömürge şiddeti, zaferden sonra millîleştirme ve halk ile yönetici sınıf arasında bir perde olarak lider.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "6:53"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "14:41"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "15:05"
+    }
+   ],
+   "id": "r259"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Şarkiyatçılık (Orientalism)",
+   "alt": "Edward Said · 1978",
+   "aciklama": "Doğu'yu tanımanın onu yönetmenin bir biçimi oluşu.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "10:01"
+    }
+   ],
+   "id": "r260"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Mukaddime",
+   "alt": "İbn Haldun",
+   "aciklama": "Asabiyet: çölün zorluğunun kurduğu dayanışma.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "4:59"
+    }
+   ],
+   "id": "r261"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Sabres of Paradise (Cennetin Kılıçları)",
+   "alt": "Lesley Blanch · 1960",
+   "aciklama": "İmam Şamil ve Kafkasya direnişi. Herbert'in Chakobsa adını bulduğu kitap.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "4:09"
+    }
+   ],
+   "id": "r262"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Seven Pillars of Wisdom",
+   "alt": "T. E. Lawrence",
+   "aciklama": "Verilen vaatler ve Arap giysisi içinde kaybolan benlik üzerine Lawrence'ın kendi sözleri.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "9:01"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "10:09"
+    }
+   ],
+   "id": "r263"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Twenty-Seven Articles",
+   "alt": "T. E. Lawrence · The Arab Bulletin, sayı 60, 20 Ağustos 1917",
+   "aciklama": "İngiliz subayları için 27 maddelik kılavuz.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "9:29"
+    }
+   ],
+   "id": "r264"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Hegel'in Hukuk Felsefesinin Eleştirisine Katkı: Giriş",
+   "alt": "Karl Marx · 1844",
+   "aciklama": "\"Din halkların afyonudur\" cümlesi ve hemen öncesi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "13:38"
+    }
+   ],
+   "id": "r265"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Social Revolution and Authoritarian Durability",
+   "alt": "Jean Lachapelle, Steven Levitsky, Lucan A. Way, Adam E. Casey · World Politics 72(4), 2020",
+   "aciklama": "Silahlı devrimden doğan rejimlerin neden uzun ömürlü olduğunu inceleyen karşılaştırma.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "20:47"
+    }
+   ],
+   "id": "r266"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "On Violence",
+   "alt": "Hannah Arendt · 1970",
+   "aciklama": "Şiddet iktidarı yıkabilir, ama kuramaz. Fanon'a itiraz.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "21:18"
+    }
+   ],
+   "id": "r267"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Frank Herbert",
+   "alt": "Timothy O'Reilly · 1981",
+   "aciklama": "Paul'ün yönetiminin eski imparatorluğun yöntemlerini tekrarlaması ve editörün devam kitabını reddetmesi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "16:51"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "18:11"
+    }
+   ],
+   "id": "r268"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Frank Herbert (yazar)",
+   "alt": "Dune romanlarının yazarı",
+   "aciklama": "Kahramanı önce kurdu, sonra tersyüz etti.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "2:04"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "21:34"
+    }
+   ],
+   "id": "r269"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Frantz Fanon",
+   "alt": "Psikiyatr ve düşünür (1925–1961)",
+   "aciklama": "Blida-Joinville'de iki tarafı da tedavi etti; 1956'da istifa mektubunu yazdı.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "6:07"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "6:38"
+    }
+   ],
+   "id": "r270"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Thomas Edward Lawrence",
+   "alt": "İngiliz subayı",
+   "aciklama": "1916'da Hicaz'da Arap kabilelerinin yanında; gizli anlaşmadan haberdar.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "8:41"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "11:04"
+    }
+   ],
+   "id": "r271"
+  },
+  {
+   "kat": "isim",
+   "baslik": "İmam Şamil",
+   "alt": "Kafkasya direnişinin önderi",
+   "aciklama": "Rus İmparatorluğu'na 25 yıl direndi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "4:14"
+    }
+   ],
+   "id": "r272"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Ömer Muhtar",
+   "alt": "Libya direnişinin önderi",
+   "aciklama": "Aynı sahnenin oynandığı başka çöllerden biri.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "7:24"
+    }
+   ],
+   "id": "r273"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Houari Bumedyen",
+   "alt": "Cezayir devlet başkanı",
+   "aciklama": "Haziran 1965 darbesi ve 1971'de petrolün devletleştirilmesi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "0:53"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "15:47"
+    }
+   ],
+   "id": "r274"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Robert Mugabe",
+   "alt": "Zimbabve'nin lideri",
+   "aciklama": "Kurtuluş savaşından iktidara; koltuğu 37 yıl sonra bıraktı.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "1:01"
+    }
+   ],
+   "id": "r275"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Nelson Mandela",
+   "alt": "Güney Afrika devlet başkanı",
+   "aciklama": "Tek dönem görev yaptı ve çekildi. Karşı tezin ilk örneği.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "20:07"
+    }
+   ],
+   "id": "r276"
+  },
+  {
+   "kat": "isim",
+   "baslik": "İsmet İnönü",
+   "alt": "Türkiye'nin ikinci cumhurbaşkanı",
+   "aciklama": "14 Mayıs 1950 seçiminden sonra iktidarı devretti.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "20:22"
+    }
+   ],
+   "id": "r277"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Max Weber",
+   "alt": "Sosyolog",
+   "aciklama": "Karizma, inananların tanımasıyla var olur.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "2:26"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "22:50"
+    }
+   ],
+   "id": "r278"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Dune (2021)",
+   "alt": "Warner Bros. / Legendary",
+   "aciklama": "Arrakis, baharat ve Atreides ailesi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "2:48"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "2:55"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "3:01"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "3:11"
+    }
+   ],
+   "id": "r279"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Dune: Bölüm İki",
+   "alt": "Warner Bros. / Legendary · 2024",
+   "aciklama": "Bölümün açılış sahnesi: imparator diz çöker.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "0:00"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "0:16"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "0:26"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "0:30"
+    }
+   ],
+   "id": "r280"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Dune: Bölüm Üç",
+   "alt": "Warner Bros. / Legendary · 2026",
+   "aciklama": "Dune Messiah'tan uyarlanan film; fragmanlardan kısa kesitler.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "0:14"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "10:24"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "11:18"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "16:25"
+    }
+   ],
+   "id": "r281"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Cezayir Savaşı",
+   "alt": "Igor Film / Casbah Film · 1966",
+   "aciklama": "Cezayir bölümünün film karşılığı.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "5:50"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "5:55"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "6:11"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "6:27"
+    }
+   ],
+   "id": "r282"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Fanon",
+   "alt": "Special Touch Studios · 2024",
+   "aciklama": "Blida hastanesi sahneleri.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "6:14"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "6:21"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "6:31"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "6:47"
+    }
+   ],
+   "id": "r283"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Arabistanlı Lawrence",
+   "alt": "Columbia · 1962",
+   "aciklama": "Hicaz bölümü.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "8:39"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "8:52"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "9:10"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "10:18"
+    }
+   ],
+   "id": "r284"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Çöl Aslanı",
+   "alt": "Falcon International · 1981",
+   "aciklama": "Ömer Muhtar'ın direnişi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "7:23"
+    }
+   ],
+   "id": "r285"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Dune: Prophecy",
+   "alt": "HBO · 2024",
+   "aciklama": "Tarikatın perde arkası.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "8:18"
+    }
+   ],
+   "id": "r286"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Napoleon",
+   "alt": "Apple / Sony · 2023",
+   "aciklama": "2 Aralık 1804: taç giyme.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "0:41"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "0:44"
+    }
+   ],
+   "id": "r287"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Patton",
+   "alt": "20th Century Fox · 1970",
+   "aciklama": "Herbert'in örneği George Patton.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "2:17"
+    }
+   ],
+   "id": "r288"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Rambo III",
+   "alt": "Carolco · 1988",
+   "aciklama": "Afgan mücahitleriyle omuz omuza.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "12:07"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "12:10"
+    }
+   ],
+   "id": "r289"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Avatar",
+   "alt": "20th Century Fox · 2009",
+   "aciklama": "Dışarıdan gelen kurtarıcı kalıbı.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "10:46"
+    }
+   ],
+   "id": "r290"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Son Samuray",
+   "alt": "Warner Bros. · 2003",
+   "aciklama": "Dışarıdan gelen kurtarıcı kalıbı.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "10:50"
+    }
+   ],
+   "id": "r291"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Game of Thrones",
+   "alt": "HBO · 2019",
+   "aciklama": "Zincir kıran kurtarıcının yaktığı şehir.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "18:27"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "18:33"
+    }
+   ],
+   "id": "r292"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Yeni Babil",
+   "alt": "Sovkino · 1929",
+   "aciklama": "Paris Komünü üzerine sessiz film.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "23:21"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "23:32"
+    }
+   ],
+   "id": "r293"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "George W. Bush · 16 Eylül 2001",
+   "alt": "Beyaz Saray kaydı",
+   "aciklama": "11 Eylül'den beş gün sonra \"haçlı seferi\" sözü. Videoda gerçek ses.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "18:52"
+    }
+   ],
+   "link": "https://georgewbush-whitehouse.archives.gov/news/releases/2001/09/20010916-2.html",
+   "id": "r294"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Savaşın Maliyeti (Costs of War)",
+   "alt": "Brown Üniversitesi",
+   "aciklama": "11 Eylül sonrası savaşlar: doğrudan 900 binden fazla, dolaylı ölümlerle birlikte 4,5 milyon ölüm.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "19:08"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r295"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Sykes-Picot haritası",
+   "alt": "8 Mayıs 1916",
+   "aciklama": "Londra ile Paris'in gizli anlaşması.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "8:56"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r296"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Cezayir Resmî Gazetesi, sayı 17",
+   "alt": "29 Mart 1963",
+   "aciklama": "Özyönetim kararnameleri.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "15:41"
+    }
+   ],
+   "link": "https://www.joradp.dz/FTP/Jo-Francais/1963/F1963017.pdf",
+   "etiket": "Belge",
+   "id": "r297"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Bildiri 5034",
+   "alt": "Ronald Reagan · 21 Mart 1983 · Federal Register 48/60",
+   "aciklama": "Afgan savaşçılar için \"özgürlük savaşçıları\" ifadesi.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "12:00"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r298"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Élysée Sarayı bildirisi",
+   "alt": "13 Eylül 2018",
+   "aciklama": "Fransa'nın Cezayir'deki işkence sistemini kabulü.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "5:54"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r299"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "The March",
+   "alt": "USIA · 1963",
+   "aciklama": "Washington yürüyüşü kayıtları.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "21:22"
+    },
+    {
+     "id": "dune-mesih",
+     "t": "23:51"
+    }
+   ],
+   "link": "https://archive.org/details/the-march",
+   "id": "r300"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Hayal perdesi",
+   "alt": "Karagöz geleneği",
+   "aciklama": "Perdenin bir gölge olduğunu söyleyen gazelle açılan oyun; bölümün görsel dili.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "1:17"
+    }
+   ],
+   "id": "r301"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "14 Mayıs 1950 seçimi",
+   "alt": "İsmet İnönü ve iktidar değişimi",
+   "aciklama": "Tacın sandığa bırakıldığı örneklerden biri.",
+   "bolumler": [
+    {
+     "id": "dune-mesih",
+     "t": "20:22"
+    }
+   ],
+   "id": "r302"
   }
  ]
 }
