@@ -155,15 +155,19 @@ def atiflar(adlar):
         o += f'<li><a href="{esc(m["kaynak"])}" {DIS}>{esc(ad)}</a> · {esc(m["yazar"])} · {li}</li>'
     return ('<section class="bant ince" id="gorseller"><details class="kay"><summary>Görsel atıfları'
             f'<span>{len(adlar)}</span></summary><div class="ic"><p>Görseller Wikimedia Commons’tan alındı, '
-            'küçültüldü ve kartlarda kırpılarak gösterildi. CC BY-SA görsellerin bu halleri de aynı lisansla paylaşılır.</p>'
+            'küçültüldü ve kartlarda kırpılarak gösterildi. CC BY-SA görsellerin bu halleri de aynı lisansla paylaşılır. '
+            'Bölüm kapakları Hegemon’un YouTube kapaklarıdır.</p>'
             f'<ol>{o}</ol></div></details></section>')
 
 
 def kapak(b, kok, ilk=False):
+    """Bölümün 16:9 kapağı; kırpılmadan, iki boyda."""
     k = GR["bolum"].get(b["id"])
     if not k:
         return f'<div class="yuz" aria-hidden="true"><b>{b["no"]:02d}</b></div>'
-    return (f'<img src="{kok}gorsel/kapak-{b["id"]}.webp" width="{k["w"]}" height="{k["h"]}" alt="{esc(k["alt"])}" '
+    y = f'{kok}gorsel/kapak-{b["id"]}'
+    boy = "(max-width:760px) 100vw, 50vw" if ilk else "(max-width:760px) 90vw, 400px"
+    return (f'<img src="{y}.webp" srcset="{y}-k.webp 640w, {y}.webp {k["w"]}w" sizes="{boy}" width="{k["w"]}" height="{k["h"]}" alt="{esc(k["alt"])}" '
             + ('fetchpriority="high">' if ilk else 'loading="lazy" decoding="async">'))
 
 
@@ -176,11 +180,12 @@ def kart(b, kok):
 
 KESIK = ('<svg class="kesik" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">'
          '<g class="dik"><path d="M16 0L0 100"/><path d="M16 0L0 100"/></g>'
-         '<g class="yat"><path d="M0 100L100 84"/><path d="M0 100L100 84"/></g></svg>')
+         '<g class="yat"><path d="M0 88L100 12"/><path d="M0 88L100 12"/></g></svg>')
 
 
 def kapak_g():
-    return [GR["bolum"][b["id"]]["g"] for b in DB["bolumler"] if b["id"] in GR["bolum"]]
+    """Video kapağı olmayan bölümlerin üst görselleri; atıf listesine girer."""
+    return [k["g"] for k in GR["bolum"].values() if k.get("g")]
 
 
 def sayfa(yol, baslik, acik, govde, nav="", og="ana", noindex=False, ld=None, betik=""):
@@ -199,7 +204,7 @@ def sayfa(yol, baslik, acik, govde, nav="", og="ana", noindex=False, ld=None, be
 <title>{esc(baslik)}</title>
 <meta name="description" content="{esc(acik)}">
 {'<meta name="robots" content="noindex">' if noindex else f'<link rel="canonical" href="{url}">'}
-<meta name="theme-color" content="#1f272e">
+<meta name="theme-color" content="#1a2127">
 <meta property="og:site_name" content="HEGEMON">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:type" content="{'website' if og == 'ana' else 'article'}">
@@ -208,7 +213,7 @@ def sayfa(yol, baslik, acik, govde, nav="", og="ana", noindex=False, ld=None, be
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{ADRES}gorsel/og-{og}.jpg">
 <meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<meta property="og:image:height" content="{675 if og in GR["bolum"] and not GR["bolum"][og].get("g") else 630}">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="{kok}gorsel/simge.svg" type="image/svg+xml">
 <link rel="preload" href="{kok}yazi/barlow.woff2" as="font" type="font/woff2" crossorigin>

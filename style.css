@@ -8,7 +8,7 @@
 
 :root{
   color-scheme:dark;
-  --zemin:#3f4c57;--koyu:#2c363f;--dip:#1f272e;
+  --zemin:#36414b;--koyu:#252e36;--dip:#1a2127;
   --yazi:#f5f2ec;--soluk:#ccd3d9;--cizgi:#67747f;
   --krem:#e5d3b3;--murekkep:#211403;--bag:#f0dfc0;
   --kirmizi:#d92b2b;--kenar:#f5f2ec;--mavi:#7dd3fc;
@@ -18,7 +18,7 @@
 }
 :root[data-theme=light]{
   color-scheme:light;
-  --zemin:#f1e8d6;--koyu:#e5d3b3;--dip:#2c363f;
+  --zemin:#f1e8d6;--koyu:#e5d3b3;--dip:#252e36;
   --yazi:#211403;--soluk:#54452f;--cizgi:#b5a07a;
   --bag:#211403;--kenar:#211403;--mavi:#0b5c86;
 }
@@ -58,12 +58,14 @@ h2{font-size:clamp(28px,3vw,40px);margin-bottom:18px}
 .no{font:400 1em/.85 var(--sayi)}
 
 /* Açılış: fotoğrafı kesit çizgisi keser */
-.acilis{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);background:var(--koyu);min-height:min(600px,76vh)}
+.acilis{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);background:var(--koyu);min-height:min(560px,72vh)}
 .yazi{padding:clamp(36px,5vw,72px) 32px clamp(36px,5vw,72px) var(--yan);align-self:center;display:grid;gap:20px}
 .yazi .no{font-size:46px;color:var(--yazi);margin-right:12px;vertical-align:-6px}
 .oz{max-width:60ch}
-.foto{position:relative;min-height:320px}
-.foto img,.foto .yuz{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 22%;clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
+.foto{position:relative;display:grid;align-items:center;padding:40px max(24px,calc(var(--yan)/2.5)) 40px 17%}
+.foto::before{content:"";position:absolute;inset:0;background:var(--dip);clip-path:polygon(16% 0,100% 0,100% 100%,0 100%)}
+[data-theme=light] .foto::before{background:#c9b48c}
+.foto img,.foto .yuz{position:relative;width:100%;height:auto;aspect-ratio:16/9}
 .kesik{position:absolute;inset:0;width:100%;height:100%;overflow:hidden}
 .kesik path{fill:none;stroke:var(--kenar);stroke-width:9;vector-effect:non-scaling-stroke}
 .kesik path+path{stroke:var(--kirmizi);stroke-width:6}
@@ -77,8 +79,8 @@ h2{font-size:clamp(28px,3vw,40px);margin-bottom:18px}
 /* Bölüm kartları */
 .kartlar{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr));gap:44px 28px}
 .kart{position:relative;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-content:start}
-.kres{grid-column:1/-1;aspect-ratio:16/10;overflow:hidden;clip-path:polygon(0 0,100% 0,100% 88%,0 100%)}
-.kres img{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.kres{grid-column:1/-1;background:var(--dip);border-bottom:4px solid var(--kirmizi)}
+.kres img,.kres .yuz{width:100%;aspect-ratio:16/9}
 .kart .no{font-size:56px}
 .kart h3{font-size:26px;margin-bottom:10px}
 .kart h3 a{color:inherit;text-decoration:none}
@@ -166,11 +168,12 @@ h2{font-size:clamp(28px,3vw,40px);margin-bottom:18px}
 @media(max-width:760px){
   body{font-size:16.5px}
   .acilis{grid-template-columns:minmax(0,1fr);min-height:0}
-  .foto{order:-1;min-height:0;aspect-ratio:4/3}
-  .foto img,.foto .yuz{clip-path:polygon(0 0,100% 0,100% 84%,0 100%)}
+  .foto{order:-1;padding:0 0 26px}
+  .foto::before{clip-path:polygon(0 0,100% 0,100% calc(100% - 24px),0 100%)}
+  .kesik{top:auto;height:26px}
   .dik{display:none}
   .yat{display:inline}
-  .yazi{padding:24px var(--yan) 40px}
+  .yazi{padding:20px var(--yan) 40px}
   .ust nav{gap:0 18px}
   .kesit dl>div{grid-template-columns:minmax(0,1fr)}
   .portre{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 16px}

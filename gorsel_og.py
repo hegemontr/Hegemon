@@ -16,7 +16,7 @@ def barlow(n):
 
 
 def ciz(ad, foto, alt, baslik):
-    im = Image.new("RGB", (1200, 630), "#2c363f")
+    im = Image.new("RGB", (1200, 630), "#252e36")
     p = ImageOps.fit(Image.open(foto).convert("RGB"), (560, 630), centering=(.5, .2))
     m = Image.new("L", (560, 630), 0)
     ImageDraw.Draw(m).polygon([(100, 0), (560, 0), (560, 630), (0, 630)], fill=255)
@@ -42,6 +42,9 @@ def ciz(ad, foto, alt, baslik):
     im.save(K / f"gorsel/og-{ad}.jpg", quality=82, optimize=True)
 
 
+G = json.loads((K / "gorseller.json").read_text(encoding="utf-8"))["bolum"]
 for e in D:
+    if not G[e["id"]].get("g"):  # video kapağı varsa paylaşım görseli odur (kapak_al.py yazar)
+        continue
     ciz(e["id"], K / f"gorsel/kapak-{e['id']}.webp", f"Bölüm {e['no']:02d}", e["baslik"])
-ciz("ana", K / "gorsel/kapak-yeni-yalta.webp", "Özetler, tezler, kaynaklar", "Bölüm dosyaları ve kaynak dizini")
+ciz("ana", K / "gorsel/ana-yalta.webp", "Özetler, tezler, kaynaklar", "Bölüm dosyaları ve kaynak dizini")

@@ -10,6 +10,7 @@ Durağan HTML + CSS ve küçük bir betik; dış kütüphane, yazı tipi servisi
 - `gorsel/`: Küçültülmüş görseller. Yalnız kamu malı, CC0, CC BY ve CC BY-SA. Film karesi, telifli afiş, kitap kapağı ve yapay zekâ görseli yok.
 - `yazi/`: Yerel yazı tipleri (SIL OFL; lisans metinleri aynı klasörde).
 - `derle.py`: `data.json` ve `gorseller.json`'dan bütün sayfaları üretir.
+- `kapak_al.py`: Yayındaki videonun kapağını YouTube'dan alır, sayfaya ve paylaşım görseline koyar, siteyi derler: `python kapak_al.py <bölüm id>` (Pillow gerekir).
 - `gorsel_og.py`: Paylaşım görsellerini üretir (Pillow gerekir).
 - `yeni_bolum_ekle.py`: Yeni bölüm ekler ve siteyi yeniden derler.
 

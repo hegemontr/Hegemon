@@ -849,8 +849,8 @@
    "alt": "1963 Washington Yürüyüşü"
   },
   "Hayal perdesi": {
-   "g": "turchia-marionette-karagoz-xx-seco-9e28",
-   "alt": "Karagöz tasvirleri"
+   "g": "greek-shadow-puppetry-bff3",
+   "alt": "Gölge oyunu perdesi, Aharavi Folklor Müzesi, Korfu"
   },
   "14 Mayıs 1950 seçimi": {
    "g": "adnan-menderes-vi-yasama-donemi-9d4c",
@@ -867,40 +867,40 @@
  },
  "bolum": {
   "yeni-yalta": {
-   "g": "yalta-conference-churchill-rooseve-05c4",
-   "alt": "Churchill, Roosevelt ve Stalin, Yalta 1945",
-   "w": 820,
-   "h": 675
+   "alt": "Video kapağı: Masada yoksan menüdesin. Yalta 1945, Şenjen 2026",
+   "w": 1280,
+   "h": 720,
+   "video": "bMoBmUYZuFs"
   },
   "cyberpunk-teknofeodalizm": {
-   "g": "datove-centrum-tcp-26d9",
-   "alt": "Bir veri merkezi koridoru",
-   "w": 820,
-   "h": 548
+   "alt": "Video kapağı: Dijital derebeylik",
+   "w": 1280,
+   "h": 720,
+   "video": "LWdyYBm5nIY"
   },
   "kira-neden-dusmuyor": {
-   "g": "esenyurt-star-towers-kirac-istanbu-f54e",
-   "alt": "Esenyurt, İstanbul",
-   "w": 820,
-   "h": 615
+   "alt": "Video kapağı: 4 milyon fazla ev",
+   "w": 1280,
+   "h": 720,
+   "video": "w8x5MwEgsqI"
   },
   "sovyet-interneti": {
-   "g": "g-ff6f",
-   "alt": "Viktor Gluşkov",
-   "w": 412,
-   "h": 507
+   "alt": "Video kapağı: 1962'de denendi. OGAS projesi",
+   "w": 1280,
+   "h": 720,
+   "video": "ZYlfQljVaXA"
   },
   "hegemonya": {
-   "g": "gramsci-e6b9",
-   "alt": "Antonio Gramsci",
-   "w": 606,
-   "h": 820
+   "alt": "Video kapağı: Sınırı o çizdi. 28 Mayıs 2017",
+   "w": 1280,
+   "h": 720,
+   "video": "rYyIRmaFhRA"
   },
   "dune-mesih": {
-   "g": "turchia-marionette-karagoz-xx-seco-9e28",
-   "alt": "Karagöz tasvirleri",
-   "w": 679,
-   "h": 820
+   "g": "rub-al-khali-002-1058",
+   "alt": "Rubülhali çölünde kumullar",
+   "w": 1280,
+   "h": 720
   }
  },
  "gorsel": {
@@ -2664,17 +2664,6 @@
    "lisans_url": "",
    "kaynak": "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg"
   },
-  "turchia-marionette-karagoz-xx-seco-9e28": {
-   "w": 514,
-   "h": 620,
-   "kw": 150,
-   "kh": 181,
-   "dosya": "Turchia, marionette karagoz, xx secolo, karagöz e hacivat (protagonista e antagonista) 02.jpg",
-   "yazar": "Francesco Bini",
-   "lisans": "CC BY-SA 4.0",
-   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Turchia,_marionette_karagoz,_xx_secolo,_karag%C3%B6z_e_hacivat_(protagonista_e_antagonista)_02.jpg"
-  },
   "adnan-menderes-vi-yasama-donemi-9d4c": {
    "w": 462,
    "h": 620,
@@ -2685,6 +2674,28 @@
    "lisans": "Kamu malı",
    "lisans_url": "",
    "kaynak": "https://commons.wikimedia.org/wiki/File:Adnan_Menderes_VI._Yasama_D%C3%B6nemi.jpg"
+  },
+  "rub-al-khali-002-1058": {
+   "w": 560,
+   "h": 313,
+   "kw": 322,
+   "kh": 180,
+   "dosya": "Rub al Khali 002.JPG",
+   "yazar": "Nepenthes",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG"
+  },
+  "greek-shadow-puppetry-bff3": {
+   "w": 560,
+   "h": 536,
+   "kw": 188,
+   "kh": 180,
+   "dosya": "Greek Shadow Puppetry.jpg",
+   "yazar": "Nintentoad125",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Greek_Shadow_Puppetry.jpg"
   }
  }
 }
