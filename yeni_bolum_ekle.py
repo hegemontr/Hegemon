@@ -5,10 +5,13 @@ Kullanım:
       Doldurulacak boş bir şablon yazar.
 
   python yeni_bolum_ekle.py yeni_bolum.json [--srt EP07_tr.srt] [--kaynakca KAYNAKCA_EP07.html]
-      Şablondaki bölümü data.json'a ekler, kısa link klasörünü (<id>/index.html) açar.
+      Şablondaki bölümü data.json'a ekler, sayfaları derle.py ile yeniden üretir.
       --srt verilirse "t" alanı "?anahtar kelime" biçimindeki her zaman, altyazıda o
       kelimenin geçtiği ilk satırın saniyesiyle doldurulur.
       --kaynakca verilirse açıklamadaki kaynakça HTML'i bölümün "kaynakca" alanına aktarılır.
+
+Fotoğraf eklemek için gorseller.json'a kayıt (başlık -> görsel), bölüm görseli ve lisans yazılır;
+kaydı olmayan referans yazı kartıyla gösterilir.
 
 Aynı başlıklı bir referans dizinde zaten varsa yenisi açılmaz; yalnızca bu bölüm eklenir.
 Ekledikten sonra: git add -A && git commit -m "Bölüm ekle" && git push
@@ -108,29 +111,6 @@ def kaynakca_oku(yol):
     return {"bolumler": secs, "dipnot": temiz(html.unescape(re.sub("<.*?>", "", foot[1]))) if foot else ""}
 
 
-def yonlendirme(ep):
-    d = KOK / ep["id"]
-    d.mkdir(exist_ok=True)
-    b = html.escape(ep["baslik"])
-    u = f"../?bolum={ep['id']}"
-    (d / "index.html").write_text(f"""<!DOCTYPE html>
-<html lang="tr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{b} · HEGEMON</title>
-<meta name="robots" content="noindex">
-<link rel="canonical" href="{u}">
-<meta http-equiv="refresh" content="0; url={u}">
-<script>location.replace("{u}" + location.hash);</script>
-</head>
-<body>
-<p><a href="{u}">{b} · bölüm dosyasını açın</a></p>
-</body>
-</html>
-""", encoding="utf-8")
-
-
 def main():
     ap = argparse.ArgumentParser(description="Hegemon sitesine yeni bölüm ekler.")
     ap.add_argument("dosya", nargs="?", help="Doldurulmuş bölüm JSON dosyası")
@@ -198,7 +178,8 @@ def main():
     for i, r in enumerate(veri["referanslar"]):
         r["id"] = f"r{i + 1:03d}"
     VERI.write_text(json.dumps(veri, ensure_ascii=False, indent=1), encoding="utf-8")
-    yonlendirme(ep)
+    import derle
+    derle.derle()
     print(f"Eklendi: {ep['baslik']} · {len(ep['bolumler'])} zaman damgası · {yeni} yeni referans, {birlesen} mevcut referansa bağlandı.")
     print(f"Kısa link: https://hegemontr.github.io/Hegemon/{ep['id']}/")
 
