@@ -145,6 +145,30 @@ def ref(r, kok, aktif=None, buyuk=False):
             + aciklama + f'<div class="ets">{z}</div></div></li>\n')
 
 
+def kapak_atif(b):
+    """Bölüm kapağındaki fotoğrafın atıf satırı; gorseller.json > bolum > kapak_atif doluysa o yazılır."""
+    k = GR["bolum"].get(b["id"], {})
+    if k.get("g"):
+        a = foto_atif(k) + " · kırpıldı"
+    elif k.get("kapak_atif"):
+        a = esc(k["kapak_atif"])
+    else:
+        return ""  # kaynağı bulunmamış kapak; uydurma atıf yazılmaz
+    return f'<li>Kapak görseli: Bölüm {b["no"]:02d}, {esc(b["baslik"])} · {a}</li>'
+
+
+def foto_atif(k):
+    m = GR["gorsel"][k["g"]]
+    return (f'<a href="{esc(m["kaynak"])}" {DIS}>{esc(k["alt"])}</a> · {esc(m["yazar"])} · '
+            f'<a href="{esc(m["lisans_url"])}" {DIS}>{esc(m["lisans"])}</a>')
+
+
+def ust_atif(b):
+    """Üst görsel video kapağı değil de lisanslı bir fotoğrafsa atfı açıkta durur."""
+    k = GR["bolum"].get(b["id"], {})
+    return f'<p class="gor">Görsel: {foto_atif(k)}</p>' if k.get("g") else ""
+
+
 def atiflar(adlar):
     adlar = sorted(set(adlar), key=lambda x: sirala(GR["gorsel"][x]["dosya"]))
     o = ""
@@ -157,7 +181,7 @@ def atiflar(adlar):
             f'<span>{len(adlar)}</span></summary><div class="ic"><p>Görseller Wikimedia Commons’tan alındı, '
             'küçültüldü ve kartlarda kırpılarak gösterildi. CC BY-SA görsellerin bu halleri de aynı lisansla paylaşılır. '
             'Bölüm kapakları Hegemon’un YouTube kapaklarıdır.</p>'
-            f'<ol>{o}</ol></div></details></section>')
+            f'<ol>{o}</ol><h3>Bölüm kapakları</h3><ol>{"".join(kapak_atif(b) for b in DB["bolumler"])}</ol></div></details></section>')
 
 
 def kapak(b, kok, ilk=False):
@@ -246,7 +270,7 @@ def ana():
     say = {k: sum(r["kat"] == k for r in DB["referanslar"]) for k in KAT}
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{son["no"]:02d}</b>Son bölüm · {tarih(son["tarih"])}</p>'
          f'<h1>{esc(son["baslik"])}</h1><p class="tez">{esc(son["kesit"]["cevap"])}</p>'
-         f'<p class="dgm"><a class="dugme" href="{son["id"]}/">Bölüm dosyasını aç</a><a class="dugme bos" {DIS} href="{yt(son)}">Videoyu izle</a></p></div>'
+         f'<p class="dgm"><a class="dugme" href="{son["id"]}/">Bölüm dosyasını aç</a><a class="dugme bos" {DIS} href="{yt(son)}">Videoyu izle</a></p>{ust_atif(son)}</div>'
          f'<div class="foto">{kapak(son, "./", True)}{KESIK}</div></section>'
          f'<section class="bant"><h2>Önceki bölümler</h2><p class="giris">{esc(DB["kanal"]["aciklama"])}</p>'
          f'<div class="kartlar">{"".join(kart(b, "./") for b in diger)}</div></section>'
@@ -271,7 +295,7 @@ def bolum(b):
 
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{b["no"]:02d}</b>{tarih(b["tarih"])} · {b["sure"]}</p>'
          f'<h1>{esc(b["baslik"])}</h1><p class="oz">{esc(b["ozet"])}</p>'
-         f'<p class="dgm"><a class="dugme" {DIS} href="{yt(b)}">Videoyu izle</a><a class="dugme bos" href="#kaynakca">Tam kaynakça</a></p></div>'
+         f'<p class="dgm"><a class="dugme" {DIS} href="{yt(b)}">Videoyu izle</a><a class="dugme bos" href="#kaynakca">Tam kaynakça</a></p>{ust_atif(b)}</div>'
          f'<div class="foto">{kapak(b, kok, True)}{KESIK}</div></section>'
          '<nav class="ara-nav" aria-label="Bu sayfada"><a href="#tam-kesit">Kesit</a><a href="#zaman">Zaman damgaları</a><a href="#kaynaklar">Geçenler</a><a href="#kaynakca">Kaynakça</a><a href="#gorseller">Görseller</a></nav>'
          '<section class="kesit" id="tam-kesit"><h2 class="gizli">Tam kesit</h2>')

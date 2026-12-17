@@ -849,8 +849,8 @@
    "alt": "1963 Washington Yürüyüşü"
   },
   "Hayal perdesi": {
-   "g": "greek-shadow-puppetry-bff3",
-   "alt": "Gölge oyunu perdesi, Aharavi Folklor Müzesi, Korfu"
+   "g": "karagoz-kanlikavak-a4cd",
+   "alt": "Kanlıkavak, Karagöz tasviri, Türk ve İslam Eserleri Müzesi, İstanbul"
   },
   "14 Mayıs 1950 seçimi": {
    "g": "adnan-menderes-vi-yasama-donemi-9d4c",
@@ -2686,16 +2686,16 @@
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
    "kaynak": "https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG"
   },
-  "greek-shadow-puppetry-bff3": {
-   "w": 560,
-   "h": 536,
-   "kw": 188,
-   "kh": 180,
-   "dosya": "Greek Shadow Puppetry.jpg",
-   "yazar": "Nintentoad125",
+  "karagoz-kanlikavak-a4cd": {
+   "w": 493,
+   "h": 620,
+   "kw": 150,
+   "kh": 189,
+   "dosya": "Turchia, marionette karagoz, xx secolo, kanlikavak (albero, con cicogne).jpg",
+   "yazar": "Francesco Bini",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Greek_Shadow_Puppetry.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Turchia,_marionette_karagoz,_xx_secolo,_kanlikavak_(albero,_con_cicogne).jpg"
   }
  }
 }
