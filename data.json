@@ -29,6 +29,314 @@
  ],
  "bolumler": [
   {
+   "id": "g20-miami",
+   "no": 7,
+   "baslik": "G20 Miami: Kim Kiminle Ne Konuştu?",
+   "tarih": "2026-12-20",
+   "sure": "11:49",
+   "youtube": "TN2IuT8C1aU",
+   "ozet": "G20 liderleri 14–15 Aralık 2026'da Miami'de, Trump'ın kendi otelinde toplandı. Bölüm bildiriye değil aile fotoğrafına bakıyor ve beş dosya açıyor: ev sahibi, Ankara, imza sırası, ekrandaki misafir ve akşam yemeğinin konuğu. F-35 ile S-400 aynı cümleye nasıl girdi, Trump Rotası'nı kim imzaladı, Putin salona nereden bağlandı, Şi ile iki buçuk saatlik yemekten geriye hangi metin kaldı? Erving Goffman'ın sahne önü ve kulis ayrımı ile göbek ve jant modeli bu karelere uygulanıyor; sonda tez tersinden sınanıyor: kulis zaten hep var değil miydi?",
+   "kesit": {
+    "yuzey": "Aile fotoğrafı ve bildiri: büyük ekonomiler toplandı, büyümeyi, enerjiyi ve yapay zekâyı konuştu.",
+    "kurum": "Yan odalardaki imzalar ve yemekler: uçak, çip, koridor ve pazar pazarlığı ev sahibinin kapısında sıraya girdi.",
+    "altyapi": "Göbek ve jant: ortaklar birbiriyle değil, merkezdeki güç üzerinden konuşuyor; siparişi alan, çipi satan, hattı işleten ise şirketler.",
+    "cevap": "Miami'de kulis sahnenin önüne geçti: masa çok taraflı görünüyordu, ama sandalyelerin hepsi ev sahibine dönüktü.",
+    "soru": "Bu bir istisna mı, yoksa yeni bir olağan mı? Gelecek yıl dönem başkanlığı İngiltere'de."
+   },
+   "itiraz": {
+    "baslik": "En güçlü itiraz: Kulis hep vardı",
+    "metin": "2018'de Buenos Aires'te de zirvenin asıl haberi bir akşam yemeğiydi: Trump ile Şi ticaret savaşına doksan günlük bir ateşkes koydu. Doral Bildirisi'nin içi de boş değil; Hürmüz'de ve Karadeniz'de serbest seyrüseferi savunuyor, gıdanın silah olarak kullanılmasını kınıyor. Üstelik bütün teller göbeğe gitmedi: Lula, Carney ve Sheinbaum kendi aralarında buluştu. Bu tezi en çok zayıflatacak bulgu, bildirinin bağlayıcı, izlenebilir taahhütler getirmesi olurdu. Bildiri bunu getirmiyor; taahhütlerin önemli kısmı gönüllü. Kulis yeni değil: fark türde değil, derecede."
+   },
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Aile fotoğrafı"
+    },
+    {
+     "t": "1:13",
+     "baslik": "Dosya 1: Ev sahibi"
+    },
+    {
+     "t": "2:20",
+     "baslik": "Dosya 2: Ankara, F-35 ve S-400"
+    },
+    {
+     "t": "4:23",
+     "baslik": "Dosya 3: İmza sırası ve Trump Rotası"
+    },
+    {
+     "t": "5:58",
+     "baslik": "Dosya 4: Ekrandaki misafir"
+    },
+    {
+     "t": "6:59",
+     "baslik": "Dosya 5: Akşam yemeğinin konuğu"
+    },
+    {
+     "t": "8:15",
+     "baslik": "Sofrada kim var?"
+    },
+    {
+     "t": "9:53",
+     "baslik": "En güçlü itiraz: Kulis hep vardı"
+    },
+    {
+     "t": "10:55",
+     "baslik": "Aynı fotoğrafa dönüş"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "0:07",
+     "metin": "Aile fotoğrafı: ortada Trump, iki yanında Şi ve Erdoğan."
+    },
+    {
+     "t": "0:46",
+     "metin": "\"Bunlar dedikodu değil. Gücün bizzat kendisi.\""
+    },
+    {
+     "t": "1:17",
+     "metin": "Zirve, Trump ailesine ait Doral'da toplanıyor."
+    },
+    {
+     "t": "2:02",
+     "metin": "Goffman: sahne önü ve kulis."
+    },
+    {
+     "t": "2:33",
+     "metin": "Gerçek kayıt: Trump'a F-35 sorusu. \"Evet, sanırım vardık diyebiliriz.\""
+    },
+    {
+     "t": "2:42",
+     "metin": "Gerçek kayıt: S-400'ler \"bir yere gidiyor\", Türkiye'de kalmayacak."
+    },
+    {
+     "t": "3:05",
+     "metin": "Ekran kartı: Endonezya Savunma Bakanlığı, \"S-400 için şu an bir karar ya da plan yok.\""
+    },
+    {
+     "t": "3:35",
+     "metin": "Gerçek kayıt: Trump, Mar-a-Lago'da Erdoğan'ı anlatıyor."
+    },
+    {
+     "t": "4:48",
+     "metin": "Trump Rotası: altı ülkenin imzaladığı bildiri."
+    },
+    {
+     "t": "5:21",
+     "metin": "Hattı geliştirecek ortak şirkette ABD payı yüzde 74."
+    },
+    {
+     "t": "5:41",
+     "metin": "Gerçek kayıt: Erdoğan'dan Aliyev ve Paşinyan'a, \"Muhabbetiniz iyi.\""
+    },
+    {
+     "t": "6:03",
+     "metin": "Gerçek kayıt: Putin, Valday'dan video bağlantısıyla."
+    },
+    {
+     "t": "6:12",
+     "metin": "Gerçek kayıt: von der Leyen, \"Neden bugün değil?\""
+    },
+    {
+     "t": "6:26",
+     "metin": "Lavrov, Mar-a-Lago'da Rubio, Vance, Witkoff ve Musk'la."
+    },
+    {
+     "t": "7:16",
+     "metin": "Trump–Şi yemeği: ne konuşulduğunu yalnız Pekin anlatıyor."
+    },
+    {
+     "t": "7:47",
+     "metin": "Ekran kartı: Trump, Reuters'a, \"Tayvan çok az konuşuldu.\""
+    },
+    {
+     "t": "8:31",
+     "metin": "Göbek ve jant: teller göbekte buluşur, birbirine dokunmaz."
+    },
+    {
+     "t": "9:07",
+     "metin": "Gerçek kayıt: Trump'ın \"bu salondaki insanlar\" cümlesi ve kadehi."
+    },
+    {
+     "t": "10:22",
+     "metin": "Lula yemeğe gitmeyen tek G20 lideri."
+    },
+    {
+     "t": "10:49",
+     "metin": "Bu tezi en çok zayıflatacak bulgu."
+    }
+   ],
+   "muzik": "Kevin MacLeod ve Chris Zabriskie, CC BY 4.0",
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "temel",
+      "baslik": "Temel kaynaklar",
+      "not": "Videodaki olgular en az iki kaynaktan ya da doğrudan kayıttan kontrol edildi. Tek kaynağa dayanan bilgi videoda o kaynağın adıyla verildi (\"Forbes'un hesabıyla\", \"Amerikan Sendikalar Konfederasyonu'na göre\").",
+      "gruplar": [
+       {
+        "baslik": "Ana metinler ve kuramsal dayanak",
+        "ogeler": [
+         "Erving Goffman, <i>The Presentation of Self in Everyday Life</i> (1959); Türkçesi <i>Günlük Yaşamda Benliğin Sunumu</i>, çev. Barış Cezar (Metis Yayınları): sahne önü ve kulis.",
+         "Victor D. Cha, <i>Powerplay: The Origins of the American Alliance System in Asia</i> (Princeton University Press, 2016): göbek ve jant · <a href=\"https://doi.org/10.1515/9781400883431\">https://doi.org/10.1515/9781400883431</a>"
+        ]
+       },
+       {
+        "baslik": "Birincil kaynaklar ve belgeler",
+        "ogeler": [
+         "Doral Bildirisi, 15.12.2026 · <a href=\"https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/\">https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/</a>",
+         "Beyaz Saray, ABD–Vietnam ticaret anlaşması bilgi notu, 14.12.2026 · <a href=\"https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/\">https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/</a>",
+         "Beyaz Saray kaydı, Vietnam imza töreni, 14.12.2026: Trump'ın F-35 ve S-400 sözleri · <a href=\"https://www.youtube.com/watch?v=pLyUmtXYYYs\">https://www.youtube.com/watch?v=pLyUmtXYYYs</a>",
+         "Beyaz Saray kaydı, G20 akşam yemeği, 14.12.2026: Trump'ın Erdoğan ve \"bu salondaki insanlar\" sözleri · <a href=\"https://www.youtube.com/watch?v=Uehem6DhXds\">https://www.youtube.com/watch?v=Uehem6DhXds</a>",
+         "Kremlin, Putin'in G20 konuşması, 14.12.2026 · <a href=\"http://en.kremlin.ru/events/president/news/81528\">http://en.kremlin.ru/events/president/news/81528</a>",
+         "Çin Dışişleri Bakanlığı, Trump–Şi yemeği açıklaması, 16.12.2026 (mfa.gov.cn/eng).",
+         "Japonya Dışişleri Bakanlığı, Takaiçi–Trump görüşmesi, 15.12.2026 (mofa.go.jp).",
+         "AFL-CIO (Amerikan sendikalar konfederasyonu), Lula görüşmesi ve G20 işçi grubu açıklaması, 15.12.2026 (aflcio.org)."
+        ]
+       },
+       {
+        "baslik": "Haber ve analiz",
+        "ogeler": [
+         "Zirve ve davet listesi: Al Jazeera, 14–15.12.2026; AP, 14.12.2026.",
+         "F-35 ve S-400: Al Jazeera, 16.12.2026 · <a href=\"https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme\">https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme</a>",
+         "S-400 ve Endonezya: <i>Hürriyet Daily News</i>, 16.12.2026 · <a href=\"https://www.hurriyetdailynews.com/erdogan-confirms-s-400-contacts-with-indonesia-230658\">https://www.hurriyetdailynews.com/erdogan-confirms-s-400-contacts-with-indonesia-230658</a>",
+         "Endonezya Savunma Bakanlığı'nın açıklaması: Turkish Minute, 14.12.2026 · <a href=\"https://www.turkishminute.com/2026/12/14/turkeys-s-400-conundrum-takes-a-new-turn-as-indonesia-says-it-has-no-plans-to-buy/\">https://www.turkishminute.com/2026/12/14/turkeys-s-400-conundrum-takes-a-new-turn-as-indonesia-says-it-has-no-plans-to-buy/</a> · <i>Cyprus Mail</i>, 14.12.2026 · <a href=\"https://cyprus-mail.com/2026/12/14/indonesia-denies-plans-to-purchase-turkeys-russian-s-400-systems\">https://cyprus-mail.com/2026/12/14/indonesia-denies-plans-to-purchase-turkeys-russian-s-400-systems</a>",
+         "Trump, Macron ve Merz görüşmeleri: Anadolu Ajansı, 14–15.12.2026. S-400 ve egemenlik hakkı: Al Jazeera, 25.06.2019.",
+         "Trump Rotası (TRIPP): Anadolu Ajansı, 16.12.2026 · <a href=\"https://aa.com.tr/en/world/explainer-what-does-the-tripp-accords-declaration-mean-for-the-planned-transit-corridor/4160740\">https://aa.com.tr/en/world/explainer-what-does-the-tripp-accords-declaration-mean-for-the-planned-transit-corridor/4160740</a> · Jamestown Foundation, 28.07.2026 · <a href=\"https://jamestown.org/tripp-plays-role-in-reordering-of-eurasian-trade-routes/\">https://jamestown.org/tripp-plays-role-in-reordering-of-eurasian-trade-routes/</a>",
+         "Trump Rotası ve Zengezur adı: Al Jazeera, 15.12.2026; <i>Railway Gazette</i>; <i>Times of Central Asia</i>; OC Media.",
+         "Trump–Şi yemeği ve Tayvan sözü: Radio Free Asia, 16.12.2026 · <a href=\"https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/\">https://rfa.org/english/china/2026/12/16/china-trump-taiwan-leader-action/</a> · Focus Taiwan (CNA), 18.12.2026 · <a href=\"https://focustaiwan.tw/politics/202612180003\">https://focustaiwan.tw/politics/202612180003</a>",
+         "Trump'ın Reuters'a sözü, 16.12.2026 (Yahoo News'te Reuters haberi) · <a href=\"https://www.yahoo.com/news/politics/articles/trump-says-taiwan-wasnt-discussed-014657581.html\">https://www.yahoo.com/news/politics/articles/trump-says-taiwan-wasnt-discussed-014657581.html</a>",
+         "Ticaret ateşkesi: <i>Latin Times</i>, 14.12.2026 · <a href=\"https://www.latintimes.com/trump-us-china-tariff-truce-extension-g20-602533\">https://www.latintimes.com/trump-us-china-tariff-truce-extension-g20-602533</a> · Al Jazeera, 10.12.2026 · <a href=\"https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china\">https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china</a>",
+         "Mar-a-Lago yemeği: <i>Forbes</i>, 15.12.2026, aktaran Billionaires.Africa · <a href=\"https://www.billionaires.africa/2026/12/15/elon-musk-and-tech-billionaires-worth-1-18-trillion-attend-trumps-g20-dinner/\">https://www.billionaires.africa/2026/12/15/elon-musk-and-tech-billionaires-worth-1-18-trillion-attend-trumps-g20-dinner/</a> · AFP, 15.12.2026; <i>Newsweek</i>, 15.12.2026 (Lavrov'un kareleri)."
+        ]
+       },
+       {
+        "baslik": "Karşı tez",
+        "ogeler": [
+         "Kulis hep vardı: Buenos Aires zirvesi, 2018. <i>Fortune</i>, 02.12.2018 · <a href=\"https://fortune.com/2018/12/02/trump-xi-temporary-truce-us-china-trade-war/\">https://fortune.com/2018/12/02/trump-xi-temporary-truce-us-china-trade-war/</a>",
+         "Bildirinin içi boş değil: DiploFoundation, 16.12.2026 · <a href=\"https://www.diplomacy.edu/updates/g20-doral-declaration/\">https://www.diplomacy.edu/updates/g20-doral-declaration/</a>",
+         "Herkes merkeze bağlanmadı: Lula, Carney ve Sheinbaum görüşmesi. Bloomberg Línea, 16.12.2026 · <a href=\"https://www.bloomberglinea.com.br/brasil/no-g20-lula-assume-papel-de-contraponto-a-trump-ao-lado-de-mexico-e-canada/\">https://www.bloomberglinea.com.br/brasil/no-g20-lula-assume-papel-de-contraponto-a-trump-ao-lado-de-mexico-e-canada/</a> · SBT News, 15.12.2026 · <a href=\"https://sbtnews.sbt.com.br/noticia/mundo/lula-e-o-unico-lider-da-cupula-do-g20-a-nao-ir-a-jantar-oferecido-por-trump\">https://sbtnews.sbt.com.br/noticia/mundo/lula-e-o-unico-lider-da-cupula-do-g20-a-nao-ir-a-jantar-oferecido-por-trump</a>"
+        ]
+       },
+       {
+        "baslik": "Veri",
+        "ogeler": [
+         "Yaklaşık 42 km, Trump Rotası'nın Ermenistan bölümü: Al Jazeera, <i>Railway Gazette</i>. Bazı kaynaklar 43 km yazıyor.",
+         "Yüzde 74 ABD payı: Al Jazeera, <i>Railway Gazette</i>, <i>Times of Central Asia</i>.",
+         "Yaklaşık 2,5 saat, Trump–Şi yemeği: <i>Latin Times</i>, <i>The Standard</i>, AP.",
+         "1,18 trilyon dolar, sekiz milyarderin serveti: <i>Forbes</i>'un hesabı.",
+         "Harita verisi: Natural Earth (kamu malı); güzergâhlar şematiktir."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Notlar ve ek bilgi",
+      "not": "Videodaki bazı anlara ilişkin kaynak notları. Son güncelleme 19.12.2026.",
+      "gruplar": [
+       {
+        "baslik": "Ek bilgi",
+        "ogeler": [
+         "3:05, Endonezya Savunma Bakanlığı (14.12.2026): \"S-400 için şu an bir karar ya da plan yok.\" (Turkish Minute, <i>Cyprus Mail</i>)",
+         "7:47, Trump, Reuters'a (16.12.2026): \"Tayvan çok az konuşuldu.\""
+        ]
+       },
+       {
+        "baslik": "Anlatıma ilişkin notlar",
+        "ogeler": [
+         "2:33–2:50 ve 3:35, 9:07–9:22: Trump'ın sözleri Beyaz Saray kayıtlarından, çeviri bize ait.",
+         "6:22: Anlatımda \"yüz kilometre uzakta\" denen Mar-a-Lago, Doral'a yaklaşık 115 km uzaklıkta.",
+         "7:46: Anlatımdaki \"yalanladığı\" sözü, adı açıklanmayan ABD Dışişleri yetkilisinin Tayvan cümlesi için söylediği \"yanlış alıntı\" ifadesine dayanır; yetkili, Trump'ın ne dediğini açıklamadı."
+        ]
+       },
+       {
+        "baslik": "Düzeltme politikası",
+        "ogeler": [
+         "Yayından sonra fark edilen hatalar video açıklamasında ve sabit yorumda tarihiyle yazılır."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gercek-ses",
+      "baslik": "Gerçek ses kayıtları",
+      "not": "Zaman damgası videodaki yerini gösterir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "2:33, 2:42, 2:47 · Donald Trump · Vietnam imza töreni, 14.12.2026 · Beyaz Saray · <a href=\"https://www.youtube.com/watch?v=pLyUmtXYYYs\">https://www.youtube.com/watch?v=pLyUmtXYYYs</a>",
+         "3:35, 9:07, 9:18 · Donald Trump · G20 akşam yemeği, Mar-a-Lago, 14.12.2026 · Beyaz Saray · <a href=\"https://www.youtube.com/watch?v=Uehem6DhXds\">https://www.youtube.com/watch?v=Uehem6DhXds</a>",
+         "3:54 · Recep Tayyip Erdoğan · G20 genel oturumu · T.C. Cumhurbaşkanlığı · <a href=\"https://www.youtube.com/watch?v=yblSbVRQPbQ\">https://www.youtube.com/watch?v=yblSbVRQPbQ</a>",
+         "5:41 · Recep Tayyip Erdoğan · \"Muhabbetiniz iyi\", 14.12.2026 · Operativ Media",
+         "6:03 · Vladimir Putin · G20 konuşması, 14.12.2026 · Kremlin.ru · <a href=\"http://en.kremlin.ru/events/president/news/81528\">http://en.kremlin.ru/events/president/news/81528</a>",
+         "6:12 · Ursula von der Leyen · G20 oturumu · © European Union, 2026 – EC Audiovisual Service · <a href=\"https://audiovisual.ec.europa.eu/en/video/I-299554\">https://audiovisual.ec.europa.eu/en/video/I-299554</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "muzik",
+      "baslik": "Müzik",
+      "not": "CC BY 4.0 · creativecommons.org/licenses/by/4.0. Parçalar kısaltılmış ve sesi ayarlanmıştır.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Kevin MacLeod (incompetech.com): Rising Tide · Unity · Simplex",
+         "Chris Zabriskie (chriszabriskie.com): Prelude No. 10, <i>Preludes</i> albümünden"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görsel atıfları",
+      "not": "Videoda kullanılan görüntü ve fotoğraflar. Kareler video kadrajına göre kırpılmış ve renklendirilmiştir.",
+      "gruplar": [
+       {
+        "baslik": "Kurum kayıtları",
+        "ogeler": [
+         "The White House · kamu malı (karşılama töreni, imza törenleri, akşam yemeği, Şi'nin karşılanması)",
+         "© European Union, 2026 – EC Audiovisual Service",
+         "Kremlin.ru · CC BY 4.0 · <a href=\"http://en.kremlin.ru/events/president/news/81528\">http://en.kremlin.ru/events/president/news/81528</a>",
+         "President.az · CC BY 4.0 · <a href=\"https://president.az/en/articles/view/75118\">https://president.az/en/articles/view/75118</a> · <a href=\"https://president.az/en/articles/view/75136\">https://president.az/en/articles/view/75136</a>",
+         "president.gov.ua · CC BY 4.0",
+         "首相官邸 / Japonya Başbakanlık Ofisi · PDL 1.0",
+         "ABD Savunma Bakanlığı / DVIDS · kamu malı (kullanım onay anlamına gelmez)",
+         "Akorda / Kazakistan Cumhurbaşkanlığı · T.C. Cumhurbaşkanlığı · Ermenistan Başbakanlığı · president.uz",
+         "Yemek ve salon kareleri: Mariya Zaharova / Telegram · Operativ Media · Çin Dışişleri Bakanlığı"
+        ]
+       },
+       {
+        "baslik": "Wikimedia Commons",
+        "ogeler": [
+         "21.11.2025 – Presidente da República da África do Sul, Cyril Ramaphosa (54938010569) (cropped) · Ricardo Stuckert · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:21.11.2025_%E2%80%93_Presidente_da_Rep%C3%BAblica_da_%C3%81frica_do_Sul,_Cyril_Ramaphosa_(54938010569)_(cropped).jpg\">https://commons.wikimedia.org/wiki/File:21.11.2025_–_Presidente_da_República_da_África_do_Sul,_Cyril_Ramaphosa_(54938010569)_(cropped).jpg</a>",
+         "Visit of Tim Cook to the European Commission - P061886-743987 · European Commission - Photographer: Lukasz Kobus · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Visit_of_Tim_Cook_to_the_European_Commission_-_P061886-743987.jpg\">https://commons.wikimedia.org/wiki/File:Visit_of_Tim_Cook_to_the_European_Commission_-_P061886-743987.jpg</a>",
+         "“Sam Altman” by Village Global · Village Global · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:%E2%80%9CSam_Altman%E2%80%9D_by_Village_Global.jpg\">https://commons.wikimedia.org/wiki/File:“Sam_Altman”_by_Village_Global.jpg</a>",
+         "US and PRC delegation at the 2018 G20 Buenos Aires Summit · Dan Scavino / Beyaz Saray · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:US_and_PRC_delegation_at_the_2018_G20_Buenos_Aires_Summit.jpg\">https://commons.wikimedia.org/wiki/File:US_and_PRC_delegation_at_the_2018_G20_Buenos_Aires_Summit.jpg</a>",
+         "Donald Trump and Xi Jinping meets at 2018 G20 Summit · Dan Scavino / Beyaz Saray · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Xi_Jinping_meets_at_2018_G20_Summit.jpg\">https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Xi_Jinping_meets_at_2018_G20_Summit.jpg</a>",
+         "Moscow 2012 Victory Day Parade Rehearsal, S-400, Russia · Vyacheslav Argenberg · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_S-400,_Russia.jpg\">https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_S-400,_Russia.jpg</a>",
+         "Moscow 2012 Victory Day Parade Rehearsal, S-400 launchers, Russia · Vyacheslav Argenberg · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_S-400_launchers,_Russia.jpg\">https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_S-400_launchers,_Russia.jpg</a>",
+         "A swearing-in ceremony for Senior Adviser and Special Envoy Steve Witkoff on May 6, 2025 · Beyaz Saray · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff_on_May_6,_2025.jpg\">https://commons.wikimedia.org/wiki/File:A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff_on_May_6,_2025.jpg</a>",
+         "Elon Musk 2025 (cropped) · ABD Savunma Bakanlığı / Madelyn Keech · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Elon_Musk_2025_(cropped).jpg\">https://commons.wikimedia.org/wiki/File:Elon_Musk_2025_(cropped).jpg</a>",
+         "5C2A5953R - 49913961083 – Silicon Wafer 20200519 · Rob Bulmahn · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_–_Silicon_Wafer_20200519.jpg\">https://commons.wikimedia.org/wiki/File:5C2A5953R_-_49913961083_–_Silicon_Wafer_20200519.jpg</a>",
+         "5C2A5960R – Silicon Wafer 20200519 · Rob Bulmahn · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:5C2A5960R_–_Silicon_Wafer_20200519.jpg\">https://commons.wikimedia.org/wiki/File:5C2A5960R_–_Silicon_Wafer_20200519.jpg</a>",
+         "Vietnam Airlines Boeing 787-9 (VN-A862) at Frankfurt Airport · tjdarmstadt · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Vietnam_Airlines_Boeing_787-9_(VN-A862)_at_Frankfurt_Airport.jpg\">https://commons.wikimedia.org/wiki/File:Vietnam_Airlines_Boeing_787-9_(VN-A862)_at_Frankfurt_Airport.jpg</a>",
+         "15.12.2026 - Reunião trilateral com a Presidenta dos Estados Unidos Mexicanos e o Primeiro-Ministro do Canadá (01) · Lula Oficial · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reunião_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canadá_(01).jpg\">https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reunião_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canadá_(01).jpg</a>",
+         "15.12.2026 - Reunião trilateral com a Presidenta dos Estados Unidos Mexicanos e o Primeiro-Ministro do Canadá (05) · Lula Oficial · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reunião_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canadá_(05).jpg\">https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reunião_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canadá_(05).jpg</a>",
+         "15.12.2026 - Reunião trilateral com a Presidenta dos Estados Unidos Mexicanos e o Primeiro-Ministro do Canadá (03) · Lula Oficial · CC BY-SA 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reunião_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canadá_(03).jpg\">https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reunião_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canadá_(03).jpg</a>"
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Harita, dosya kartları ve grafikler Hegemon yapımıdır. Son güncelleme: 19.12.2026."
+   }
+  },
+  {
    "id": "dune-mesih",
    "no": 6,
    "baslik": "Dune: Mesih Nasıl Üretilir?",
@@ -2921,7 +3229,7 @@
    "kat": "isim",
    "baslik": "Şi Cinping",
    "alt": "Çin Devlet Başkanı",
-   "aciklama": "\"Ev oturmak içindir, spekülasyon için değil.\" Yalta bölümünde: Şenjen'in ev sahibi.",
+   "aciklama": "\"Ev oturmak içindir, spekülasyon için değil.\" Yalta bölümünde: Şenjen'in ev sahibi. G20 bölümünde Trump'la iki buçuk saatlik, basına kapalı yemeğin konuğu.",
    "bolumler": [
     {
      "id": "kira-neden-dusmuyor",
@@ -2930,6 +3238,14 @@
     {
      "id": "yeni-yalta",
      "t": "0:28"
+    },
+    {
+     "id": "g20-miami",
+     "t": "0:08"
+    },
+    {
+     "id": "g20-miami",
+     "t": "6:59"
     }
    ],
    "id": "r056"
@@ -4284,7 +4600,7 @@
    "kat": "isim",
    "baslik": "Donald Trump",
    "alt": "ABD Başkanı",
-   "aciklama": "Şenjen'de İran'dan çıkış ve yeni bir nükleer anlaşma arıyor; Cyberpunk bölümünde veri merkezleri için olağanüstü hal kararnameleri.",
+   "aciklama": "Şenjen'de İran'dan çıkış ve yeni bir nükleer anlaşma arıyor; Cyberpunk bölümünde veri merkezleri için olağanüstü hal kararnameleri. G20 bölümünde ev sahibi: zirve kendi otelinde, davet listesi kendi elinde.",
    "bolumler": [
     {
      "id": "yeni-yalta",
@@ -4293,6 +4609,26 @@
     {
      "id": "cyberpunk-teknofeodalizm",
      "t": "11:46"
+    },
+    {
+     "id": "g20-miami",
+     "t": "0:07"
+    },
+    {
+     "id": "g20-miami",
+     "t": "1:13"
+    },
+    {
+     "id": "g20-miami",
+     "t": "2:33"
+    },
+    {
+     "id": "g20-miami",
+     "t": "3:35"
+    },
+    {
+     "id": "g20-miami",
+     "t": "9:07"
     }
    ],
    "id": "r150"
@@ -4301,11 +4637,19 @@
    "kat": "isim",
    "baslik": "Vladimir Putin",
    "alt": "Rusya Devlet Başkanı",
-   "aciklama": "Üçlü görüşme fikrinin sahibi; Çin'e bağımlı bir ortak olarak masada.",
+   "aciklama": "Üçlü görüşme fikrinin sahibi; Çin'e bağımlı bir ortak olarak masada. G20 bölümünde ekrandaki misafir: Miami'ye gelmedi, Valday'dan video bağlantısıyla konuştu.",
    "bolumler": [
     {
      "id": "yeni-yalta",
      "t": "3:57"
+    },
+    {
+     "id": "g20-miami",
+     "t": "0:24"
+    },
+    {
+     "id": "g20-miami",
+     "t": "5:58"
     }
    ],
    "id": "r151"
@@ -4340,11 +4684,15 @@
    "kat": "isim",
    "baslik": "Volodimir Zelenski",
    "alt": "Ukrayna Devlet Başkanı",
-   "aciklama": "\"Bunun 'Yalta 2, 3, 4' olmasını gerçekten istemiyorum.\"",
+   "aciklama": "\"Bunun 'Yalta 2, 3, 4' olmasını gerçekten istemiyorum.\" G20 bölümünde: Miami'ye davet edilmedi; Trump'ın gerekçesi Ukrayna'nın G20 üyesi olmamasıydı.",
    "bolumler": [
     {
      "id": "yeni-yalta",
      "t": "7:22"
+    },
+    {
+     "id": "g20-miami",
+     "t": "6:45"
     }
    ],
    "id": "r154"
@@ -4511,11 +4859,15 @@
    "kat": "isim",
    "baslik": "Sam Altman",
    "alt": "OpenAI CEO'su",
-   "aciklama": "ABD Senatosu'nda yapay zekâ için lisans kurumu önerisi, 16.05.2023.",
+   "aciklama": "ABD Senatosu'nda yapay zekâ için lisans kurumu önerisi, 16.05.2023. G20 bölümünde Mar-a-Lago sofrasındaki teknoloji patronlarından.",
    "bolumler": [
     {
      "id": "cyberpunk-teknofeodalizm",
      "t": "12:10"
+    },
+    {
+     "id": "g20-miami",
+     "t": "8:58"
     }
    ],
    "id": "r165"
@@ -5149,7 +5501,7 @@
    "kat": "isim",
    "baslik": "Recep Tayyip Erdoğan",
    "alt": "Cumhurbaşkanı",
-   "aciklama": "2017'de \"kültürel iktidarımız konusunda sıkıntılarımız var\" dedi; bölümün sorusu bu cümleden çıkıyor. Videoda üç gerçek ses kaydı.",
+   "aciklama": "2017'de \"kültürel iktidarımız konusunda sıkıntılarımız var\" dedi; bölümün sorusu bu cümleden çıkıyor. Videoda üç gerçek ses kaydı. G20 bölümünde fotoğrafta Trump'ın yanında; masasında F-35, S-400 ve Made in EU var.",
    "bolumler": [
     {
      "id": "hegemonya",
@@ -5162,6 +5514,22 @@
     {
      "id": "hegemonya",
      "t": "6:54"
+    },
+    {
+     "id": "g20-miami",
+     "t": "0:08"
+    },
+    {
+     "id": "g20-miami",
+     "t": "2:20"
+    },
+    {
+     "id": "g20-miami",
+     "t": "3:54"
+    },
+    {
+     "id": "g20-miami",
+     "t": "5:41"
     }
    ],
    "id": "r208"
@@ -6601,6 +6969,754 @@
     }
    ],
    "id": "r302"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Günlük Yaşamda Benliğin Sunumu",
+   "alt": "Erving Goffman · 1959 · Metis Yayınları",
+   "aciklama": "Her toplumsal karşılaşmanın bir sahne önü, bir de kulisi vardır. Bölümün ilk kavramı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "2:02"
+    }
+   ],
+   "id": "r303"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Powerplay: The Origins of the American Alliance System in Asia",
+   "alt": "Victor D. Cha · Princeton University Press, 2016",
+   "aciklama": "Göbek ve jant: merkezdeki güç, ortaklarını birbirine değil kendine bağlar. Bölümün ikinci kavramı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "8:31"
+    }
+   ],
+   "link": "https://doi.org/10.1515/9781400883431",
+   "id": "r304"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Erving Goffman",
+   "alt": "Sosyolog",
+   "aciklama": "Sahne önünde roller oynanır; kulis, asıl işin konuşulduğu yerdir.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "2:02"
+    }
+   ],
+   "id": "r305"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Victor D. Cha",
+   "alt": "Siyaset bilimci",
+   "aciklama": "ABD'nin Asya'daki ittifaklarını göbek ve jant modeliyle açıklıyor.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "8:42"
+    }
+   ],
+   "id": "r306"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Sergey Lavrov",
+   "alt": "Rusya Dışişleri Bakanı",
+   "aciklama": "Zirvede Rusya'yı temsil etti. Aile fotoğrafında yok, Mar-a-Lago sofrasında var.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "0:19"
+    },
+    {
+     "id": "g20-miami",
+     "t": "6:26"
+    }
+   ],
+   "id": "r307"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Mariya Zaharova",
+   "alt": "Rusya Dışişleri Bakanlığı Sözcüsü",
+   "aciklama": "Lavrov'un Mar-a-Lago'daki karelerini paylaştı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "6:26"
+    }
+   ],
+   "id": "r308"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Marco Rubio",
+   "alt": "ABD Dışişleri Bakanı",
+   "aciklama": "Mar-a-Lago yemeğinde Lavrov'la sohbet ederken görüntülendi.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "6:30"
+    }
+   ],
+   "id": "r309"
+  },
+  {
+   "kat": "isim",
+   "baslik": "JD Vance",
+   "alt": "ABD Başkan Yardımcısı",
+   "aciklama": "Yemekte Lavrov'la aynı karede.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "6:30"
+    }
+   ],
+   "id": "r310"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Steve Witkoff",
+   "alt": "ABD Özel Temsilcisi",
+   "aciklama": "Yemekte Lavrov'la sohbet edenlerden.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "6:33"
+    }
+   ],
+   "id": "r311"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Elon Musk",
+   "alt": "İş insanı",
+   "aciklama": "Yemekte hem Lavrov'la aynı karede hem teknoloji patronlarının arasında.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "6:33"
+    },
+    {
+     "id": "g20-miami",
+     "t": "8:58"
+    }
+   ],
+   "id": "r312"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Tim Cook",
+   "alt": "Apple",
+   "aciklama": "Mar-a-Lago sofrasındaki teknoloji patronlarından.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "8:58"
+    }
+   ],
+   "id": "r313"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Prabowo Subianto",
+   "alt": "Endonezya Devlet Başkanı",
+   "aciklama": "Erdoğan'ın Miami'deki ilk görüşmesi onunlaydı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "3:06"
+    }
+   ],
+   "id": "r314"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Emmanuel Macron",
+   "alt": "Fransa Cumhurbaşkanı",
+   "aciklama": "Erdoğan, Made in EU itirazını 15 Aralık'ta ona da iletti.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:02"
+    }
+   ],
+   "id": "r315"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Friedrich Merz",
+   "alt": "Almanya Başbakanı",
+   "aciklama": "Erdoğan'ın Made in EU itirazının muhataplarından. Oturumda Lavrov'a, Rusya'nın bu savaş için daha kaç askerini feda etmek istediğini sordu.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:02"
+    },
+    {
+     "id": "g20-miami",
+     "t": "6:14"
+    }
+   ],
+   "id": "r316"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Ursula von der Leyen",
+   "alt": "Avrupa Komisyonu Başkanı",
+   "aciklama": "Putin'in konuşmasından sonra kısa sorusu: \"Neden bugün değil?\" Videoda gerçek ses.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "6:10"
+    }
+   ],
+   "id": "r317"
+  },
+  {
+   "kat": "isim",
+   "baslik": "İlham Aliyev",
+   "alt": "Azerbaycan Cumhurbaşkanı",
+   "aciklama": "Trump Rotası'nın imzacılarından. Bir gün önce Erdoğan ona ve Paşinyan'a \"Muhabbetiniz iyi\" diye takıldı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:48"
+    },
+    {
+     "id": "g20-miami",
+     "t": "5:34"
+    }
+   ],
+   "id": "r318"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Nikol Paşinyan",
+   "alt": "Ermenistan Başbakanı",
+   "aciklama": "Trump Rotası'nın çekirdeği ülkesinin güneyinden geçiyor; Ermenistan, Zengezur adını kabul etmiyor.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:59"
+    },
+    {
+     "id": "g20-miami",
+     "t": "5:34"
+    }
+   ],
+   "id": "r319"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Kasım Cömert Tokayev",
+   "alt": "Kazakistan Cumhurbaşkanı",
+   "aciklama": "Kazakistan, Trump Rotası bildirisini imzalayan altı ülkeden biri; yükün yolu oradan başlıyor.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:48"
+    }
+   ],
+   "id": "r320"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Şevket Mirziyoyev",
+   "alt": "Özbekistan Cumhurbaşkanı",
+   "aciklama": "Özbekistan, Trump Rotası bildirisini imzalayan altı ülkeden biri.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:52"
+    }
+   ],
+   "id": "r321"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Sanae Takaiçi",
+   "alt": "Japonya Başbakanı",
+   "aciklama": "Şi'yle ancak ayaküstü konuşabildi, Trump'la yaklaşık 35 dakika görüştü. Müttefikin kaygısı: iki büyük, onun başının üstünden anlaşırsa?",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "8:01"
+    }
+   ],
+   "id": "r322"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Lula da Silva",
+   "alt": "Brezilya Devlet Başkanı",
+   "aciklama": "Akşam yemeğine gitmeyen tek G20 lideri. Carney ve Sheinbaum'la bir araya geldi, sonra Amerikalı sendikacılarla buluştu.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "10:22"
+    }
+   ],
+   "id": "r323"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Mark Carney",
+   "alt": "Kanada Başbakanı",
+   "aciklama": "Lula ve Sheinbaum'la görüştü; üç ülke bir ticaret ve güvenlik ortaklığı başlattı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "10:28"
+    }
+   ],
+   "id": "r324"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Claudia Sheinbaum",
+   "alt": "Meksika Devlet Başkanı",
+   "aciklama": "Lula ve Carney'le görüştü; jantların birbirine dokunabildiği an.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "10:28"
+    }
+   ],
+   "id": "r325"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Doral Bildirisi",
+   "alt": "G20 · 15.12.2026",
+   "aciklama": "Zirvenin ortak metni. Yapay zekâ yerine \"Süper Zekâ\" diyor; iklim değişikliği ve Ukrayna metinde yok. Brezilya onaylamadı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "0:32"
+    },
+    {
+     "id": "g20-miami",
+     "t": "6:51"
+    },
+    {
+     "id": "g20-miami",
+     "t": "9:44"
+    },
+    {
+     "id": "g20-miami",
+     "t": "10:09"
+    },
+    {
+     "id": "g20-miami",
+     "t": "10:49"
+    }
+   ],
+   "link": "https://www.whitehouse.gov/presidential-actions/2026/12/doral-declaration/",
+   "etiket": "Belge",
+   "id": "r326"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Trump National Doral",
+   "alt": "Miami · Zirvenin yapıldığı golf kulübü",
+   "aciklama": "Trump ailesine ait tatil köyü. Bir heyet yetkilisine göre odalar 400–900 dolardı; Beyaz Saray, heyetlere maliyetine hizmet verildiğini söyledi.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "1:17"
+    }
+   ],
+   "etiket": "Yer",
+   "id": "r327"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Trump · Vietnam imza töreni",
+   "alt": "Beyaz Saray, 14.12.2026 · gerçek ses",
+   "aciklama": "F-35 için \"sanırım vardık diyebiliriz\"; S-400'ler için \"bir yere gidiyor\".",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "2:33"
+    },
+    {
+     "id": "g20-miami",
+     "t": "2:42"
+    },
+    {
+     "id": "g20-miami",
+     "t": "2:47"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=pLyUmtXYYYs",
+   "etiket": "Ses",
+   "id": "r328"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Mar-a-Lago'daki G20 yemeği",
+   "alt": "Beyaz Saray kaydı, 14.12.2026 · gerçek ses",
+   "aciklama": "Trump'ın Erdoğan için söyledikleri, \"bu salondaki insanlar\" cümlesi ve kadehi.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "3:35"
+    },
+    {
+     "id": "g20-miami",
+     "t": "6:22"
+    },
+    {
+     "id": "g20-miami",
+     "t": "9:07"
+    },
+    {
+     "id": "g20-miami",
+     "t": "9:18"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=Uehem6DhXds",
+   "etiket": "Ses",
+   "id": "r329"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Putin'in G20 konuşması",
+   "alt": "Kremlin, 14.12.2026 · gerçek ses",
+   "aciklama": "Valday'daki konutundan video bağlantısıyla: \"Söz konusu olan, Rus kuvvetlerinin Ukrayna'yı işgali değil.\"",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "6:03"
+    }
+   ],
+   "link": "http://en.kremlin.ru/events/president/news/81528",
+   "etiket": "Ses",
+   "id": "r330"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Endonezya Savunma Bakanlığı açıklaması",
+   "alt": "14.12.2026 · Turkish Minute ve Cyprus Mail aktarımı",
+   "aciklama": "\"S-400 için şu an bir karar ya da plan yok.\" Videoda ekran kartı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "3:05"
+    }
+   ],
+   "link": "https://www.turkishminute.com/2026/12/14/turkeys-s-400-conundrum-takes-a-new-turn-as-indonesia-says-it-has-no-plans-to-buy/",
+   "etiket": "Kayıt",
+   "id": "r331"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "ABD–Vietnam ticaret anlaşması",
+   "alt": "Beyaz Saray bilgi notu, 14.12.2026",
+   "aciklama": "Beyaz Saray'a göre Amerikan ürünlerinin neredeyse tamamında gümrük kalkıyor; yanında yaklaşık 20 milyar dolarlık uçak ve motor anlaşması.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:28"
+    }
+   ],
+   "link": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-bolsters-united-states-economic-relationship-with-vietnam-in-historic-trade-deal-strengthening-american-workers/",
+   "etiket": "Belge",
+   "id": "r332"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "ABD–Hindistan ara ticaret anlaşması",
+   "alt": "Aralık 2026",
+   "aciklama": "Beş yılda 500 milyar dolara kadar Amerikan ürünü alma hedefi.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:39"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r333"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Trump Rotası (TRIPP) bildirisi",
+   "alt": "15.12.2026 · ABD, Azerbaycan, Ermenistan, Kazakistan, Özbekistan, Türkiye",
+   "aciklama": "Çekirdeği Ermenistan'ın güneyinden geçen yaklaşık 42 kilometrelik hat; geliştirecek ortak şirkette ABD payı yüzde 74.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:48"
+    },
+    {
+     "id": "g20-miami",
+     "t": "5:21"
+    }
+   ],
+   "link": "https://aa.com.tr/en/world/explainer-what-does-the-tripp-accords-declaration-mean-for-the-planned-transit-corridor/4160740",
+   "etiket": "Belge",
+   "id": "r334"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Çin Dışişleri'nin yemek açıklaması",
+   "alt": "16.12.2026",
+   "aciklama": "Trump–Şi yemeğinin yayımlanmış tek anlatımı. Pekin'e göre Trump, Tayvan politikasının değişmediğini ve daha fazla çip ihracına hazır olduklarını söyledi.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "7:23"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r335"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "ABD Dışişleri yetkilisinin itirazı",
+   "alt": "17.12.2026 · Focus Taiwan (CNA) aktarımı",
+   "aciklama": "Adı açıklanmayan yetkili, Tayvan sözünün Çin'in yanlış aktardığı bir alıntı olduğunu söyledi; Trump'ın ne dediğini açıklamadı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "7:35"
+    }
+   ],
+   "link": "https://focustaiwan.tw/politics/202612180003",
+   "etiket": "Kayıt",
+   "id": "r336"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Trump'ın Reuters'a Tayvan sözü",
+   "alt": "Reuters, 16.12.2026",
+   "aciklama": "\"Tayvan çok az konuşuldu.\" Videoda ekran kartı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "7:47"
+    }
+   ],
+   "link": "https://www.yahoo.com/news/politics/articles/trump-says-taiwan-wasnt-discussed-014657581.html",
+   "etiket": "Kayıt",
+   "id": "r337"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "ABD–Çin ticaret ateşkesi",
+   "alt": "Süresi 10.01.2027'de doluyor",
+   "aciklama": "Yemekten uzatma kararı çıkmadı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "7:53"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r338"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Japonya Dışişleri: Takaiçi–Trump görüşmesi",
+   "alt": "15.12.2026",
+   "aciklama": "Trump–Şi yemeğinden saatler önce, yaklaşık 35 dakika.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "8:06"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r339"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Forbes'un servet hesabı",
+   "alt": "15.12.2026 · Billionaires.Africa aktarımı",
+   "aciklama": "Sofradaki sekiz milyarderin serveti 1,18 trilyon dolar.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "9:02"
+    }
+   ],
+   "link": "https://www.billionaires.africa/2026/12/15/elon-musk-and-tech-billionaires-worth-1-18-trillion-attend-trumps-g20-dinner/",
+   "etiket": "Veri",
+   "id": "r340"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "AFL-CIO açıklaması",
+   "alt": "Amerikan sendikalar konfederasyonu, 15.12.2026",
+   "aciklama": "Konfederasyona göre ev sahibi, G20'nin resmî işçi grubunu bu yıl tanımadı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "9:29"
+    }
+   ],
+   "etiket": "Kayıt",
+   "id": "r341"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Buenos Aires: Trump–Şi akşam yemeği",
+   "alt": "G20, 01.12.2018",
+   "aciklama": "Ticaret savaşına doksan günlük ateşkes. Karşı kesitin ilk dayanağı: kulis hep vardı.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "10:01"
+    }
+   ],
+   "link": "https://fortune.com/2018/12/02/trump-xi-temporary-truce-us-china-trade-war/",
+   "etiket": "Olay",
+   "id": "r342"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Lula, Carney ve Sheinbaum görüşmesi",
+   "alt": "Miami, 15.12.2026",
+   "aciklama": "Göbeğe gitmeyen teller. Lula ortaklığı Trump'ın gümrük vergilerinin sonucu olarak sundu.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "10:28"
+    }
+   ],
+   "link": "https://www.bloomberglinea.com.br/brasil/no-g20-lula-assume-papel-de-contraponto-a-trump-ao-lado-de-mexico-e-canada/",
+   "etiket": "Olay",
+   "id": "r343"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "F-35 programı",
+   "alt": "Trump–Erdoğan görüşmesi, 14.12.2026",
+   "aciklama": "Basına kapalı görüşmenin ana dosyası. Trump anlaşma için \"sanırım vardık diyebiliriz\" dedi.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "2:29"
+    },
+    {
+     "id": "g20-miami",
+     "t": "3:13"
+    }
+   ],
+   "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme",
+   "etiket": "Olay",
+   "id": "r344"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "S-400 hava savunma sistemi",
+   "alt": "2019'da egemenlik hakkı, 2026'da pazarlık konusu",
+   "aciklama": "Moskova'dan alınan füzeyi Cakarta'ya devretmek konuşuluyor; bölüme göre bir uçak siparişinin giriş bileti.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "2:40"
+    },
+    {
+     "id": "g20-miami",
+     "t": "3:13"
+    }
+   ],
+   "link": "https://www.hurriyetdailynews.com/erdogan-confirms-s-400-contacts-with-indonesia-230658",
+   "etiket": "Olay",
+   "id": "r345"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Erdoğan'ın dönüş uçağındaki sözü",
+   "alt": "16.12.2026",
+   "aciklama": "S-400 ve Endonezya sorusuna: \"Girişimlerimiz bir süredir devam ediyor.\"",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "2:51"
+    }
+   ],
+   "link": "https://www.hurriyetdailynews.com/erdogan-confirms-s-400-contacts-with-indonesia-230658",
+   "etiket": "Kayıt",
+   "id": "r346"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Erdoğan'ın G20 oturum konuşması",
+   "alt": "T.C. Cumhurbaşkanlığı kaydı · gerçek ses",
+   "aciklama": "\"Türkiye'siz bir Avrupa ekonomisinin tüm kıtanın rekabet gücünü azaltacağını biliyoruz.\"",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "3:54"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=yblSbVRQPbQ",
+   "etiket": "Ses",
+   "id": "r347"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Made in EU taslağı ve Gümrük Birliği",
+   "alt": "Avrupa Birliği",
+   "aciklama": "Otuz yıllık pazarlık: kurallara uy, ama yazıldıkları masada oturma. Şimdi o kurallar değişiyor.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "4:07"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r348"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Zengezur Koridoru",
+   "alt": "Trump Rotası'nın Türkiye'deki adı",
+   "aciklama": "Ermenistan bu adı kabul etmiyor; hat kendi egemenliğinde kalıyor.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "5:04"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r349"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "\"Muhabbetiniz iyi\"",
+   "alt": "Doral, 14.12.2026 · Operativ Media · gerçek ses",
+   "aciklama": "Erdoğan, yan yana sohbet eden Aliyev ve Paşinyan'a takılıyor.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "5:41"
+    }
+   ],
+   "etiket": "Ses",
+   "id": "r350"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Türkiye–Ermenistan kara sınırı",
+   "alt": "1993'ten beri büyük ölçüde kapalı",
+   "aciklama": "Sınırın iki tarafı şimdi Washington'ın çizdiği bir hattın etrafında yan yana.",
+   "bolumler": [
+    {
+     "id": "g20-miami",
+     "t": "5:47"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r351"
   }
  ]
 }

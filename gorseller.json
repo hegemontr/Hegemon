@@ -863,6 +863,122 @@
   "Robin Hood#1922": {
    "g": "douglas-fairbanks-robin-hood-1922--44a1",
    "alt": "1922 filminin afişi"
+  },
+  "İlham Aliyev": {
+   "g": "ilham-aliyev-december-2025-cropped-162f",
+   "alt": "İlham Aliyev"
+  },
+  "Nikol Paşinyan": {
+   "g": "katlemine-armeenia-peaminister-pas-e78d",
+   "alt": "Nikol Paşinyan"
+  },
+  "Lula da Silva": {
+   "g": "foto-oficial-de-luiz-inacio-lula-d-e2c3",
+   "alt": "Lula da Silva"
+  },
+  "Sanae Takaiçi": {
+   "g": "official-portrait-of-sanae-takaich-53aa",
+   "alt": "Sanae Takaiçi"
+  },
+  "Mark Carney": {
+   "g": "mark-carney-argentina-v-spain-19-j-5c8c",
+   "alt": "Mark Carney"
+  },
+  "Claudia Sheinbaum": {
+   "g": "claudia-sheinbaum-2025-cropped-2d3d",
+   "alt": "Claudia Sheinbaum"
+  },
+  "Emmanuel Macron": {
+   "g": "emmanuel-macron-2025-cropped-a800",
+   "alt": "Emmanuel Macron"
+  },
+  "Friedrich Merz": {
+   "g": "2024-08-21-friedrich-merz-in-erfur-593d",
+   "alt": "Friedrich Merz"
+  },
+  "Ursula von der Leyen": {
+   "g": "ursula-von-der-leyen-2024-e1db",
+   "alt": "Ursula von der Leyen"
+  },
+  "Marco Rubio": {
+   "g": "official-portrait-of-secretary-mar-b8ea",
+   "alt": "Marco Rubio"
+  },
+  "JD Vance": {
+   "g": "january-2025-official-vice-preside-0a31",
+   "alt": "JD Vance"
+  },
+  "Elon Musk": {
+   "g": "elon-musk-2025-cropped-fe9a",
+   "alt": "Elon Musk"
+  },
+  "Tim Cook": {
+   "g": "tim-cook-in-new-york-city-2026-cro-748f",
+   "alt": "Tim Cook"
+  },
+  "Erving Goffman": {
+   "g": "erving-goffman-circa-1940-0b32",
+   "alt": "Erving Goffman"
+  },
+  "Victor D. Cha": {
+   "g": "victor-cha-42261999810-a5c5",
+   "alt": "Victor D. Cha"
+  },
+  "Prabowo Subianto": {
+   "g": "prabowo-subianto-2024-official-por-8509",
+   "alt": "Prabowo Subianto"
+  },
+  "Kasım Cömert Tokayev": {
+   "g": "president-masato-kanda-meets-with--a169",
+   "alt": "Kasım Cömert Tokayev"
+  },
+  "Şevket Mirziyoyev": {
+   "g": "vladimir-putin-and-shavkat-mirziyo-815b",
+   "alt": "Şevket Mirziyoyev"
+  },
+  "Mariya Zaharova": {
+   "g": "28-11-2024-cropped-0e4e",
+   "alt": "Mariya Zaharova"
+  },
+  "Steve Witkoff": {
+   "g": "a-swearing-in-ceremony-for-senior--f571",
+   "alt": "Steve Witkoff"
+  },
+  "Trump National Doral": {
+   "g": "doralgolfresortnovember2010-da6c",
+   "alt": "Doral golf kulübü, 2010"
+  },
+  "S-400 hava savunma sistemi": {
+   "g": "moscow-2012-victory-day-parade-reh-83c8",
+   "alt": "S-400, Moskova geçit provası, 2012"
+  },
+  "F-35 programı": {
+   "g": "f-35a-flight-cropped-e52d",
+   "alt": "F-35 savaş uçağı"
+  },
+  "Buenos Aires: Trump–Şi akşam yemeği": {
+   "g": "donald-trump-and-xi-jinping-meets--deff",
+   "alt": "Trump ve Şi, Buenos Aires, 1 Aralık 2018"
+  },
+  "Lula, Carney ve Sheinbaum görüşmesi": {
+   "g": "15-12-2026-reuniao-trilateral-com--8f92",
+   "alt": "Carney, Sheinbaum ve Lula, Miami, 15 Aralık 2026"
+  },
+  "Sergey Lavrov": {
+   "g": "kremlin-ru-89829-sergey-lavrov-1617",
+   "alt": "Sergey Lavrov"
+  },
+  "Putin'in G20 konuşması": {
+   "g": "kremlin-ru-90591-doral-salonunda-e-3889",
+   "alt": "Doral salonunda ekrandaki Putin, 14 Aralık 2026"
+  },
+  "Mar-a-Lago'daki G20 yemeği": {
+   "g": "president-az-75118-g20-liderleri-m-888b",
+   "alt": "G20 liderleri Mar-a-Lago yemeğinde, 14 Aralık 2026"
+  },
+  "Trump Rotası (TRIPP) bildirisi": {
+   "g": "president-az-75136-trump-rotas-imz-8de6",
+   "alt": "Trump Rotası imza töreni, Doral, 15 Aralık 2026"
   }
  },
  "bolum": {
@@ -899,6 +1015,12 @@
   "dune-mesih": {
    "g": "rub-al-khali-002-1058",
    "alt": "Rubülhali çölünde kumullar",
+   "w": 1280,
+   "h": 720
+  },
+  "g20-miami": {
+   "g": "president-az-75118-g20-liderleri-m-888b",
+   "alt": "G20 liderleri Mar-a-Lago yemeğinde, 14 Aralık 2026",
    "w": 1280,
    "h": 720
   }
@@ -2696,6 +2818,325 @@
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
    "kaynak": "https://commons.wikimedia.org/wiki/File:Turchia,_marionette_karagoz,_xx_secolo,_kanlikavak_(albero,_con_cicogne).jpg"
+  },
+  "ilham-aliyev-december-2025-cropped-162f": {
+   "w": 479,
+   "h": 620,
+   "kw": 150,
+   "kh": 194,
+   "dosya": "Ilham Aliyev, December 2025 (cropped).jpg",
+   "yazar": "Press Service of the President of the Republic of Azerbaijan",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev,_December_2025_(cropped).jpg"
+  },
+  "katlemine-armeenia-peaminister-pas-e78d": {
+   "w": 465,
+   "h": 620,
+   "kw": 150,
+   "kh": 200,
+   "dosya": "Kätlemine Armeenia peaminister Pashinyan'iga (552477480461).jpg",
+   "yazar": "Stenbocki maja",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_(552477480461).jpg"
+  },
+  "foto-oficial-de-luiz-inacio-lula-d-e2c3": {
+   "w": 433,
+   "h": 620,
+   "kw": 150,
+   "kh": 215,
+   "dosya": "Foto oficial de Luiz Inácio Lula da Silva (mais estreita).jpg",
+   "yazar": "Palácio do Planalto from Brasilia, Brasil",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(mais_estreita).jpg"
+  },
+  "official-portrait-of-sanae-takaich-53aa": {
+   "w": 480,
+   "h": 620,
+   "kw": 150,
+   "kh": 194,
+   "dosya": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
+   "yazar": "Cabinet Public Affairs Office / MOFA, Japonya",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg"
+  },
+  "mark-carney-argentina-v-spain-19-j-5c8c": {
+   "w": 465,
+   "h": 620,
+   "kw": 150,
+   "kh": 200,
+   "dosya": "Mark Carney Argentina v Spain 19 July 2026-303 (3x4 close up cropped).jpg",
+   "yazar": "Bryan Berlin",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg"
+  },
+  "claudia-sheinbaum-2025-cropped-2d3d": {
+   "w": 465,
+   "h": 620,
+   "kw": 150,
+   "kh": 200,
+   "dosya": "Claudia Sheinbaum (2025) (cropped).jpg",
+   "yazar": "Eneas",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(2025)_(cropped).jpg"
+  },
+  "emmanuel-macron-2025-cropped-a800": {
+   "w": 448,
+   "h": 620,
+   "kw": 150,
+   "kh": 208,
+   "dosya": "Emmanuel Macron 2025 (cropped).jpg",
+   "yazar": "Nebojša Tejić",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
+  },
+  "2024-08-21-friedrich-merz-in-erfur-593d": {
+   "w": 444,
+   "h": 620,
+   "kw": 150,
+   "kh": 209,
+   "dosya": "2024-08-21 Friedrich Merz in Erfurt 2024 STP 3041 by Stepro (3x4 cropped).jpg",
+   "yazar": "Steffen Prößdorf",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg"
+  },
+  "ursula-von-der-leyen-2024-e1db": {
+   "w": 465,
+   "h": 620,
+   "kw": 150,
+   "kh": 200,
+   "dosya": "Ursula von der Leyen 2024.jpg",
+   "yazar": "European People's Party",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg"
+  },
+  "official-portrait-of-secretary-mar-b8ea": {
+   "w": 465,
+   "h": 620,
+   "kw": 150,
+   "kh": 200,
+   "dosya": "Official portrait of Secretary Marco Rubio (3x4 cropped).jpg",
+   "yazar": "U.S. Department of State",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(3x4_cropped).jpg"
+  },
+  "january-2025-official-vice-preside-0a31": {
+   "w": 465,
+   "h": 620,
+   "kw": 150,
+   "kh": 200,
+   "dosya": "January 2025 Official Vice Presidential Portrait of JD Vance (3x4 cropped).jpg",
+   "yazar": "Daniel Torok",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance_(3x4_cropped).jpg"
+  },
+  "elon-musk-2025-cropped-fe9a": {
+   "w": 467,
+   "h": 620,
+   "kw": 150,
+   "kh": 199,
+   "dosya": "Elon Musk 2025 (cropped).jpg",
+   "yazar": "U.S. Secretary of Defense",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Elon_Musk_2025_(cropped).jpg"
+  },
+  "tim-cook-in-new-york-city-2026-cro-748f": {
+   "w": 415,
+   "h": 620,
+   "kw": 150,
+   "kh": 224,
+   "dosya": "Tim Cook in New York City - 2026 (cropped).jpg",
+   "yazar": "Dati Bendo / European Union",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Tim_Cook_in_New_York_City_-_2026_(cropped).jpg"
+  },
+  "erving-goffman-circa-1940-0b32": {
+   "w": 428,
+   "h": 524,
+   "kw": 150,
+   "kh": 184,
+   "dosya": "Erving Goffman circa 1940.jpg",
+   "yazar": "Yazarı bilinmiyor",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg"
+  },
+  "victor-cha-42261999810-a5c5": {
+   "w": 560,
+   "h": 373,
+   "kw": 270,
+   "kh": 180,
+   "dosya": "Victor Cha (42261999810).jpg",
+   "yazar": "Heinrich-Böll-Stiftung from Berlin, Deutschland",
+   "lisans": "CC BY-SA 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Victor_Cha_(42261999810).jpg"
+  },
+  "prabowo-subianto-2024-official-por-8509": {
+   "w": 491,
+   "h": 620,
+   "kw": 150,
+   "kh": 189,
+   "dosya": "Prabowo Subianto 2024 official portrait.jpg",
+   "yazar": "Darwis Triadi & Ministry of State Secretariat",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Prabowo_Subianto_2024_official_portrait.jpg"
+  },
+  "president-masato-kanda-meets-with--a169": {
+   "w": 465,
+   "h": 620,
+   "kw": 150,
+   "kh": 200,
+   "dosya": "President Masato Kanda meets with Kazakhstan President Kassym-Jomart Tokayev (cropped).jpg",
+   "yazar": "Masato Kanda",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:President_Masato_Kanda_meets_with_Kazakhstan_President_Kassym-Jomart_Tokayev_(cropped).jpg"
+  },
+  "vladimir-putin-and-shavkat-mirziyo-815b": {
+   "w": 367,
+   "h": 490,
+   "kw": 150,
+   "kh": 200,
+   "dosya": "Vladimir Putin and Shavkat Mirziyoyev (2025-05-09) (Shavkat Mirziyoyev 1).jpg",
+   "yazar": "Official website of the President of Russia",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Shavkat_Mirziyoyev_(2025-05-09)_(Shavkat_Mirziyoyev_1).jpg"
+  },
+  "28-11-2024-cropped-0e4e": {
+   "w": 424,
+   "h": 620,
+   "kw": 150,
+   "kh": 220,
+   "dosya": "Мария Захарова (28-11-2024) (cropped).jpg",
+   "yazar": "Пресс-служба Совета Федерации РФ",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%BE%D0%B2%D0%B0_(28-11-2024)_(cropped).jpg"
+  },
+  "a-swearing-in-ceremony-for-senior--f571": {
+   "w": 462,
+   "h": 620,
+   "kw": 150,
+   "kh": 201,
+   "dosya": "A swearing-in ceremony for Senior Adviser and Special Envoy Steve Witkoff on May 6, 2025.jpg",
+   "yazar": "The White House",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff_on_May_6,_2025.jpg"
+  },
+  "doralgolfresortnovember2010-da6c": {
+   "w": 560,
+   "h": 337,
+   "kw": 299,
+   "kh": 180,
+   "dosya": "DoralGolfResortNovember2010.jpg",
+   "yazar": "Cfmyers",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:DoralGolfResortNovember2010.jpg"
+  },
+  "moscow-2012-victory-day-parade-reh-83c8": {
+   "w": 560,
+   "h": 372,
+   "kw": 271,
+   "kh": 180,
+   "dosya": "Moscow 2012 Victory Day Parade Rehearsal, S-400, Russia.jpg",
+   "yazar": "Vyacheslav Argenberg",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_S-400,_Russia.jpg"
+  },
+  "f-35a-flight-cropped-e52d": {
+   "w": 560,
+   "h": 402,
+   "kw": 251,
+   "kh": 180,
+   "dosya": "F-35A flight (cropped).jpg",
+   "yazar": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg"
+  },
+  "donald-trump-and-xi-jinping-meets--deff": {
+   "w": 560,
+   "h": 393,
+   "kw": 257,
+   "kh": 180,
+   "dosya": "Donald Trump and Xi Jinping meets at 2018 G20 Summit.jpg",
+   "yazar": "Dan Scavino",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Xi_Jinping_meets_at_2018_G20_Summit.jpg"
+  },
+  "15-12-2026-reuniao-trilateral-com--8f92": {
+   "w": 560,
+   "h": 451,
+   "kw": 224,
+   "kh": 180,
+   "dosya": "15.12.2026 - Reunião trilateral com a Presidenta dos Estados Unidos Mexicanos e o Primeiro-Ministro do Canadá (01).jpg",
+   "yazar": "Lula Oficial",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reuni%C3%A3o_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canad%C3%A1_(01).jpg"
+  },
+  "kremlin-ru-89829-sergey-lavrov-1617": {
+   "w": 481,
+   "h": 620,
+   "kw": 150,
+   "kh": 193,
+   "dosya": "Sergey Lavrov (Kremlin.ru).jpg",
+   "yazar": "Kremlin.ru",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "http://en.kremlin.ru/events/president/news/81192/photos/89829"
+  },
+  "kremlin-ru-90591-doral-salonunda-e-3889": {
+   "w": 560,
+   "h": 346,
+   "kw": 292,
+   "kh": 180,
+   "dosya": "Doral salonunda ekrandaki Putin, 14 Aralık 2026 (Kremlin.ru).jpg",
+   "yazar": "Kremlin.ru",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "http://en.kremlin.ru/events/president/news/81528/photos/90591"
+  },
+  "president-az-75118-g20-liderleri-m-888b": {
+   "w": 560,
+   "h": 373,
+   "kw": 270,
+   "kh": 180,
+   "dosya": "G20 liderleri Mar-a-Lago yemeğinde, 14 Aralık 2026 (President.az).jpg",
+   "yazar": "President.az",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://president.az/en/articles/view/75118"
+  },
+  "president-az-75136-trump-rotas-imz-8de6": {
+   "w": 560,
+   "h": 383,
+   "kw": 263,
+   "kh": 180,
+   "dosya": "Trump Rotası imza töreni, Doral, 15 Aralık 2026 (President.az).jpg",
+   "yazar": "President.az",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://president.az/en/articles/view/75136"
   }
  }
 }

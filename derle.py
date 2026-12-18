@@ -178,7 +178,7 @@ def atiflar(adlar):
         ad = re.sub(r"[.][A-Za-z]+$", "", m["dosya"])
         o += f'<li><a href="{esc(m["kaynak"])}" {DIS}>{esc(ad)}</a> · {esc(m["yazar"])} · {li}</li>'
     return ('<section class="bant ince" id="gorseller"><details class="kay"><summary>Görsel atıfları'
-            f'<span>{len(adlar)}</span></summary><div class="ic"><p>Görseller Wikimedia Commons’tan alındı, '
+            f'<span>{len(adlar)}</span></summary><div class="ic"><p>Görseller Wikimedia Commons’tan ve kurumların açık lisanslı sayfalarından alındı, '
             'küçültüldü ve kartlarda kırpılarak gösterildi. CC BY-SA görsellerin bu halleri de aynı lisansla paylaşılır. '
             'Bölüm kapakları Hegemon’un YouTube kapaklarıdır.</p>'
             f'<ol>{o}</ol><h3>Bölüm kapakları</h3><ol>{"".join(kapak_atif(b) for b in DB["bolumler"])}</ol></div></details></section>')
