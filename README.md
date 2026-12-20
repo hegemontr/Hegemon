@@ -8,6 +8,7 @@ Durağan HTML + CSS ve küçük bir betik; dış kütüphane, yazı tipi servisi
 - `data.json`: Bölümler ve bütün referanslar (içeriğin tek kaynağı).
 - `gorseller.json`: Görseller. `kayit` (referans başlığı → görsel ve açıklaması), `bolum` (bölüm kapağı), `gorsel` (dosya, yazar, lisans, kaynak adresi). Lisans kaydı budur; sayfalardaki atıf listesi buradan üretilir.
 - `gorsel/`: Küçültülmüş görseller. Yalnız kamu malı, CC0, CC BY ve CC BY-SA. Film karesi, telifli afiş, kitap kapağı ve yapay zekâ görseli yok.
+- Boylar: kayıt görselleri 4:5 kırpılır; `-k` 156 px, `-k2` 312 px, eksiz dosya yalnız isim ve yapım kartlarında (560 px). Bölüm kapakları `-k` 640, `-o` 960, eksiz 1280 px. Tarayıcı ekrana uygun olanı `srcset` ile seçer.
 - `yazi/`: Yerel yazı tipleri (SIL OFL; lisans metinleri aynı klasörde).
 - `derle.py`: `data.json` ve `gorseller.json`'dan bütün sayfaları üretir.
 - `kapak_al.py`: Yayındaki videonun kapağını YouTube'dan alır, sayfaya ve paylaşım görseline koyar, siteyi derler: `python kapak_al.py <bölüm id>` (Pillow gerekir).

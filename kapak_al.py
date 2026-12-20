@@ -17,6 +17,7 @@ def al(bolum, yazi=""):
     if im.size != (1280, 720):
         sys.exit(f"Beklenmeyen kapak boyu: {im.size}")
     im.save(K / f"gorsel/kapak-{bolum}.webp", quality=80, method=6)
+    im.resize((960, 540), Image.LANCZOS).save(K / f"gorsel/kapak-{bolum}-o.webp", quality=78, method=6)
     im.resize((640, 360), Image.LANCZOS).save(K / f"gorsel/kapak-{bolum}-k.webp", quality=78, method=6)
     im.resize((1200, 675), Image.LANCZOS).save(K / f"gorsel/og-{bolum}.jpg", quality=84, optimize=True)
     p = K / "gorseller.json"

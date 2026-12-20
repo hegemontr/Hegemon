@@ -77,7 +77,8 @@ def temiz(x):
     p = Temiz()
     p.feed(x)
     p.close()
-    return "".join(p.o) + "".join(s for _, s in reversed(p.y))
+    # Görünen adres kısalır, bağlantı aynı kalır.
+    return re.sub(r">https?://(?:www\.)?([^<\s]+)</a>", r">\1</a>", "".join(p.o) + "".join(s for _, s in reversed(p.y)))
 
 
 HARF = {"ç": "c~", "ğ": "g~", "ı": "h~", "ö": "o~", "ş": "s~", "ü": "u~", "â": "a", "é": "e"}
@@ -111,9 +112,15 @@ def resim(r, buyuk, kok):
     if not g:
         return yuz(r), "", None
     m = GR["gorsel"][g["g"]]
-    ek, w, h = ("", m["w"], m["h"]) if buyuk else ("-k", m["kw"], m["kh"])
-    i = (f'<img src="{kok}gorsel/{g["g"]}{ek}.webp" width="{w}" height="{h}" '
-         f'loading="lazy" decoding="async" alt="{esc(g["alt"])}">')
+    y = f'{kok}gorsel/{g["g"]}'
+    if "k2w" not in m:  # ara boyu üretilmemiş görsel
+        ek, w, h = ("", m["w"], m["h"]) if buyuk else ("-k", m["kw"], m["kh"])
+        kaynak = f'src="{y}{ek}.webp" width="{w}" height="{h}"'
+    elif buyuk:
+        kaynak = f'src="{y}.webp" srcset="{y}-k2.webp {m["k2w"]}w, {y}.webp {m["w"]}w" sizes="(max-width:520px) 92vw, 260px" width="{m["w"]}" height="{m["h"]}"'
+    else:
+        kaynak = f'src="{y}-k.webp" srcset="{y}-k.webp {m["kw"]}w, {y}-k2.webp {m["k2w"]}w" sizes="104px" width="{m["kw"]}" height="{m["kh"]}"'
+    i = f'<img {kaynak} loading="lazy" decoding="async" alt="{esc(g["alt"])}">'
     ayni = g["alt"].split(",")[0] == r["baslik"]
     return i, "" if ayni else f'<p class="gor">Görsel: {esc(g["alt"])}</p>', g["g"]
 
@@ -185,13 +192,13 @@ def atiflar(adlar):
 
 
 def kapak(b, kok, ilk=False):
-    """Bölümün 16:9 kapağı; kırpılmadan, iki boyda."""
+    """Bölümün 16:9 kapağı; kırpılmadan, üç boyda."""
     k = GR["bolum"].get(b["id"])
     if not k:
         return f'<div class="yuz" aria-hidden="true"><b>{b["no"]:02d}</b></div>'
     y = f'{kok}gorsel/kapak-{b["id"]}'
     boy = "(max-width:760px) 100vw, 50vw" if ilk else "(max-width:760px) 90vw, 400px"
-    return (f'<img src="{y}.webp" srcset="{y}-k.webp 640w, {y}.webp {k["w"]}w" sizes="{boy}" width="{k["w"]}" height="{k["h"]}" alt="{esc(k["alt"])}" '
+    return (f'<img src="{y}.webp" srcset="{y}-k.webp 640w, {y}-o.webp 960w, {y}.webp {k["w"]}w" sizes="{boy}" width="{k["w"]}" height="{k["h"]}" alt="{esc(k["alt"])}" '
             + ('fetchpriority="high">' if ilk else 'loading="lazy" decoding="async">'))
 
 

@@ -181,8 +181,8 @@
    "alt": "Yönetmen Ladj Ly"
   },
   "Rosie": {
-   "g": "sarah-greene-at-abbey-theatre-nobl-97eb",
-   "alt": "Başrolde Sarah Greene"
+   "g": "paddy-breathnach-2016-8266",
+   "alt": "Yönetmen Paddy Breathnach"
   },
   "Techo y comida": {
    "g": "natalia-de-molina-xiii-premis-gaud-2c78",
@@ -305,8 +305,8 @@
    "alt": "İstanbul Havalimanı"
   },
   "Yapay Zekâ Eylem Planı (2026–2030)": {
-   "g": "presidential-complex-ankara-79da",
-   "alt": "Cumhurbaşkanlığı Külliyesi"
+   "g": "millet-kutuphanesi-bbc6",
+   "alt": "Cumhurbaşkanlığı Külliyesi'nde Millet Kütüphanesi"
   },
   "Karadeniz'de palamut, 2026": {
    "g": "sarda-sarda-bf30",
@@ -486,7 +486,7 @@
   },
   "FRUS: Conferences at Malta and Yalta, 1945": {
    "g": "franklin-d-roosevelt-and-churchill-94d8",
-   "alt": "Roosevelt ve Churchill, Malta 1945"
+   "alt": "Churchill, Malta'da Roosevelt'le görüşürken, 1945"
   },
   "Kurtarılmış Avrupa Bildirgesi": {
    "g": "yalta-conference-churchill-rooseve-05c4",
@@ -521,7 +521,7 @@
    "alt": "George W. Bush"
   },
   "Donald Trump · Beyaz Saray": {
-   "g": "white-house-north-and-south-sides-1d66",
+   "g": "1122-was-the-white-house-01be",
    "alt": "Beyaz Saray, Washington"
   },
   "Sam Altman · ABD Senatosu Yargı Alt Komitesi": {
@@ -609,7 +609,7 @@
    "alt": "Dizinin konusu II. Abdülhamid"
   },
   "Diriliş: Ertuğrul": {
-   "g": "engin-altan-duzyatan-izmir-01-crop-1757",
+   "g": "engin-altan-duzyatan-in-2023-cfb8",
    "alt": "Başrolde Engin Altan Düzyatan"
   },
   "M. Il figlio del secolo": {
@@ -653,8 +653,8 @@
    "alt": "Molla Çelebi Camii'nin minberi, İstanbul"
   },
   "14 sayılı Cumhurbaşkanlığı Kararnamesi": {
-   "g": "presidential-complex-ankara-79da",
-   "alt": "Cumhurbaşkanlığı Külliyesi"
+   "g": "millet-kutuphanesi-bbc6",
+   "alt": "Cumhurbaşkanlığı Külliyesi'nde Millet Kütüphanesi"
   },
   "Gramsci'nin hapishane defterleri": {
    "g": "gramsci-e6b9",
@@ -665,8 +665,8 @@
    "alt": "TCG Anadolu"
   },
   "TEKNOFEST ve T3 Vakfı": {
-   "g": "teknofest-2019-entrance-a627",
-   "alt": "TEKNOFEST girişi, 2019"
+   "g": "baykarcezeri-teknofest2019-5-5121",
+   "alt": "TEKNOFEST'te Baykar Cezeri, 2019"
   },
   "Dune": {
    "g": "frank-herbert-1984-square-8eb3",
@@ -921,7 +921,7 @@
    "alt": "Erving Goffman"
   },
   "Victor D. Cha": {
-   "g": "victor-cha-42261999810-a5c5",
+   "g": "victor-cha-44022643002-5fb6",
    "alt": "Victor D. Cha"
   },
   "Prabowo Subianto": {
@@ -970,7 +970,7 @@
   },
   "Putin'in G20 konuşması": {
    "g": "kremlin-ru-90591-doral-salonunda-e-3889",
-   "alt": "Doral salonunda ekrandaki Putin, 14 Aralık 2026"
+   "alt": "Putin, zirveye video bağlantısıyla katılırken, 14 Aralık 2026"
   },
   "Mar-a-Lago'daki G20 yemeği": {
    "g": "president-az-75118-g20-liderleri-m-888b",
@@ -979,6 +979,366 @@
   "Trump Rotası (TRIPP) bildirisi": {
    "g": "president-az-75136-trump-rotas-imz-8de6",
    "alt": "Trump Rotası imza töreni, Doral, 15 Aralık 2026"
+  },
+  "InterNyet: Why the Soviet Union Did Not Build a Nationwide Computer Network": {
+   "g": "a-v-petrosian-and-s-n-mergelyan-wi-881e",
+   "alt": "Gluşkov'un da katıldığı toplantı, Ermenistan Bilimler Akademisi Hesaplama Merkezi"
+  },
+  "The Cybernetics Scare and the Origins of the Internet": {
+   "g": "norbert-wiener-e181",
+   "alt": "Sibernetiğin kurucusu Norbert Wiener"
+  },
+  "Pioneers of Soviet Computing": {
+   "g": "g-bab8",
+   "alt": "İlk Sovyet bilgisayarlarının tasarımcısı Sergey Lebedev, duvar resmi"
+  },
+  "The New Soviet Incentive Model": {
+   "g": "max-weber-lecture-martin-weitzman--0608",
+   "alt": "Martin Weitzman, 2015"
+  },
+  "Forging success: Soviet managers and accounting fraud, 1943–1962": {
+   "g": "rian-archive-699417-magnitogorsk-m-5c53",
+   "alt": "Magnitogorsk demir çelik tesisi, 1943"
+  },
+  "The Soviet scientific programme on AI": {
+   "g": "besm-6-london-science-museum-8115",
+   "alt": "Sovyet bilgisayarı BESM-6"
+  },
+  "The People's Republic of Walmart": {
+   "g": "mississauga-on-walmart-supercentre-948a",
+   "alt": "Bir Walmart mağazası, Kanada"
+  },
+  "The rise and decline of the Soviet economy": {
+   "g": "yakov-guminer-arithmetic-of-a-coun-d7fe",
+   "alt": "Sovyet plan afişi, 1931: 2 + 2 + işçilerin coşkusu = 5"
+  },
+  "Toward a Theory of Gentrification": {
+   "g": "bedstuybrownstone1-3468",
+   "alt": "Bedford–Stuyvesant'ta taş evler, Brooklyn"
+  },
+  "'Urban Transformation' as State-led Property Transfer": {
+   "g": "sulukule1-c2db",
+   "alt": "Sulukule'de kentsel dönüşüm, 2011"
+  },
+  "The Immoral Economy of Housing in Turkey": {
+   "g": "gecekondu-c8cd",
+   "alt": "Ankara Sincan'da gecekondular, 2004"
+  },
+  "Toplu Konut Fonu ve kooperatifler": {
+   "g": "ankara-batikent-yenimahalle-in-201-8045",
+   "alt": "Batıkent, Ankara, 2011"
+  },
+  "The Myth of Home Ownership · The Really Big Trade-Off": {
+   "g": "eastofhassallgrovedrone1-524f",
+   "alt": "Sidney'in banliyösünde müstakil evler"
+  },
+  "Kiracı kuşağı (Generation Rent) · Home Affront": {
+   "g": "any-offers-2248594349-552c",
+   "alt": "Kiralık ilanları, Bradford, 2008"
+  },
+  "Rent control effects through the lens of empirical research": {
+   "g": "mietendeckel-demonstration-berlin--db09",
+   "alt": "Kira tavanı eylemi, Berlin, 15 Nisan 2021"
+  },
+  "The Effects of Rent Control Expansion on Tenants, Landlords, and Inequality": {
+   "g": "740-736-730-724-leavenworth-st-low-aa8d",
+   "alt": "San Francisco'da kira apartmanları"
+  },
+  "Immigration, Housing Rents, and Residential Segregation": {
+   "g": "afad-kilis-kampi-beaf",
+   "alt": "Suriyeliler için kurulan Kilis kampı, 2012"
+  },
+  "Margaret Thatcher": {
+   "g": "margaret-thatcher-1983-c1ed",
+   "alt": "Margaret Thatcher, 1983"
+  },
+  "Tetris (oyun)": {
+   "g": "game-boy-and-tetris-f189",
+   "alt": "Game Boy ve Tetris kartuşu"
+  },
+  "Atomic Heart": {
+   "g": "atomic-heart-booth-20230205-2df3",
+   "alt": "Oyunun fuar standı, 2023"
+  },
+  "Ekümenopolis: Ucu Olmayan Şehir": {
+   "g": "istanbul-levent-skyline-ae8c",
+   "alt": "Levent'in kuleleri, İstanbul"
+  },
+  "Schlesinger'in Robert Kennedy'ye notu": {
+   "g": "president-john-f-kennedy-with-spec-9664",
+   "alt": "Kennedy ve Schlesinger, Beyaz Saray, 26 Temmuz 1962"
+  },
+  "Lucas Aerospace Planı": {
+   "g": "blue-plaque-joseph-lucas-64a4",
+   "alt": "Şirketin kurucusu Joseph Lucas'ın plaketi, Birmingham"
+  },
+  "Betriebsverfassungsgesetz § 87": {
+   "g": "bag-erfurt-003-00d4",
+   "alt": "Federal İş Mahkemesi, Erfurt"
+  },
+  "Walmart sonuç bildirimi": {
+   "g": "grundy-virginia-walmart-supercente-75a6",
+   "alt": "Bir Walmart mağazası, Virginia"
+  },
+  "La Moncloa basın kaydı": {
+   "g": "palacio-de-la-moncloa-madrid-espan-4e82",
+   "alt": "Moncloa Sarayı, Madrid"
+  },
+  "TÜBİTAK": {
+   "g": "tubitakhqinankara-f829",
+   "alt": "TÜBİTAK binası, Ankara"
+  },
+  "Devlet Planlama Teşkilatı (DPT)": {
+   "g": "jan-tinbergen-1982-a26d",
+   "alt": "Kuruluşta çalışan iktisatçı Jan Tinbergen, 1982"
+  },
+  "Türkiye internete bağlanıyor": {
+   "g": "ulakbim-5982",
+   "alt": "Ulusal Akademik Ağ ve Bilgi Merkezi'nin tabelası"
+  },
+  "31 milyon konut, 27 milyon hane": {
+   "g": "bati-atasehir-31-07-2016-c6a9",
+   "alt": "Batı Ataşehir, İstanbul, 2016"
+  },
+  "Anayasa md. 57": {
+   "g": "constitutional-court-of-turkey-afd3",
+   "alt": "Anayasa Mahkemesi, Ankara"
+  },
+  "1984 Toplu Konut Fonu": {
+   "g": "turgut-ozal-as-turkish-prime-minis-3c04",
+   "alt": "Dönemin başbakanı Turgut Özal"
+  },
+  "TOKİ: 1 milyon 770 bin konut": {
+   "g": "kars-castle-and-hill-3328-e840",
+   "alt": "Kars'ta TOKİ konutlarına taşınma tabelası, 2006"
+  },
+  "2020 düşük faizli kredi kampanyası": {
+   "g": "central-bank-of-the-republic-of-tu-450a",
+   "alt": "Merkez Bankası kulesi, İstanbul Finans Merkezi"
+  },
+  "Tapu kayıtları: krediyle satış ve ev sahipliği": {
+   "g": "constructions-in-menekse-adana-201-0ff8",
+   "alt": "Yapımı süren apartmanlar, Adana, 2016"
+  },
+  "Yabancıya satış ve göç": {
+   "g": "alanya-panoramio-1-7167",
+   "alt": "Alanya kıyısında konut blokları, 2010"
+  },
+  "Ev sahipliği ve konut harcaması": {
+   "g": "beykent-simetrik-binalar-2009-aral-584a",
+   "alt": "Beykent'te konut blokları, İstanbul, 2009"
+  },
+  "%25 kira artış sınırı": {
+   "g": "a-regular-street-in-kadikoy-istanb-0ce9",
+   "alt": "Kadıköy'de bir sokak, İstanbul"
+  },
+  "Değerli konut vergisi": {
+   "g": "haci-ahmet-bey-yali-on-bosphorus-k-90be",
+   "alt": "Hacı Ahmet Bey Yalısı, Kanlıca"
+  },
+  "Kirada oturan nüfus +7 milyon": {
+   "g": "istanbul-view-from-istanbul-sapphi-6839",
+   "alt": "Sapphire'den İstanbul"
+  },
+  "Weaponized Interdependence": {
+   "g": "henry-farrell-political-scientist-1056",
+   "alt": "Henry Farrell, 2006"
+  },
+  "Tristan Buckmaster, Levent Alpöge": {
+   "g": "levent-alpoge-2024-mfo-5e09",
+   "alt": "Levent Alpöge, 2024"
+  },
+  "Universal Newsreels arşiv kayıtları": {
+   "g": "news-cameramen-loc-hec-24719-e94d",
+   "alt": "Haber filmi kameramanları, Washington, 1938"
+  },
+  "Teknoloji devlerinin tahvil borçlanması": {
+   "g": "amazon-aws-us-west-2-morrow-east-a-1cbb",
+   "alt": "Amazon'un veri merkezleri, Oregon, 2023"
+  },
+  "Navier–Stokes duyurusu ve öncelik tartışması": {
+   "g": "airplane-vortex-edit-1c1b",
+   "alt": "Uçak kanadının ardında türbülans, NASA deneyi, 1990"
+  },
+  "Açık ve kapalı modeller": {
+   "g": "nvidia-h100-geekerwan-025-3256",
+   "alt": "NVIDIA H100, yapay zekâ işlemcisi"
+  },
+  "The Token State of Play": {
+   "g": "cabinet-asile-d9af",
+   "alt": "Bir veri merkezinin sunucu dolapları"
+  },
+  "Yemek platformları ve kuryeler": {
+   "g": "yemeksepeti-grevi-voa-turkce-62b6",
+   "alt": "Yemeksepeti kuryelerinin grevi, Şubat 2022"
+  },
+  "Ticaret Bakanlığı komisyon düzenlemesi": {
+   "g": "gumrukveticaret-c900",
+   "alt": "Bakanlık binası, Ankara, 2013"
+  },
+  "Dijital hizmet vergisi": {
+   "g": "jamieson-greer-in-2025-cropped-9457",
+   "alt": "ABD Ticaret Temsilcisi Jamieson Greer, 2025"
+  },
+  "Passive Revolution": {
+   "g": "petrol-yolu-kis-hali-panoramio-096f",
+   "alt": "Kitabın saha çalışmasının yeri Sultanbeyli, İstanbul"
+  },
+  "Milliyetçiliğin Dönüşümü ve \"Genç\" Yüzleri": {
+   "g": "fondation-friedrich-ebert-berlin-6-9e7c",
+   "alt": "Friedrich Ebert Vakfı, Berlin"
+  },
+  "Manifest": {
+   "g": "manifest-bursa-050626-66e7",
+   "alt": "Manifest, Bursa konseri, Haziran 2026"
+  },
+  "Deniz Göktaş": {
+   "g": "deniz-goktas-14-10-22-6c5f",
+   "alt": "Deniz Göktaş, 2022"
+  },
+  "Kızılcık Şerbeti": {
+   "g": "baris-kilic-8b27",
+   "alt": "Başrolde Barış Kılıç"
+  },
+  "Twitter'ın Türkiye ağı açıklaması": {
+   "g": "twitter-headquarters-in-san-franci-07e7",
+   "alt": "Twitter'ın San Francisco'daki merkezi"
+  },
+  "EngelliWeb 2025": {
+   "g": "turkey-internet-ban-protest-2011-bfbc",
+   "alt": "İnternet sansürüne karşı yürüyüş, 15 Mayıs 2011"
+  },
+  "Sınır Tanımayan Gazeteciler · Türkiye": {
+   "g": "siege-de-rsf-588f",
+   "alt": "Örgütün merkezinin kapısı"
+  },
+  "Aile ve Sosyal Hizmetler Bakanlığı 2024 Faaliyet Raporu": {
+   "g": "mahinur-ozdemir-goktas-2023-croppe-d9dc",
+   "alt": "Bakan Mahinur Özdemir Göktaş, 2023"
+  },
+  "Diyanet İşleri Başkanlığı": {
+   "g": "ahmet-hamdi-akseki-camii-02-8e55",
+   "alt": "Ahmet Hamdi Akseki Camii, Ankara"
+  },
+  "ÇEDES": {
+   "g": "ministry-of-education-ankara-ab3d",
+   "alt": "Millî Eğitim Bakanlığı, Ankara"
+  },
+  "RTÜK aile dostu dizi ödülleri": {
+   "g": "rtuk-genel-merkezi-1335",
+   "alt": "RTÜK merkezi, Ankara"
+  },
+  "Doğan Medya'nın Demirören Holding'e satışı": {
+   "g": "istanbul-hurriyet-2000-by-raboe-02-a440",
+   "alt": "Hürriyet binası, İstanbul, 2000"
+  },
+  "TMSF'ye geçen medya kuruluşları": {
+   "g": "tele1-eylemiimg-20251025-132541-01-91f2",
+   "alt": "Kayyum atanan Tele1 için eylem, 25 Ekim 2025"
+  },
+  "Fon krizi": {
+   "g": "sermayepiyasasikurulu-2f9f",
+   "alt": "Sermaye Piyasası Kurulu"
+  },
+  "HABAŞ patlaması": {
+   "g": "aliaga-www-alto-org-tr-panoramio-c798",
+   "alt": "Aliağa, İzmir"
+  },
+  "31 Mart 2024 yerel seçimleri": {
+   "g": "chp-ankara-2024-local-election-cel-cd19",
+   "alt": "Seçim gecesi CHP kutlaması, Ankara, 31 Mart 2024"
+  },
+  "Social Revolution and Authoritarian Durability": {
+   "g": "steven-levitsky-august-2025-5625",
+   "alt": "Steven Levitsky, 2025"
+  },
+  "Cezayir Resmî Gazetesi, sayı 17": {
+   "g": "president-ahmed-ben-bella-mono-cro-171f",
+   "alt": "Dönemin cumhurbaşkanı Ahmed bin Bella"
+  },
+  "Powerplay: The Origins of the American Alliance System in Asia": {
+   "g": "victor-cha-44022643002-5fb6",
+   "alt": "Victor D. Cha"
+  },
+  "Doral Bildirisi": {
+   "g": "14-12-2026-fotografia-de-familia-d-09a6",
+   "alt": "G20 liderlerinin aile fotoğrafı, Doral, 14 Aralık 2026"
+  },
+  "Trump · Vietnam imza töreni": {
+   "g": "to-lam-tuyen-the-3bc2",
+   "alt": "Vietnam lideri Tô Lâm, 2024"
+  },
+  "Endonezya Savunma Bakanlığı açıklaması": {
+   "g": "kementerian-pertahanan-ri-410b",
+   "alt": "Savunma Bakanlığı, Cakarta"
+  },
+  "ABD–Vietnam ticaret anlaşması": {
+   "g": "ho-chi-minh-city-dji-0124-hdr-c842",
+   "alt": "Ho Chi Minh kenti, 2019"
+  },
+  "ABD–Hindistan ara ticaret anlaşması": {
+   "g": "a20250212mr-1052-54327769730-0b34",
+   "alt": "Modi ve Trump, Beyaz Saray, 13 Şubat 2025"
+  },
+  "Çin Dışişleri'nin yemek açıklaması": {
+   "g": "ministry-of-foreign-affairs-of-the-44bc",
+   "alt": "Çin Dışişleri Bakanlığı, Pekin"
+  },
+  "ABD Dışişleri yetkilisinin itirazı": {
+   "g": "truman-building-390c",
+   "alt": "ABD Dışişleri Bakanlığı, Washington"
+  },
+  "Trump'ın Reuters'a Tayvan sözü": {
+   "g": "taipei-skyline-2022-06-29-4311",
+   "alt": "Taipei, 2022"
+  },
+  "ABD–Çin ticaret ateşkesi": {
+   "g": "cma-cgm-benjamin-franklin-44d6",
+   "alt": "Konteyner gemisi, Los Angeles Limanı"
+  },
+  "Japonya Dışişleri: Takaiçi–Trump görüşmesi": {
+   "g": "japan-u-s-summit-meeting-000184120-eccc",
+   "alt": "Trump ve Takaiçi, Tokyo, 28 Ekim 2025"
+  },
+  "Forbes'un servet hesabı": {
+   "g": "trump-tower-55283844524-1b01",
+   "alt": "Trump Tower, New York"
+  },
+  "AFL-CIO açıklaması": {
+   "g": "afl-cio-headquarters-53844536891-63d0",
+   "alt": "AFL-CIO merkezi, Washington"
+  },
+  "Erdoğan'ın dönüş uçağındaki sözü": {
+   "g": "tc-trk-pek-20190702141621-7b74",
+   "alt": "Cumhurbaşkanlığı uçağı TC-TRK, 2019"
+  },
+  "Made in EU taslağı ve Gümrük Birliği": {
+   "g": "2022-05-12-berlaymont-building-883-5fa9",
+   "alt": "Avrupa Komisyonu, Brüksel"
+  },
+  "Zengezur Koridoru": {
+   "g": "agarak-armenia-e68f",
+   "alt": "Meğri yakınında Agarak, Ermenistan"
+  },
+  "Türkiye–Ermenistan kara sınırı": {
+   "g": "armenia-turkey-border-ec52",
+   "alt": "Sınır hattı, Şirak, Ermenistan, 2016"
+  },
+  "Günlük Yaşamda Benliğin Sunumu": {
+   "g": "erving-goffman-circa-1940-0b32",
+   "alt": "Erving Goffman"
+  },
+  "Erdoğan'ın G20 oturum konuşması": {
+   "g": "turkish-president-recep-tayyip-erd-baa8",
+   "alt": "Recep Tayyip Erdoğan"
+  },
+  "CHP kurultay davası": {
+   "g": "ozgur-ozel-3x4-cropped-4a46",
+   "alt": "Özgür Özel"
+  },
+  "\"Muhabbetiniz iyi\"": {
+   "g": "president-az-75136-masanin-tamami-16",
+   "alt": "Trump Rotası imza töreninde liderler, Doral, 15 Aralık 2026"
   }
  },
  "bolum": {
@@ -1027,2105 +1387,3605 @@
  },
  "gorsel": {
   "g-ff6f": {
-   "w": 412,
+   "w": 406,
    "h": 507,
-   "kw": 150,
-   "kh": 185,
    "dosya": "Віктор Михайлович Глушков.jpg",
    "yazar": "althistory.fandom.com",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%BB%D1%83%D1%88%D0%BA%D0%BE%D0%B2.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%92%D1%96%D0%BA%D1%82%D0%BE%D1%80_%D0%9C%D0%B8%D1%85%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B8%D1%87_%D0%93%D0%BB%D1%83%D1%88%D0%BA%D0%BE%D0%B2.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "friedrich-hayek-portrait-7fa9": {
-   "w": 496,
-   "h": 620,
-   "kw": 150,
-   "kh": 188,
+   "w": 560,
+   "h": 700,
    "dosya": "Friedrich Hayek portrait.jpg",
    "yazar": "The original uploader was DickClarkMises at English Wikipedia.",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "cybersyn-render-107-6fef": {
    "w": 560,
    "h": 295,
-   "kw": 342,
-   "kh": 180,
    "dosya": "CyberSyn-render-107.png",
    "yazar": "Rama",
    "lisans": "CC BY-SA 3.0 fr",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:CyberSyn-render-107.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:CyberSyn-render-107.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "lenin-in-1920-cropped-c094": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Lenin in 1920 (cropped).jpg",
    "yazar": "Unknown, presumably official",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "leon-trotsky-1918-3x4-rotated-crop-cf59": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Leon Trotsky 1918 (3x4 rotated cropped b).jpg",
    "yazar": "Rijksmuseum",
    "lisans": "CC0",
    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Leon_Trotsky_1918_(3x4_rotated_cropped_b).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Leon_Trotsky_1918_(3x4_rotated_cropped_b).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "oskar-lange-20-65-4b50": {
-   "w": 454,
-   "h": 620,
-   "kw": 150,
-   "kh": 205,
+   "w": 541,
+   "h": 676,
    "dosya": "Oskar Lange 20-65.jpg",
    "yazar": "Władysław Miernicki",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Oskar_Lange_20-65.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Oskar_Lange_20-65.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "janos-kornai-2005-f554": {
    "w": 491,
    "h": 620,
-   "kw": 150,
-   "kh": 189,
    "dosya": "Janos Kornai 2005.jpg",
    "yazar": "Szabó Katalin",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Janos_Kornai_2005.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Janos_Kornai_2005.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "fredrick-winslow-taylor-c1907-reto-1415": {
    "w": 454,
    "h": 620,
-   "kw": 150,
-   "kh": 205,
    "dosya": "Fredrick Winslow Taylor c1907 retouched.png",
    "yazar": "Gessford (New York) [1]",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Fredrick_Winslow_Taylor_c1907_retouched.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Fredrick_Winslow_Taylor_c1907_retouched.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "harry-braverman-1975-5055": {
-   "w": 560,
-   "h": 317,
-   "kw": 318,
-   "kh": 180,
+   "w": 434,
+   "h": 543,
    "dosya": "Harry Braverman 1975.jpg",
    "yazar": "David Tinney",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Harry_Braverman_1975.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Harry_Braverman_1975.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "p20230814as-0367-cropped-9c7a": {
    "w": 465,
    "h": 620,
-   "kw": 150,
-   "kh": 200,
    "dosya": "P20230814AS-0367 (cropped).jpg",
    "yazar": "The White House",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:P20230814AS-0367_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:P20230814AS-0367_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "friedrich-engels-portrait-cropped-2152": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Friedrich Engels portrait (cropped).jpg",
    "yazar": "William Hall (1826–ca. 1898) (cropped and sepia tone removed)",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Friedrich_Engels_portrait_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Friedrich_Engels_portrait_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "entrevista-a-david-harvey-en-el-pr-e44b": {
    "w": 560,
-   "h": 560,
-   "kw": 180,
-   "kh": 180,
+   "h": 700,
    "dosya": "Entrevista a David Harvey en el Proyecto Buen Conocer - FLOK Society.png",
    "yazar": "FLOK Society",
    "lisans": "CC BY 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Entrevista_a_David_Harvey_en_el_Proyecto_Buen_Conocer_-_FLOK_Society.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Entrevista_a_David_Harvey_en_el_Proyecto_Buen_Conocer_-_FLOK_Society.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "peter-marcuse-mit2-4fdf": {
    "w": 466,
    "h": 620,
-   "kw": 150,
-   "kh": 199,
    "dosya": "Peter Marcuse MIT2.jpg",
    "yazar": "Nick Allen",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Peter_Marcuse_MIT2.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Peter_Marcuse_MIT2.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "28-118c": {
    "w": 560,
    "h": 373,
-   "kw": 270,
-   "kh": 180,
    "dosya": "Гатчина. Улица Володарского, 28.jpg",
    "yazar": "3dfxVoodoo3",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE,_28.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D0%B0._%D0%A3%D0%BB%D0%B8%D1%86%D0%B0_%D0%92%D0%BE%D0%BB%D0%BE%D0%B4%D0%B0%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE,_28.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "arthur-m-schlesinger-jr-1961-0301": {
-   "w": 464,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Arthur M. Schlesinger, Jr. 1961.jpg",
    "yazar": "Robert LeRoy Knudsen",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Arthur_M._Schlesinger,_Jr._1961.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Arthur_M._Schlesinger,_Jr._1961.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "leonid-kantorovich-1975-f4dc": {
-   "w": 481,
-   "h": 620,
-   "kw": 150,
-   "kh": 193,
+   "w": 520,
+   "h": 650,
    "dosya": "Leonid Kantorovich 1975.jpg",
    "yazar": "Андрей Богданов (Andrei-bogdanoffyandex.ru)",
    "lisans": "CC BY 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Leonid_Kantorovich_1975.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Leonid_Kantorovich_1975.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "1966-cropped-36d4": {
-   "w": 456,
-   "h": 620,
-   "kw": 150,
-   "kh": 204,
+   "w": 500,
+   "h": 625,
    "dosya": "Алексей Косыгин (1966) (cropped).jpg",
    "yazar": "Bror Brandt / Finnish Heritage Agency",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9A%D0%BE%D1%81%D1%8B%D0%B3%D0%B8%D0%BD_(1966)_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B5%D0%B9_%D0%9A%D0%BE%D1%81%D1%8B%D0%B3%D0%B8%D0%BD_(1966)_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "stafford-beer-1990-9917": {
-   "w": 557,
-   "h": 620,
-   "kw": 162,
-   "kh": 180,
+   "w": 560,
+   "h": 699,
    "dosya": "Stafford Beer 1990.png",
    "yazar": "Universitätsarchiv St.Gallen (HSG)",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Stafford_Beer_1990.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Stafford_Beer_1990.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "salvador-allende-gossens-0dd4": {
    "w": 325,
-   "h": 421,
-   "kw": 150,
-   "kh": 194,
+   "h": 406,
    "dosya": "Salvador Allende Gossens-.jpg",
    "yazar": "Biblioteca del Congreso Nacional de Chile",
    "lisans": "CC BY 3.0 cl",
    "lisans_url": "https://creativecommons.org/licenses/by/3.0/cl/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Salvador_Allende_Gossens-.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Salvador_Allende_Gossens-.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "alexey-pajitnov-gdc-2024-cropped-7e7f": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Alexey Pajitnov GDC 2024 (cropped).jpg",
    "yazar": "Official GDC",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Alexey_Pajitnov_GDC_2024_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Alexey_Pajitnov_GDC_2024_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "1956-press-photo-communist-party-s-4d36": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "1956 Press Photo Communist Party Secretary Nikita S. Khrushchev in Moscow (cropped).jpg",
    "yazar": "TASS",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "cahit-arf-10-lira-f757": {
-   "w": 444,
+   "w": 416,
    "h": 520,
-   "kw": 154,
-   "kh": 180,
    "dosya": "Cahit Arf 10 lira.jpg",
    "yazar": "Türkische Zentralbank",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Cahit_Arf_10_lira.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Cahit_Arf_10_lira.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "georges-eugene-haussmann-bnf-galli-4b34": {
-   "w": 452,
-   "h": 620,
-   "kw": 150,
-   "kh": 206,
+   "w": 560,
+   "h": 700,
    "dosya": "Georges-Eugène Haussmann - BNF Gallica.jpg",
    "yazar": "UnknownUnknown . Stitch and restoration by Jebulon",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Georges-Eug%C3%A8ne_Haussmann_-_BNF_Gallica.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Georges-Eug%C3%A8ne_Haussmann_-_BNF_Gallica.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "leilanifarha2017-531d": {
-   "w": 560,
-   "h": 381,
-   "kw": 264,
-   "kh": 180,
+   "w": 464,
+   "h": 580,
    "dosya": "LeilaniFarha2017.jpg",
    "yazar": "ONU Brasil",
    "lisans": "CC BY 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:LeilaniFarha2017.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:LeilaniFarha2017.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "prime-minister-keir-starmer-visits-dc25": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Prime Minister Keir Starmer visits China (55066713683) (cropped+angle).jpg",
    "yazar": "Simon Dawson / No 10 Downing Street",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped%2Bangle).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_visits_China_(55066713683)_(cropped%2Bangle).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "stanley-kubrick-in-dr-strangelove--5984": {
-   "w": 501,
-   "h": 620,
-   "kw": 150,
-   "kh": 186,
+   "w": 560,
+   "h": 699,
    "dosya": "Stanley Kubrick in Dr. Strangelove Trailer (4) Cropped.jpg",
    "yazar": "Columbia Pictures",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "eldar-ryazanov-1990s-cropped-89de": {
-   "w": 487,
-   "h": 620,
-   "kw": 150,
-   "kh": 191,
+   "w": 560,
+   "h": 700,
    "dosya": "Eldar Ryazanov 1990s (cropped).jpg",
    "yazar": "Г. Ровенский / Главархив Москвы",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Eldar_Ryazanov_1990s_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Eldar_Ryazanov_1990s_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "patricio-guzman-cortado-5561": {
-   "w": 409,
-   "h": 620,
-   "kw": 150,
-   "kh": 227,
+   "w": 422,
+   "h": 528,
    "dosya": "Patricio Guzman cortado.jpg",
    "yazar": "FIC VIÑA",
    "lisans": "CC BY-SA 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Patricio_Guzman_cortado.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Patricio_Guzman_cortado.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "taron-egerton-at-tiff-2026-03-crop-82a2": {
-   "w": 431,
-   "h": 620,
-   "kw": 150,
-   "kh": 216,
+   "w": 560,
+   "h": 700,
    "dosya": "Taron Egerton at TIFF 2026 03 (cropped2).jpg",
    "yazar": "Gabriel Hutchinson",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Taron_Egerton_at_TIFF_2026_03_(cropped2).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Taron_Egerton_at_TIFF_2026_03_(cropped2).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "jared-harris-a-house-of-dynamite-0-1be7": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Jared Harris A House of Dynamite-08 (cropped).jpg",
    "yazar": "Bryan Berlin",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Jared_Harris_A_House_of_Dynamite-08_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Jared_Harris_A_House_of_Dynamite-08_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "chloe-zhao-at-the-2026-berlin-inte-acf5": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Chloé Zhao at the 2026 Berlin International Film Festival-68507.jpg",
    "yazar": "Harald Krichel",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Chlo%C3%A9_Zhao_at_the_2026_Berlin_International_Film_Festival-68507.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Chlo%C3%A9_Zhao_at_the_2026_Berlin_International_Film_Festival-68507.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "charlie-chaplin-portrait-getty-173-825c": {
-   "w": 435,
-   "h": 620,
-   "kw": 150,
-   "kh": 214,
+   "w": 560,
+   "h": 700,
    "dosya": "Charlie Chaplin portrait Getty 1739411952.jpg",
    "yazar": "Strauss-Peyton Studio",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ken-loach-cannes-2014-be2b": {
-   "w": 438,
-   "h": 620,
-   "kw": 150,
-   "kh": 212,
+   "w": 560,
+   "h": 700,
    "dosya": "Ken Loach Cannes 2014.jpg",
    "yazar": "Georges Biard",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ken_Loach_Cannes_2014.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ken_Loach_Cannes_2014.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "adam-mckay-7784-cropped-aeca": {
-   "w": 410,
-   "h": 620,
-   "kw": 150,
-   "kh": 227,
+   "w": 560,
+   "h": 700,
    "dosya": "Adam McKay-7784 (cropped).jpg",
    "yazar": "Harald Krichel",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Adam_McKay-7784_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Adam_McKay-7784_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ramin-bahrani-2014-venice-internat-7625": {
-   "w": 404,
-   "h": 620,
-   "kw": 150,
-   "kh": 230,
+   "w": 560,
+   "h": 700,
    "dosya": "Ramin Bahrani, 2014 Venice International Film Festival.jpg",
    "yazar": "Alice Barigelli",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ramin_Bahrani,_2014_Venice_International_Film_Festival.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ramin_Bahrani,_2014_Venice_International_Film_Festival.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ladj-ly-en-2019-ccd0": {
-   "w": 436,
-   "h": 620,
-   "kw": 150,
-   "kh": 213,
+   "w": 560,
+   "h": 700,
    "dosya": "Ladj Ly en 2019.jpg",
    "yazar": "YanRB",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ladj_Ly_en_2019.jpg"
-  },
-  "sarah-greene-at-abbey-theatre-nobl-97eb": {
-   "w": 166,
-   "h": 212,
-   "kw": 150,
-   "kh": 192,
-   "dosya": "Sarah Greene at Abbey Theatre Noble Call.jpg",
-   "yazar": "darraghdoyle",
-   "lisans": "CC BY 3.0",
-   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Sarah_Greene_at_Abbey_Theatre_Noble_Call.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ladj_Ly_en_2019.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "natalia-de-molina-xiii-premis-gaud-2c78": {
-   "w": 443,
-   "h": 620,
-   "kw": 150,
-   "kh": 210,
+   "w": 560,
+   "h": 700,
    "dosya": "Natalia de Molina, XIII Premis Gaudí (2021).jpg",
    "yazar": "GuillemMedina",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Natalia_de_Molina,_XIII_Premis_Gaud%C3%AD_(2021).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Natalia_de_Molina,_XIII_Premis_Gaud%C3%AD_(2021).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "amazon-tower-i-topped-out-june-201-bc44": {
    "w": 413,
    "h": 620,
-   "kw": 150,
-   "kh": 225,
    "dosya": "Amazon Tower I topped out, June 2015.jpg",
    "yazar": "SounderBruce",
    "lisans": "CC BY-SA 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "arpanet-logical-map-march-1977-bf0d": {
    "w": 560,
    "h": 401,
-   "kw": 252,
-   "kh": 180,
    "dosya": "Arpanet logical map, march 1977.png",
    "yazar": "ARPANET",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Arpanet_logical_map,_march_1977.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "alexey-soldatov1-fc72": {
    "w": 560,
    "h": 447,
-   "kw": 225,
-   "kh": 180,
    "dosya": "Alexey Soldatov1.jpg",
    "yazar": "Dmitry Rozhkov",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Alexey_Soldatov1.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Alexey_Soldatov1.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "cotton-handle-peeling-buka-distric-2e70": {
    "w": 560,
    "h": 420,
-   "kw": 240,
-   "kh": 180,
    "dosya": "Cotton handle peeling (Buka district, Tashkent region, Uzbekistan)-01.jpg",
    "yazar": "Shuhrataxmedov",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Cotton_handle_peeling_(Buka_district,_Tashkent_region,_Uzbekistan)-01.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Cotton_handle_peeling_(Buka_district,_Tashkent_region,_Uzbekistan)-01.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "us-capitol-east-side-9f9f": {
    "w": 560,
    "h": 298,
-   "kw": 339,
-   "kh": 180,
    "dosya": "US Capitol east side.JPG",
    "yazar": "Martin Falbisoner",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "unemployed-men-queued-outside-a-de-6cf9": {
    "w": 560,
    "h": 456,
-   "kw": 221,
-   "kh": 180,
    "dosya": "Unemployed men queued outside a depression soup kitchen opened in Chicago by Al Capone, 02-1931 - NARA - 541927.jpg",
    "yazar": "Unknown authorUnknown author or not provided",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "china-senate-house-ef54": {
    "w": 560,
    "h": 315,
-   "kw": 320,
-   "kh": 180,
    "dosya": "China Senate House.jpg",
    "yazar": "Zheng Zhou",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:China_Senate_House.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:China_Senate_House.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "lavapies-c9bc": {
    "w": 465,
    "h": 620,
-   "kw": 150,
-   "kh": 200,
    "dosya": "Lavapiés.JPG",
    "yazar": "Garygillmore",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Lavapi%C3%A9s.JPG"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Lavapi%C3%A9s.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "un-building-a-southern-lawn-5b6e": {
    "w": 560,
    "h": 420,
-   "kw": 240,
-   "kh": 180,
    "dosya": "UN Building A Southern Lawn.jpg",
    "yazar": "Credits to Mourad Ben Abdallah / Wikimedia Commons",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:UN_Building_A_Southern_Lawn.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:UN_Building_A_Southern_Lawn.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "congreso-de-los-diputados-espana-1-5153": {
    "w": 560,
    "h": 284,
-   "kw": 355,
-   "kh": 180,
    "dosya": "Congreso de los Diputados (España) 17.jpg",
    "yazar": "Luis García (Zaqarbal)",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Congreso_de_los_Diputados_(Espa%C3%B1a)_17.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "karl-marx-hof-2009-e28c": {
    "w": 560,
    "h": 373,
-   "kw": 270,
-   "kh": 180,
    "dosya": "Karl-Marx-Hof 2009.jpg",
    "yazar": "Dreizung",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Karl-Marx-Hof_2009.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Karl-Marx-Hof_2009.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "seacroftsemis-542b": {
    "w": 560,
    "h": 420,
-   "kw": 240,
-   "kh": 180,
    "dosya": "SeacroftSemis.jpg",
    "yazar": "Chemical Engineer",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:SeacroftSemis.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:SeacroftSemis.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "foreclosedhome-8f22": {
    "w": 560,
    "h": 420,
-   "kw": 240,
-   "kh": 180,
    "dosya": "Foreclosedhome.JPG",
    "yazar": "User:Brendel at en.wikipedia.org",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Foreclosedhome.JPG"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Foreclosedhome.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "345-park-avenue-55283843769-5069": {
    "w": 413,
    "h": 620,
-   "kw": 150,
-   "kh": 225,
    "dosya": "345 Park Avenue (55283843769).jpg",
    "yazar": "Ajay Suresh",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:345_Park_Avenue_(55283843769).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:345_Park_Avenue_(55283843769).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "stadtteilzentrum-kirchberg-rue-alp-5b30": {
    "w": 560,
    "h": 398,
-   "kw": 253,
-   "kh": 180,
    "dosya": "Stadtteilzentrum Kirchberg, rue Alphonse Weicker - 2006.jpg",
    "yazar": "No machine-readable author provided. Carlos Goulão assumed (based on copyright claims).",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Stadtteilzentrum_Kirchberg,_rue_Alphonse_Weicker_-_2006.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Stadtteilzentrum_Kirchberg,_rue_Alphonse_Weicker_-_2006.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "facade-palais-bourbon-3-39c6": {
    "w": 560,
    "h": 373,
-   "kw": 270,
-   "kh": 180,
    "dosya": "Façade Palais Bourbon 3.jpg",
    "yazar": "ZeusUpsistos",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_Palais_Bourbon_3.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_Palais_Bourbon_3.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "skyline-of-austin-texas-cropped-f44c": {
    "w": 560,
    "h": 308,
-   "kw": 327,
-   "kh": 180,
    "dosya": "Skyline of Austin, Texas (cropped).jpg",
    "yazar": "Quintin Soloviev",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Skyline_of_Austin,_Texas_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "banco-de-espana-madrid-06-5c06": {
    "w": 560,
    "h": 356,
-   "kw": 283,
-   "kh": 180,
    "dosya": "Banco de España (Madrid) 06.jpg",
    "yazar": "Luis García (Zaqarbal)",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(Madrid)_06.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Banco_de_Espa%C3%B1a_(Madrid)_06.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "evergrande-center-e9a1": {
    "w": 349,
    "h": 620,
-   "kw": 150,
-   "kh": 267,
    "dosya": "Evergrande Center.jpg",
    "yazar": "CRCHF",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Evergrande_Center.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Evergrande_Center.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "kevin-macleod-cropped-2-be31": {
    "w": 465,
    "h": 620,
-   "kw": 150,
-   "kh": 200,
    "dosya": "Kevin Macleod (cropped 2).jpg",
    "yazar": "Kevin MacLeod",
    "lisans": "CC BY 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Kevin_Macleod_(cropped_2).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kevin_Macleod_(cropped_2).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ibm-650-emma-0791": {
    "w": 560,
    "h": 358,
-   "kw": 282,
-   "kh": 180,
    "dosya": "IBM 650 EMMA.jpg",
    "yazar": "Mahlum",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:IBM_650_EMMA.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:IBM_650_EMMA.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "icc-2008-poland-silicon-wafer-1-ed-ff8f": {
    "w": 560,
    "h": 499,
-   "kw": 202,
-   "kh": 180,
    "dosya": "ICC 2008 Poland Silicon Wafer 1 edit.png",
    "yazar": "FxJ",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:ICC_2008_Poland_Silicon_Wafer_1_edit.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "istanbul-yeni-havalimani-airport-d-ac31": {
    "w": 560,
    "h": 232,
-   "kw": 434,
-   "kh": 180,
    "dosya": "İstanbul Yeni Havalimanı airport Dec 2019.jpg",
    "yazar": "Kulttuurinavigaattori",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Yeni_Havaliman%C4%B1_airport_Dec_2019.jpg"
-  },
-  "presidential-complex-ankara-79da": {
-   "w": 560,
-   "h": 419,
-   "kw": 241,
-   "kh": 180,
-   "dosya": "Presidential Complex Ankara.jpg",
-   "yazar": "Ex13",
-   "lisans": "CC BY-SA 4.0",
-   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Presidential_Complex_Ankara.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_Yeni_Havaliman%C4%B1_airport_Dec_2019.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "sarda-sarda-bf30": {
    "w": 481,
    "h": 176,
-   "kw": 481,
-   "kh": 176,
    "dosya": "Sarda sarda.jpg",
    "yazar": "Sherman Foote Denton",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Sarda_sarda.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Sarda_sarda.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "bosphorus-bridge-235499411-5326": {
    "w": 560,
    "h": 288,
-   "kw": 350,
-   "kh": 180,
    "dosya": "Bosphorus Bridge (235499411).jpeg",
    "yazar": "Alexxx Malev",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Bosphorus_Bridge_(235499411).jpeg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "esenyurt-star-towers-kirac-istanbu-f54e": {
    "w": 560,
    "h": 420,
-   "kw": 240,
-   "kh": 180,
    "dosya": "Esenyurt Star Towers Kıraç İstanbul.JPG",
    "yazar": "buzkozan",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Esenyurt_Star_Towers_K%C4%B1ra%C3%A7_%C4%B0stanbul.JPG"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Esenyurt_Star_Towers_K%C4%B1ra%C3%A7_%C4%B0stanbul.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "sulukulehouse14-e4fb": {
    "w": 560,
    "h": 315,
-   "kw": 320,
-   "kh": 180,
    "dosya": "SulukuleHouse14.jpg",
    "yazar": "Metuboy",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:SulukuleHouse14.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:SulukuleHouse14.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "tc-merkez-bankasi-on-f4b3": {
    "w": 465,
    "h": 620,
-   "kw": 150,
-   "kh": 200,
    "dosya": "TC Merkez Bankası ön.JPG",
    "yazar": "Vikiçizer",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:TC_Merkez_Bankas%C4%B1_%C3%B6n.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "yalta-conference-churchill-rooseve-05c4": {
    "w": 560,
    "h": 461,
-   "kw": 219,
-   "kh": 180,
    "dosya": "Yalta Conference (Churchill, Roosevelt, Stalin) (B&W).jpg",
    "yazar": "US government photographer",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "7-35c6": {
    "w": 560,
    "h": 214,
-   "kw": 471,
-   "kh": 180,
    "dosya": "Лівадійський палацовий комплекс7.jpg",
    "yazar": "Derevyagin Igor",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%96%D0%B2%D0%B0%D0%B4%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%817.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%96%D0%B2%D0%B0%D0%B4%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86%D0%BE%D0%B2%D0%B8%D0%B9_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%817.jpg",
+   "k2w": 294,
+   "k2h": 367,
+   "kw": 156,
+   "kh": 195
   },
   "thucydides-pushkin01-2d7c": {
    "w": 446,
    "h": 620,
-   "kw": 150,
-   "kh": 208,
    "dosya": "Thucydides pushkin01.jpg",
    "yazar": "user:shakko",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Thucydides_pushkin01.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Thucydides_pushkin01.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "dean-rusk-cropped-2-047a": {
-   "w": 497,
-   "h": 620,
-   "kw": 150,
-   "kh": 187,
+   "w": 559,
+   "h": 700,
    "dosya": "Dean Rusk (cropped) (2).jpg",
    "yazar": "U.S. Department of State",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Dean_Rusk_(cropped)_(2).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Dean_Rusk_(cropped)_(2).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "gramsci-e6b9": {
-   "w": 458,
-   "h": 620,
-   "kw": 150,
-   "kh": 203,
+   "w": 560,
+   "h": 700,
    "dosya": "Gramsci.png",
    "yazar": "Unknown authorUnknown author",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Gramsci.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Gramsci.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "cedric-durand-born-1975-in-the-vid-1b17": {
-   "w": 461,
+   "w": 456,
    "h": 570,
-   "kw": 150,
-   "kh": 185,
    "dosya": "Cédric Durand (born 1975) in the video 'Cédric Durand – Comment bifurquer – les principes de la planification écologique'.png",
    "yazar": "librairie mollat",
    "lisans": "CC BY 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:C%C3%A9dric_Durand_(born_1975)_in_the_video_%27C%C3%A9dric_Durand_%E2%80%93_Comment_bifurquer_%E2%80%93_les_principes_de_la_planification_%C3%A9cologique%27.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:C%C3%A9dric_Durand_(born_1975)_in_the_video_%27C%C3%A9dric_Durand_%E2%80%93_Comment_bifurquer_%E2%80%93_les_principes_de_la_planification_%C3%A9cologique%27.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "2019-04-13-yanis-varoufakis-by-ola-5de3": {
    "w": 560,
-   "h": 560,
-   "kw": 180,
-   "kh": 180,
+   "h": 700,
    "dosya": "2019-04-13 Yanis Varoufakis by Olaf Kosinsky-0658 (cropped).jpg",
    "yazar": "Olaf Kosinsky",
    "lisans": "CC BY-SA 3.0 de",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:2019-04-13_Yanis_Varoufakis_by_Olaf_Kosinsky-0658_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:2019-04-13_Yanis_Varoufakis_by_Olaf_Kosinsky-0658_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "wer-kann-die-neue-zukunft-machen-1-ee4b": {
-   "w": 560,
-   "h": 373,
-   "kw": 270,
-   "kh": 180,
+   "w": 512,
+   "h": 640,
    "dosya": "Wer kann die neue Zukunft machen? (17333061348).jpg",
    "yazar": "Rosa Luxemburg-Stiftung from Berlin, Germany",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Wer_kann_die_neue_Zukunft_machen%3F_(17333061348).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Wer_kann_die_neue_Zukunft_machen%3F_(17333061348).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "zentralbibliothek-zurich-das-kapit-8d12": {
    "w": 368,
    "h": 620,
-   "kw": 150,
-   "kh": 253,
    "dosya": "Zentralbibliothek Zürich Das Kapital Marx 1867.jpg",
    "yazar": "Zentralbibliothek Zürich",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_Das_Kapital_Marx_1867.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_Das_Kapital_Marx_1867.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "karl-marx-by-john-jabez-edwin-maya-b33f": {
-   "w": 419,
-   "h": 620,
-   "kw": 150,
-   "kh": 222,
+   "w": 560,
+   "h": 700,
    "dosya": "Karl Marx by John Jabez Edwin Mayall 1875 - Restored.png",
    "yazar": "John Jabez Edwin Mayall",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "grundrisse-by-karl-marx-1953-germa-f9d5": {
    "w": 436,
    "h": 620,
-   "kw": 150,
-   "kh": 213,
    "dosya": "Grundrisse by Karl Marx, 1953 German cover.jpg",
    "yazar": "Dietz Verlag Berlin",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Grundrisse_by_Karl_Marx,_1953_German_cover.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Grundrisse_by_Karl_Marx,_1953_German_cover.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "james-boyle-academic-cefe": {
    "w": 560,
    "h": 560,
-   "kw": 180,
-   "kh": 180,
    "dosya": "James Boyle (academic).jpg",
    "yazar": "Joi",
    "lisans": "CC BY 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:James_Boyle_(academic).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:James_Boyle_(academic).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "immanuel-wallerstein-2008-47dd": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Immanuel Wallerstein.2008.jpg",
    "yazar": "Alexei Kouprianov",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Immanuel_Wallerstein.2008.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Immanuel_Wallerstein.2008.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "fdr-1944-campaign-portrait-3x4-ret-fdef": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "FDR-1944-Campaign-Portrait (3x4 retouched, cropped).jpg",
    "yazar": "Leon Perskie",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "sir-winston-churchill-19086236948--024f": {
-   "w": 499,
-   "h": 620,
-   "kw": 150,
-   "kh": 186,
+   "w": 560,
+   "h": 700,
    "dosya": "Sir Winston Churchill - 19086236948 (restored).jpg",
    "yazar": "Belirtilmemiş",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "stalincropped1943-0832": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "StalinCropped1943.jpg",
    "yazar": "Franklin D. Roosevelt Library Public Domain Photographs",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "official-presidential-portrait-of--16a8": {
-   "w": 496,
-   "h": 620,
-   "kw": 150,
-   "kh": 188,
+   "w": 560,
+   "h": 700,
    "dosya": "Official Presidential Portrait of President Donald J. Trump (2025).jpg",
    "yazar": "Daniel Torok",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "vladimir-putin-2026-02-23-cropped-1c8d": {
-   "w": 450,
-   "h": 620,
-   "kw": 150,
-   "kh": 207,
+   "w": 560,
+   "h": 700,
    "dosya": "Vladimir Putin (2026 02 23) (cropped).jpg",
    "yazar": "Kremlin.ru",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "vladimir-medinsky-2025-06-05-cropp-b7e4": {
-   "w": 479,
-   "h": 620,
-   "kw": 150,
-   "kh": 194,
+   "w": 560,
+   "h": 700,
    "dosya": "Vladimir Medinsky 2025-06-05 (cropped).jpg",
    "yazar": "kremlin.ru",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Vladimir_Medinsky_2025-06-05_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Vladimir_Medinsky_2025-06-05_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "frank-walter-steinmeier-2026-0e62": {
-   "w": 438,
-   "h": 620,
-   "kw": 150,
-   "kh": 212,
+   "w": 560,
+   "h": 700,
    "dosya": "Frank-Walter Steinmeier 2026.jpeg",
    "yazar": "The President's Office, Maldives",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Frank-Walter_Steinmeier_2026.jpeg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Frank-Walter_Steinmeier_2026.jpeg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "volodymyr-zelensky-2022-official-p-d3c5": {
-   "w": 478,
-   "h": 620,
-   "kw": 150,
-   "kh": 194,
+   "w": 560,
+   "h": 700,
    "dosya": "Volodymyr Zelensky 2022 official portrait (cropped).jpg",
    "yazar": "Press Service of the President of Ukraine",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "perez-on-16-january-2015-9c82": {
-   "w": 527,
-   "h": 620,
-   "kw": 153,
-   "kh": 180,
+   "w": 560,
+   "h": 699,
    "dosya": "Perez on 16 January 2015.jpg",
    "yazar": "Ângela Campos",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Perez_on_16_January_2015.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Perez_on_16_January_2015.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "meeting-with-masayoshi-son-and-sam-5ac9": {
    "w": 390,
-   "h": 520,
-   "kw": 150,
-   "kh": 200,
+   "h": 488,
    "dosya": "Meeting with Masayoshi Son and Sam Altman (February 3, 2025) (3x4 cropped on Altman).jpg",
    "yazar": "首相官邸ホームページ / Office of the Prime Minister of Japan Official Website",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Meeting_with_Masayoshi_Son_and_Sam_Altman_(February_3,_2025)_(3x4_cropped_on_Altman).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "margrethe-vestager-by-christian-ur-c95d": {
-   "w": 413,
-   "h": 620,
-   "kw": 150,
-   "kh": 225,
+   "w": 560,
+   "h": 700,
    "dosya": "Margrethe Vestager by Christian Ursilva (2026).jpg",
    "yazar": "Christian Ursilva",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Margrethe_Vestager_by_Christian_Ursilva_(2026).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Margrethe_Vestager_by_Christian_Ursilva_(2026).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "keanu-reeves-at-tiff-2025-02-cropp-b406": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Keanu Reeves at TIFF 2025 02 (Cropped).jpg",
    "yazar": "Gabriel Hutchinson",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ridley-scott-at-bfi-bfi-southbank--b5e6": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Ridley Scott At BFI - BFI Southbank - Saturday 4th October 2025 (cropped).jpg",
    "yazar": "Raph_PH",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ridley_Scott_At_BFI_-_BFI_Southbank_-_Saturday_4th_October_2025_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ridley_Scott_At_BFI_-_BFI_Southbank_-_Saturday_4th_October_2025_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "douglas-fairbanks-robin-hood-1922--44a1": {
-   "w": 395,
-   "h": 620,
-   "kw": 150,
-   "kh": 236,
+   "w": 560,
+   "h": 700,
    "dosya": "Douglas Fairbanks Robin Hood 1922 film poster.jpg",
    "yazar": "Designer unknown, produced for United Artists",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Douglas_Fairbanks_Robin_Hood_1922_film_poster.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Douglas_Fairbanks_Robin_Hood_1922_film_poster.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "neillblomkampccjuly09-ad3b": {
    "w": 389,
-   "h": 489,
-   "kw": 150,
-   "kh": 189,
+   "h": 486,
    "dosya": "NeillBlomkampCCJuly09.jpg",
    "yazar": "Natasha Baucas at https://www.flickr.com/photos/sdnatasha/",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:NeillBlomkampCCJuly09.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:NeillBlomkampCCJuly09.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "fritz-lang-1969-20b0": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Fritz Lang (1969).jpg",
    "yazar": "Joost Evers / Anefo",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Fritz_Lang_(1969).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Fritz_Lang_(1969).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "war-memorial-opera-house-san-franc-2158": {
    "w": 560,
    "h": 381,
-   "kw": 265,
-   "kh": 180,
    "dosya": "War Memorial Opera House (San Francisco).JPG",
    "yazar": "Sanfranman59",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:War_Memorial_Opera_House_(San_Francisco).JPG"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:War_Memorial_Opera_House_(San_Francisco).JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "g-77e9": {
    "w": 413,
    "h": 620,
-   "kw": 150,
-   "kh": 225,
    "dosya": "Вид на Спасскую башню от Исторического музея.jpg",
    "yazar": "Valeriy1960",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%A1%D0%BF%D0%B0%D1%81%D1%81%D0%BA%D1%83%D1%8E_%D0%B1%D0%B0%D1%88%D0%BD%D1%8E_%D0%BE%D1%82_%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D1%83%D0%B7%D0%B5%D1%8F.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B8%D0%B4_%D0%BD%D0%B0_%D0%A1%D0%BF%D0%B0%D1%81%D1%81%D0%BA%D1%83%D1%8E_%D0%B1%D0%B0%D1%88%D0%BD%D1%8E_%D0%BE%D1%82_%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D1%83%D0%B7%D0%B5%D1%8F.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "franklin-d-roosevelt-and-churchill-94d8": {
    "w": 560,
    "h": 437,
-   "kw": 231,
-   "kh": 180,
    "dosya": "Franklin D. Roosevelt and Churchill in Malta - NARA - 196998.jpg",
    "yazar": "Unknown authorUnknown author or not provided",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Churchill_in_Malta_-_NARA_-_196998.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Franklin_D._Roosevelt_and_Churchill_in_Malta_-_NARA_-_196998.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "070401-panmunjeom3-ea2f": {
    "w": 560,
    "h": 372,
-   "kw": 271,
-   "kh": 180,
    "dosya": "070401 Panmunjeom3.jpg",
    "yazar": "Driedprawns at en.wikipedia",
    "lisans": "CC BY 2.5",
    "lisans_url": "https://creativecommons.org/licenses/by/2.5",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:070401_Panmunjeom3.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:070401_Panmunjeom3.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "moscow-city-04-7540": {
    "w": 560,
    "h": 373,
-   "kw": 270,
-   "kh": 180,
    "dosya": "Moscow-City 04.jpg",
    "yazar": "mos.ru",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Moscow-City_04.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Moscow-City_04.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "rareearthoreusgov-10ce": {
    "w": 560,
    "h": 421,
-   "kw": 239,
-   "kh": 180,
    "dosya": "RareEarthOreUSGOV.jpg",
    "yazar": "Belirtilmemiş",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:RareEarthOreUSGOV.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:RareEarthOreUSGOV.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "obama-and-medvedev-sign-prague-tre-8ba8": {
    "w": 560,
    "h": 347,
-   "kw": 291,
-   "kh": 180,
    "dosya": "Obama and Medvedev sign Prague Treaty 2010.jpeg",
    "yazar": "Kremlin.ru",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Obama_and_Medvedev_sign_Prague_Treaty_2010.jpeg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Obama_and_Medvedev_sign_Prague_Treaty_2010.jpeg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "belgique-bruxelles-schuman-berlaym-d219": {
    "w": 560,
    "h": 313,
-   "kw": 322,
-   "kh": 180,
    "dosya": "Belgique - Bruxelles - Schuman - Berlaymont - 01.jpg",
    "yazar": "EmDee",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Belgique_-_Bruxelles_-_Schuman_-_Berlaymont_-_01.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "george-w-bush-d433": {
    "w": 469,
    "h": 620,
-   "kw": 150,
-   "kh": 198,
    "dosya": "George-W-Bush.jpeg",
    "yazar": "Eric Draper",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg"
-  },
-  "white-house-north-and-south-sides-1d66": {
-   "w": 542,
-   "h": 620,
-   "kw": 157,
-   "kh": 180,
-   "dosya": "White House north and south sides.jpg",
-   "yazar": "(top)Cezary p(bottom)MattWade",
-   "lisans": "CC BY-SA 4.0",
-   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:White_House_north_and_south_sides.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "eu2024be-240620-epsco-council-euro-e2df": {
    "w": 413,
    "h": 620,
-   "kw": 150,
-   "kh": 225,
    "dosya": "EU2024BE 240620 EPSCO Council European Convention Center JNZT 0105 (53803594482).jpg",
    "yazar": "Belgian Presidency of the Council of the EU 2024 from Belgium",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:EU2024BE_240620_EPSCO_Council_European_Convention_Center_JNZT_0105_(53803594482).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:EU2024BE_240620_EPSCO_Council_European_Convention_Center_JNZT_0105_(53803594482).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "google-datacenter-2007-panoramio-e-2d74": {
    "w": 560,
    "h": 372,
-   "kw": 271,
-   "kh": 180,
    "dosya": "Google datacenter (2007) - panoramio - erwinboogert (2).jpg",
    "yazar": "erwinboogert",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Google_datacenter_(2007)_-_panoramio_-_erwinboogert_(2).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Google_datacenter_(2007)_-_panoramio_-_erwinboogert_(2).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "phillip-burton-federal-building-un-1627": {
    "w": 560,
    "h": 420,
-   "kw": 240,
-   "kh": 180,
    "dosya": "Phillip Burton Federal Building & United States Courthouse.jpg",
    "yazar": "Marincyclist",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Phillip_Burton_Federal_Building_%26_United_States_Courthouse.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Phillip_Burton_Federal_Building_%26_United_States_Courthouse.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "plan-mediaeval-manor-6b79": {
    "w": 420,
    "h": 620,
-   "kw": 150,
-   "kh": 222,
    "dosya": "Plan mediaeval manor.jpg",
    "yazar": "William R. Shepherd, Historical Atlas, New York, Henry Holt and Company, 1923",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Plan_mediaeval_manor.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Plan_mediaeval_manor.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "datove-centrum-tcp-26d9": {
    "w": 560,
    "h": 374,
-   "kw": 270,
-   "kh": 180,
    "dosya": "Datove centrum TCP.jpg",
    "yazar": "Eclipse55",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Datove_centrum_TCP.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Datove_centrum_TCP.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "mussolini-mezzobusto-8a56": {
-   "w": 458,
-   "h": 620,
-   "kw": 150,
-   "kh": 203,
+   "w": 560,
+   "h": 700,
    "dosya": "Mussolini mezzobusto.jpg",
    "yazar": "Belirtilmemiş",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Mussolini_mezzobusto.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "turkish-president-recep-tayyip-erd-baa8": {
-   "w": 479,
-   "h": 620,
-   "kw": 150,
-   "kh": 194,
+   "w": 560,
+   "h": 700,
    "dosya": "Turkish President Recep Tayyip Erdoğan in January 2024 (cropped).jpg",
    "yazar": "Rory Arnold",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "fahrettin-altun-in-2021-9758": {
-   "w": 170,
+   "w": 160,
    "h": 201,
-   "kw": 152,
-   "kh": 180,
    "dosya": "Fahrettin Altun in 2021.jpg",
    "yazar": "Press Service of the President of the Republic of Azerbaijan",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Fahrettin_Altun_in_2021.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Fahrettin_Altun_in_2021.jpg",
+   "k2w": 160,
+   "k2h": 201,
+   "kw": 156,
+   "kh": 195
   },
   "gulsen-s-concert-2013-cropped-44fe": {
    "w": 397,
-   "h": 528,
-   "kw": 150,
-   "kh": 199,
+   "h": 497,
    "dosya": "Gülşen's Concert 2013 (cropped).jpg",
    "yazar": "Beautymaykill",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:G%C3%BCl%C5%9Fen%27s_Concert_2013_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:G%C3%BCl%C5%9Fen%27s_Concert_2013_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "qarabag-ordenli-selcuk-bayraktar-5d94": {
-   "w": 389,
+   "w": 383,
    "h": 479,
-   "kw": 150,
-   "kh": 185,
    "dosya": "\"Qarabağ\" ordenli Selçuk Bayraktar.jpg",
    "yazar": "Press Service of the President of the Republic of Azerbaijan",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%22Qaraba%C4%9F%22_ordenli_Sel%C3%A7uk_Bayraktar.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%22Qaraba%C4%9F%22_ordenli_Sel%C3%A7uk_Bayraktar.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "akin-gurlek-in-july-2026-cropped-8779": {
-   "w": 490,
-   "h": 620,
-   "kw": 150,
-   "kh": 190,
+   "w": 560,
+   "h": 700,
    "dosya": "Akın Gürlek in July 2026 (cropped).jpg",
    "yazar": "Press Service of the President of the Republic of Azerbaijan",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ak%C4%B1n_G%C3%BCrlek_in_July_2026_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ak%C4%B1n_G%C3%BCrlek_in_July_2026_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ekrem-imamoglu-7-march-2024-croppe-6655": {
-   "w": 467,
-   "h": 620,
-   "kw": 150,
-   "kh": 199,
+   "w": 560,
+   "h": 700,
    "dosya": "Ekrem İmamoğlu 7 March 2024 (cropped).png",
    "yazar": "Medyascope TV",
    "lisans": "CC BY 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ekrem_%C4%B0mamo%C4%9Flu_7_March_2024_(cropped).png"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ekrem_%C4%B0mamo%C4%9Flu_7_March_2024_(cropped).png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "haluk-bilginer2022-a407": {
-   "w": 432,
-   "h": 620,
-   "kw": 150,
-   "kh": 215,
+   "w": 560,
+   "h": 700,
    "dosya": "Haluk Bilginer2022.jpg",
    "yazar": "Serkan Yakın",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Haluk_Bilginer2022.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Haluk_Bilginer2022.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ozgur-ozel-3x4-cropped-4a46": {
    "w": 333,
-   "h": 443,
-   "kw": 150,
-   "kh": 200,
+   "h": 417,
    "dosya": "Özgür Özel (3x4 cropped).jpg",
    "yazar": "FelixBarcelona",
    "lisans": "CC0",
    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%C3%96zg%C3%BCr_%C3%96zel_(3x4_cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%C3%96zg%C3%BCr_%C3%96zel_(3x4_cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "kemal-kilicdaroglu-in-2024-cropped-110e": {
-   "w": 482,
-   "h": 620,
-   "kw": 150,
-   "kh": 193,
+   "w": 492,
+   "h": 615,
    "dosya": "Kemal Kılıçdaroğlu in 2024 (cropped).jpg",
    "yazar": "Voice of America",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Kemal_K%C4%B1l%C4%B1%C3%A7daro%C4%9Flu_in_2024_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kemal_K%C4%B1l%C4%B1%C3%A7daro%C4%9Flu_in_2024_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "sultan-gazi-abdul-hamid-ii-4314": {
-   "w": 507,
-   "h": 620,
-   "kw": 150,
-   "kh": 184,
+   "w": 560,
+   "h": 700,
    "dosya": "Sultan Gazi Abdül Hamid II - السلطان الغازي عبد الحميد الثاني.png",
    "yazar": "Unknown authorUnknown author",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Sultan_Gazi_Abd%C3%BCl_Hamid_II_-_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D8%BA%D8%A7%D8%B2%D9%8A_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.png"
-  },
-  "engin-altan-duzyatan-izmir-01-crop-1757": {
-   "w": 122,
-   "h": 161,
-   "kw": 122,
-   "kh": 161,
-   "dosya": "Engin Altan Düzyatan İzmir 01 (cropped).jpg",
-   "yazar": "Lubunya",
-   "lisans": "CC BY-SA 3.0",
-   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Engin_Altan_D%C3%BCzyatan_%C4%B0zmir_01_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Sultan_Gazi_Abd%C3%BCl_Hamid_II_-_%D8%A7%D9%84%D8%B3%D9%84%D8%B7%D8%A7%D9%86_%D8%A7%D9%84%D8%BA%D8%A7%D8%B2%D9%8A_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D8%AD%D9%85%D9%8A%D8%AF_%D8%A7%D9%84%D8%AB%D8%A7%D9%86%D9%8A.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "joe-wright-by-gage-skidmore-5e03": {
-   "w": 429,
-   "h": 620,
-   "kw": 150,
-   "kh": 217,
+   "w": 560,
+   "h": 700,
    "dosya": "Joe Wright by Gage Skidmore.jpg",
    "yazar": "Gage Skidmore from Peoria, AZ, United States of America",
    "lisans": "CC BY-SA 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Joe_Wright_by_Gage_Skidmore.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Joe_Wright_by_Gage_Skidmore.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ettore-scola-1983-fe13": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Ettore Scola (1983).jpg",
    "yazar": "Rob Bogaerts for Anefo",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ettore_Scola_(1983).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ettore_Scola_(1983).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "federico-fellini-010-919d": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 560,
+   "h": 700,
    "dosya": "Federico Fellini 010.jpg",
    "yazar": "Italiamia",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Federico_Fellini_010.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Federico_Fellini_010.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "sidney-lumet-1970-704d": {
-   "w": 512,
-   "h": 620,
-   "kw": 150,
-   "kh": 181,
+   "w": 560,
+   "h": 700,
    "dosya": "Sidney Lumet 1970.jpg",
    "yazar": "Photographer unknown. Published and distributed by Maron Films.",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Sidney_Lumet_1970.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Sidney_Lumet_1970.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "peterweirapr2011-a3f3": {
-   "w": 487,
-   "h": 620,
-   "kw": 150,
-   "kh": 191,
+   "w": 560,
+   "h": 700,
    "dosya": "PeterWeirApr2011.jpg",
    "yazar": "Piotr Drabik",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:PeterWeirApr2011.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:PeterWeirApr2011.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "istanbul-5437-7f07": {
    "w": 465,
    "h": 620,
-   "kw": 150,
-   "kh": 200,
    "dosya": "İstanbul 5437.jpg",
    "yazar": "User:Darwinek",
    "lisans": "CC BY-SA 3.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_5437.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_5437.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "turkish-navy-amphibious-assault-sh-10dc": {
    "w": 560,
    "h": 335,
-   "kw": 301,
-   "kh": 180,
    "dosya": "Turkish Navy amphibious assault ship TCG Anadolu (L400) steams in the Mediterranean Sea.jpg",
    "yazar": "Mass Communication Specialist 2nd Class Jackson Adkins",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Turkish_Navy_amphibious_assault_ship_TCG_Anadolu_(L400)_steams_in_the_Mediterranean_Sea.jpg"
-  },
-  "teknofest-2019-entrance-a627": {
-   "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
-   "dosya": "Teknofest 2019 entrance.jpg",
-   "yazar": "Kingbjelica",
-   "lisans": "CC BY-SA 4.0",
-   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Teknofest_2019_entrance.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Turkish_Navy_amphibious_assault_ship_TCG_Anadolu_(L400)_steams_in_the_Mediterranean_Sea.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "frank-herbert-1984-square-8eb3": {
-   "w": 560,
-   "h": 560,
-   "kw": 180,
-   "kh": 180,
+   "w": 559,
+   "h": 700,
    "dosya": "Frank Herbert 1984 (square).jpg",
    "yazar": "Unknown photographer",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Frank_Herbert_1984_(square).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Frank_Herbert_1984_(square).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "max-weber-1918-65b2": {
-   "w": 453,
-   "h": 620,
-   "kw": 150,
-   "kh": 205,
+   "w": 560,
+   "h": 700,
    "dosya": "Max Weber, 1918.jpg",
    "yazar": "Ernst Gottmann",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "photograph-of-frantz-fanon-from-bl-d0c7": {
-   "w": 446,
-   "h": 620,
-   "kw": 150,
-   "kh": 208,
+   "w": 560,
+   "h": 700,
    "dosya": "Photograph of Frantz Fanon from Black Skin White Masks (1967) dust jacket.webp",
    "yazar": "Unknown authorUnknown author",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Photograph_of_Frantz_Fanon_from_Black_Skin_White_Masks_(1967)_dust_jacket.webp",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "edward-said-and-daniel-barenboim-i-ffce": {
    "w": 465,
    "h": 620,
-   "kw": 150,
-   "kh": 200,
    "dosya": "Edward Said and Daniel Barenboim in Sevilla, 2002 Crop.jpg",
    "yazar": "Barenboim-Said Akademie gGmbH",
    "lisans": "CC0",
    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Edward_Said_and_Daniel_Barenboim_in_Sevilla,_2002_Crop.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Edward_Said_and_Daniel_Barenboim_in_Sevilla,_2002_Crop.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "bust-of-ibn-khaldun-casbah-of-beja-aae6": {
    "w": 405,
    "h": 620,
-   "kw": 150,
-   "kh": 230,
    "dosya": "Bust of Ibn Khaldun (Casbah of Bejaia, Algeria).jpg",
    "yazar": "Reda Kerbush",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "shamil-by-denier-cropped-4137": {
-   "w": 414,
-   "h": 620,
-   "kw": 150,
-   "kh": 225,
+   "w": 560,
+   "h": 700,
    "dosya": "Shamil by Denier (cropped).jpg",
    "yazar": "Andrey Denyer",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Shamil_by_Denier_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Shamil_by_Denier_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "te-lawrence-2d6f": {
-   "w": 489,
-   "h": 620,
-   "kw": 150,
-   "kh": 190,
+   "w": 560,
+   "h": 700,
    "dosya": "Te lawrence.jpg",
    "yazar": "Harris & Ewing",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Te_lawrence.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Te_lawrence.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "hannah-arendt-auf-dem-1-kulturkrit-cd98": {
    "w": 471,
    "h": 620,
-   "kw": 150,
-   "kh": 197,
    "dosya": "Hannah Arendt auf dem 1. Kulturkritikerkongress, Barbara Niggl Radloff, FM-2019-1-5-9-16 (cropped).jpg",
    "yazar": "Barbara Niggl Radloff",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "omar-mukhtar-13-d869": {
-   "w": 435,
-   "h": 620,
-   "kw": 150,
-   "kh": 214,
+   "w": 560,
+   "h": 700,
    "dosya": "Omar Mukhtar 13.jpg",
    "yazar": "Italian colonial administration of Libya [1]",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Omar_Mukhtar_13.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Omar_Mukhtar_13.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "houari-boumediene-s-portrait-3b7d": {
    "w": 414,
-   "h": 550,
-   "kw": 150,
-   "kh": 199,
+   "h": 518,
    "dosya": "Houari Boumediene's Portrait.jpg",
    "yazar": "Unknown authorUnknown author",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Houari_Boumediene%27s_Portrait.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Houari_Boumediene%27s_Portrait.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "robert-mugabe-official-portrait-4x-0cf6": {
-   "w": 498,
-   "h": 620,
-   "kw": 150,
-   "kh": 187,
+   "w": 560,
+   "h": 700,
    "dosya": "Robert Mugabe Official Portrait (4x5 cropped).jpg",
    "yazar": "Government of Zimbabwe, taken by Joseph Nyadzayo as Presidential Photographer",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Robert_Mugabe_Official_Portrait_(4x5_cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Robert_Mugabe_Official_Portrait_(4x5_cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "nelson-mandela-1994-0275": {
-   "w": 479,
-   "h": 620,
-   "kw": 150,
-   "kh": 194,
+   "w": 560,
+   "h": 700,
    "dosya": "Nelson Mandela 1994.jpg",
    "yazar": "Kingkongphoto & www.celebrity-photos.com from Laurel",
    "lisans": "CC BY-SA 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "inonu-ismet-cropped-5d08": {
-   "w": 470,
-   "h": 620,
-   "kw": 150,
-   "kh": 198,
+   "w": 549,
+   "h": 686,
    "dosya": "Inonu Ismet (cropped).jpg",
    "yazar": "Unknown. Official photo of President.",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Inonu_Ismet_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Inonu_Ismet_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "dvilleneuverfh121024-12-of-23-5406-5a01": {
-   "w": 471,
-   "h": 620,
-   "kw": 150,
-   "kh": 197,
+   "w": 560,
+   "h": 700,
    "dosya": "DVilleneuveRFH121024 (12 of 23) (54061976489) (cropped).jpg",
    "yazar": "Raph_PH",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:DVilleneuveRFH121024_(12_of_23)_(54061976489)_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:DVilleneuveRFH121024_(12_of_23)_(54061976489)_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "gillo-pontecorvo-aa45": {
-   "w": 490,
-   "h": 620,
-   "kw": 150,
-   "kh": 190,
+   "w": 560,
+   "h": 700,
    "dosya": "Gillo Pontecorvo.jpg",
    "yazar": "Gorup de Besanez",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Gillo_Pontecorvo.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Gillo_Pontecorvo.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "aankomst-filmster-ann-todd-en-haar-2c69": {
-   "w": 533,
-   "h": 620,
-   "kw": 155,
-   "kh": 180,
+   "w": 510,
+   "h": 638,
    "dosya": "Aankomst filmster Ann Todd en haar echtgenoot filmregisseur David Lean op Schiph, Bestanddeelnr 905-4605 (2).jpg",
    "yazar": "Harry Pot / Anefo",
    "lisans": "CC0",
    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph,_Bestanddeelnr_905-4605_(2).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph,_Bestanddeelnr_905-4605_(2).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "emily-watson-4d4e": {
-   "w": 547,
-   "h": 620,
-   "kw": 159,
-   "kh": 180,
+   "w": 560,
+   "h": 699,
    "dosya": "Emily Watson.jpg",
    "yazar": "Raph_PH",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Emily_Watson.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Emily_Watson.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "jacques-louis-david-the-emperor-na-50bd": {
-   "w": 372,
-   "h": 620,
-   "kw": 150,
-   "kh": 250,
+   "w": 560,
+   "h": 700,
    "dosya": "Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg",
    "yazar": "Jacques-Louis David",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "george-c-scott-publicity-07c5": {
-   "w": 503,
-   "h": 620,
-   "kw": 150,
-   "kh": 185,
+   "w": 560,
+   "h": 700,
    "dosya": "George C. Scott - publicity.JPG",
    "yazar": "unknown photographer -",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:George_C._Scott_-_publicity.JPG"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:George_C._Scott_-_publicity.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "p20251206dt-0472-3x4-cropped-on-st-122f": {
-   "w": 466,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "w": 468,
+   "h": 585,
    "dosya": "P20251206DT-0472 (3x4 cropped on Stallone with moderate headroom).jpg",
    "yazar": "The White House",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "james-cameron-at-53rd-saturn-award-4f07": {
-   "w": 505,
-   "h": 620,
-   "kw": 150,
-   "kh": 184,
+   "w": 560,
+   "h": 699,
    "dosya": "James Cameron at 53rd Saturn Awards 2026-01 (cropped).jpg",
    "yazar": "Kevin Paul",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:James_Cameron_at_53rd_Saturn_Awards_2026-01_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:James_Cameron_at_53rd_Saturn_Awards_2026-01_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "edward-zwick-2016-f56a": {
-   "w": 509,
-   "h": 620,
-   "kw": 150,
-   "kh": 183,
+   "w": 560,
+   "h": 700,
    "dosya": "Edward Zwick 2016.jpg",
    "yazar": "Dick Thomas Johnson from Tokyo, Japan",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Edward_Zwick_2016.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Edward_Zwick_2016.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "emilia-clarke-at-the-2023-harper-s-23a3": {
-   "w": 499,
-   "h": 620,
-   "kw": 150,
-   "kh": 186,
+   "w": 560,
+   "h": 700,
    "dosya": "Emilia Clarke at the 2023 Harper's Bazaar Women of the Year Awards.jpg",
    "yazar": "Vengerb3rg",
    "lisans": "CC0",
    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Emilia_Clarke_at_the_2023_Harper%27s_Bazaar_Women_of_the_Year_Awards.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "g-ecef": {
-   "w": 560,
-   "h": 388,
-   "kw": 260,
-   "kh": 180,
+   "w": 532,
+   "h": 665,
    "dosya": "Плакат к фильму «Новый Вавилон».jpg",
    "yazar": "Неизвестный художник (не указан в выходных данных плаката; отсутствует авторская монограмма или подпись)",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D0%BA%D0%B0%D1%82_%D0%BA_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D1%83_%C2%AB%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%C2%BB.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D0%BA%D0%B0%D1%82_%D0%BA_%D1%84%D0%B8%D0%BB%D1%8C%D0%BC%D1%83_%C2%AB%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9_%D0%92%D0%B0%D0%B2%D0%B8%D0%BB%D0%BE%D0%BD%C2%BB.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "watson-institute-brown-6-d2a3": {
    "w": 560,
    "h": 373,
-   "kw": 270,
-   "kh": 180,
    "dosya": "Watson Institute (Brown) 6.jpg",
    "yazar": "Filetime",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Watson_Institute_(Brown)_6.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Watson_Institute_(Brown)_6.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "mpk1-426-sykes-picot-agreement-map-f909": {
    "w": 560,
    "h": 544,
-   "kw": 185,
-   "kh": 180,
    "dosya": "MPK1-426 Sykes Picot Agreement Map signed 8 May 1916.jpg",
    "yazar": "Royal Geographical Society (Map), Mark Sykes & François Georges-Picot (Annotations)",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "official-portrait-of-president-rea-1675": {
    "w": 496,
    "h": 620,
-   "kw": 150,
-   "kh": 188,
    "dosya": "Official Portrait of President Reagan 1981.jpg",
    "yazar": "Michael Evans",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "secretary-pompeo-arrives-to-meet-w-5802": {
    "w": 560,
    "h": 285,
-   "kw": 353,
-   "kh": 180,
    "dosya": "Secretary Pompeo Arrives to Meet with French Foreign Minister Le Drian in Paris (50610423656) (cropped).jpg",
    "yazar": "U.S. Department of State from United States",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_(50610423656)_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_(50610423656)_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "civil-rights-march-on-washington-d-6701": {
    "w": 406,
    "h": 620,
-   "kw": 150,
-   "kh": 229,
    "dosya": "Civil rights march on Washington, D.C. from Lincoln (cropped).jpg",
    "yazar": "This photograph was made by Rowland Scherman at the March on Washington. The negatives are in the custody of the National Archives.",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Civil_rights_march_on_Washington,_D.C._from_Lincoln_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "adnan-menderes-vi-yasama-donemi-9d4c": {
    "w": 462,
    "h": 620,
-   "kw": 150,
-   "kh": 201,
    "dosya": "Adnan Menderes VI. Yasama Dönemi.jpg",
    "yazar": "Unknown authorUnknown author",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Adnan_Menderes_VI._Yasama_D%C3%B6nemi.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Adnan_Menderes_VI._Yasama_D%C3%B6nemi.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "karagoz-kanlikavak-a4cd": {
    "w": 493,
    "h": 620,
-   "kw": 150,
-   "kh": 189,
    "dosya": "Turchia, marionette karagoz, xx secolo, kanlikavak (albero, con cicogne).jpg",
    "yazar": "Francesco Bini",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Turchia,_marionette_karagoz,_xx_secolo,_kanlikavak_(albero,_con_cicogne).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Turchia,_marionette_karagoz,_xx_secolo,_kanlikavak_(albero,_con_cicogne).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ilham-aliyev-december-2025-cropped-162f": {
    "w": 479,
-   "h": 620,
-   "kw": 150,
-   "kh": 194,
+   "h": 599,
    "dosya": "Ilham Aliyev, December 2025 (cropped).jpg",
    "yazar": "Press Service of the President of the Republic of Azerbaijan",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev,_December_2025_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ilham_Aliyev,_December_2025_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "katlemine-armeenia-peaminister-pas-e78d": {
    "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "h": 581,
    "dosya": "Kätlemine Armeenia peaminister Pashinyan'iga (552477480461).jpg",
    "yazar": "Stenbocki maja",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_(552477480461).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:K%C3%A4tlemine_Armeenia_peaminister_Pashinyan%27iga_(552477480461).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "foto-oficial-de-luiz-inacio-lula-d-e2c3": {
    "w": 433,
-   "h": 620,
-   "kw": 150,
-   "kh": 215,
+   "h": 541,
    "dosya": "Foto oficial de Luiz Inácio Lula da Silva (mais estreita).jpg",
    "yazar": "Palácio do Planalto from Brasilia, Brasil",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(mais_estreita).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(mais_estreita).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "official-portrait-of-sanae-takaich-53aa": {
    "w": 480,
-   "h": 620,
-   "kw": 150,
-   "kh": 194,
+   "h": 600,
    "dosya": "Official portrait of Sanae Takaichi, Prime Minister of Japan (HD).jpg",
    "yazar": "Cabinet Public Affairs Office / MOFA, Japonya",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sanae_Takaichi,_Prime_Minister_of_Japan_(HD).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "mark-carney-argentina-v-spain-19-j-5c8c": {
    "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "h": 581,
    "dosya": "Mark Carney Argentina v Spain 19 July 2026-303 (3x4 close up cropped).jpg",
    "yazar": "Bryan Berlin",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "claudia-sheinbaum-2025-cropped-2d3d": {
    "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "h": 581,
    "dosya": "Claudia Sheinbaum (2025) (cropped).jpg",
    "yazar": "Eneas",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(2025)_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(2025)_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "emmanuel-macron-2025-cropped-a800": {
    "w": 448,
-   "h": 620,
-   "kw": 150,
-   "kh": 208,
+   "h": 560,
    "dosya": "Emmanuel Macron 2025 (cropped).jpg",
    "yazar": "Nebojša Tejić",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "2024-08-21-friedrich-merz-in-erfur-593d": {
    "w": 444,
-   "h": 620,
-   "kw": 150,
-   "kh": 209,
+   "h": 555,
    "dosya": "2024-08-21 Friedrich Merz in Erfurt 2024 STP 3041 by Stepro (3x4 cropped).jpg",
    "yazar": "Steffen Prößdorf",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:2024-08-21_Friedrich_Merz_in_Erfurt_2024_STP_3041_by_Stepro_(3x4_cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "ursula-von-der-leyen-2024-e1db": {
    "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "h": 581,
    "dosya": "Ursula von der Leyen 2024.jpg",
    "yazar": "European People's Party",
    "lisans": "CC BY 2.0",
    "lisans_url": "https://creativecommons.org/licenses/by/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "official-portrait-of-secretary-mar-b8ea": {
    "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "h": 581,
    "dosya": "Official portrait of Secretary Marco Rubio (3x4 cropped).jpg",
    "yazar": "U.S. Department of State",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(3x4_cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio_(3x4_cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "january-2025-official-vice-preside-0a31": {
    "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "h": 581,
    "dosya": "January 2025 Official Vice Presidential Portrait of JD Vance (3x4 cropped).jpg",
    "yazar": "Daniel Torok",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance_(3x4_cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:January_2025_Official_Vice_Presidential_Portrait_of_JD_Vance_(3x4_cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "elon-musk-2025-cropped-fe9a": {
    "w": 467,
-   "h": 620,
-   "kw": 150,
-   "kh": 199,
+   "h": 584,
    "dosya": "Elon Musk 2025 (cropped).jpg",
    "yazar": "U.S. Secretary of Defense",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Elon_Musk_2025_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Elon_Musk_2025_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "tim-cook-in-new-york-city-2026-cro-748f": {
    "w": 415,
-   "h": 620,
-   "kw": 150,
-   "kh": 224,
+   "h": 519,
    "dosya": "Tim Cook in New York City - 2026 (cropped).jpg",
    "yazar": "Dati Bendo / European Union",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Tim_Cook_in_New_York_City_-_2026_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Tim_Cook_in_New_York_City_-_2026_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "erving-goffman-circa-1940-0b32": {
-   "w": 428,
+   "w": 420,
    "h": 524,
-   "kw": 150,
-   "kh": 184,
    "dosya": "Erving Goffman circa 1940.jpg",
    "yazar": "Yazarı bilinmiyor",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg"
-  },
-  "victor-cha-42261999810-a5c5": {
-   "w": 560,
-   "h": 373,
-   "kw": 270,
-   "kh": 180,
-   "dosya": "Victor Cha (42261999810).jpg",
-   "yazar": "Heinrich-Böll-Stiftung from Berlin, Deutschland",
-   "lisans": "CC BY-SA 2.0",
-   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Victor_Cha_(42261999810).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "prabowo-subianto-2024-official-por-8509": {
    "w": 491,
-   "h": 620,
-   "kw": 150,
-   "kh": 189,
+   "h": 614,
    "dosya": "Prabowo Subianto 2024 official portrait.jpg",
    "yazar": "Darwis Triadi & Ministry of State Secretariat",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Prabowo_Subianto_2024_official_portrait.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Prabowo_Subianto_2024_official_portrait.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "president-masato-kanda-meets-with--a169": {
    "w": 465,
-   "h": 620,
-   "kw": 150,
-   "kh": 200,
+   "h": 581,
    "dosya": "President Masato Kanda meets with Kazakhstan President Kassym-Jomart Tokayev (cropped).jpg",
    "yazar": "Masato Kanda",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:President_Masato_Kanda_meets_with_Kazakhstan_President_Kassym-Jomart_Tokayev_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:President_Masato_Kanda_meets_with_Kazakhstan_President_Kassym-Jomart_Tokayev_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "vladimir-putin-and-shavkat-mirziyo-815b": {
    "w": 367,
-   "h": 490,
-   "kw": 150,
-   "kh": 200,
+   "h": 459,
    "dosya": "Vladimir Putin and Shavkat Mirziyoyev (2025-05-09) (Shavkat Mirziyoyev 1).jpg",
    "yazar": "Official website of the President of Russia",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Shavkat_Mirziyoyev_(2025-05-09)_(Shavkat_Mirziyoyev_1).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_and_Shavkat_Mirziyoyev_(2025-05-09)_(Shavkat_Mirziyoyev_1).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "28-11-2024-cropped-0e4e": {
    "w": 424,
-   "h": 620,
-   "kw": 150,
-   "kh": 220,
+   "h": 530,
    "dosya": "Мария Захарова (28-11-2024) (cropped).jpg",
    "yazar": "Пресс-служба Совета Федерации РФ",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%BE%D0%B2%D0%B0_(28-11-2024)_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%80%D0%B8%D1%8F_%D0%97%D0%B0%D1%85%D0%B0%D1%80%D0%BE%D0%B2%D0%B0_(28-11-2024)_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "a-swearing-in-ceremony-for-senior--f571": {
    "w": 462,
-   "h": 620,
-   "kw": 150,
-   "kh": 201,
+   "h": 578,
    "dosya": "A swearing-in ceremony for Senior Adviser and Special Envoy Steve Witkoff on May 6, 2025.jpg",
    "yazar": "The White House",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff_on_May_6,_2025.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:A_swearing-in_ceremony_for_Senior_Adviser_and_Special_Envoy_Steve_Witkoff_on_May_6,_2025.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "doralgolfresortnovember2010-da6c": {
    "w": 560,
    "h": 337,
-   "kw": 299,
-   "kh": 180,
    "dosya": "DoralGolfResortNovember2010.jpg",
    "yazar": "Cfmyers",
    "lisans": "CC0",
    "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:DoralGolfResortNovember2010.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:DoralGolfResortNovember2010.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "moscow-2012-victory-day-parade-reh-83c8": {
    "w": 560,
    "h": 372,
-   "kw": 271,
-   "kh": 180,
    "dosya": "Moscow 2012 Victory Day Parade Rehearsal, S-400, Russia.jpg",
    "yazar": "Vyacheslav Argenberg",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_S-400,_Russia.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Moscow_2012_Victory_Day_Parade_Rehearsal,_S-400,_Russia.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "f-35a-flight-cropped-e52d": {
    "w": 560,
    "h": 402,
-   "kw": 251,
-   "kh": 180,
    "dosya": "F-35A flight (cropped).jpg",
    "yazar": "U.S. Air Force photo by Master Sgt. Donald R. Allen",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:F-35A_flight_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "donald-trump-and-xi-jinping-meets--deff": {
    "w": 560,
    "h": 393,
-   "kw": 257,
-   "kh": 180,
    "dosya": "Donald Trump and Xi Jinping meets at 2018 G20 Summit.jpg",
    "yazar": "Dan Scavino",
    "lisans": "Kamu malı",
    "lisans_url": "",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Xi_Jinping_meets_at_2018_G20_Summit.jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Donald_Trump_and_Xi_Jinping_meets_at_2018_G20_Summit.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "15-12-2026-reuniao-trilateral-com--8f92": {
    "w": 560,
    "h": 451,
-   "kw": 224,
-   "kh": 180,
    "dosya": "15.12.2026 - Reunião trilateral com a Presidenta dos Estados Unidos Mexicanos e o Primeiro-Ministro do Canadá (01).jpg",
    "yazar": "Lula Oficial",
    "lisans": "CC BY-SA 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reuni%C3%A3o_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canad%C3%A1_(01).jpg"
+   "kaynak": "https://commons.wikimedia.org/wiki/File:15.12.2026_-_Reuni%C3%A3o_trilateral_com_a_Presidenta_dos_Estados_Unidos_Mexicanos_e_o_Primeiro-Ministro_do_Canad%C3%A1_(01).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "kremlin-ru-89829-sergey-lavrov-1617": {
    "w": 481,
-   "h": 620,
-   "kw": 150,
-   "kh": 193,
+   "h": 601,
    "dosya": "Sergey Lavrov (Kremlin.ru).jpg",
    "yazar": "Kremlin.ru",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "http://en.kremlin.ru/events/president/news/81192/photos/89829"
+   "kaynak": "http://en.kremlin.ru/events/president/news/81192/photos/89829",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "kremlin-ru-90591-doral-salonunda-e-3889": {
    "w": 560,
    "h": 346,
-   "kw": 292,
-   "kh": 180,
-   "dosya": "Doral salonunda ekrandaki Putin, 14 Aralık 2026 (Kremlin.ru).jpg",
+   "dosya": "Putin G20 zirvesine video bağlantısıyla katılıyor, 14 Aralık 2026 (Kremlin.ru).jpg",
    "yazar": "Kremlin.ru",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "http://en.kremlin.ru/events/president/news/81528/photos/90591"
+   "kaynak": "http://en.kremlin.ru/events/president/news/81528/photos/90591",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "president-az-75118-g20-liderleri-m-888b": {
    "w": 560,
    "h": 373,
-   "kw": 270,
-   "kh": 180,
    "dosya": "G20 liderleri Mar-a-Lago yemeğinde, 14 Aralık 2026 (President.az).jpg",
    "yazar": "President.az",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://president.az/en/articles/view/75118"
+   "kaynak": "https://president.az/en/articles/view/75118",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   },
   "president-az-75136-trump-rotas-imz-8de6": {
    "w": 560,
    "h": 383,
-   "kw": 263,
-   "kh": 180,
    "dosya": "Trump Rotası imza töreni, Doral, 15 Aralık 2026 (President.az).jpg",
    "yazar": "President.az",
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
-   "kaynak": "https://president.az/en/articles/view/75136"
+   "kaynak": "https://president.az/en/articles/view/75136",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "a-v-petrosian-and-s-n-mergelyan-wi-881e": {
+   "w": 371,
+   "h": 464,
+   "dosya": "A.V. Petrosian and S.N. Mergelyan with Academician Glushkov at the Computing Center of the Armenian Academy of Sciences.jpg",
+   "yazar": "MSU80s",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:A.V._Petrosian_and_S.N._Mergelyan_with_Academician_Glushkov_at_the_Computing_Center_of_the_Armenian_Academy_of_Sciences.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "norbert-wiener-e181": {
+   "w": 468,
+   "h": 586,
+   "dosya": "Norbert Wiener.webp",
+   "yazar": "M.I.T. archives",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Norbert_Wiener.webp",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "g-bab8": {
+   "w": 424,
+   "h": 530,
+   "dosya": "Лебедев С.А. - фреска.jpg",
+   "yazar": "Петушков Игорь. Original uploader was Piv-pro at ru.wikipedia",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D0%B1%D0%B5%D0%B4%D0%B5%D0%B2_%D0%A1.%D0%90._-_%D1%84%D1%80%D0%B5%D1%81%D0%BA%D0%B0.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "max-weber-lecture-martin-weitzman--0608": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Max Weber Lecture Martin Weitzman on 21 October 2015 - Badia Fiesolana (9) (22354910356).jpg",
+   "yazar": "European University Institute from Italy",
+   "lisans": "CC BY-SA 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Max_Weber_Lecture_Martin_Weitzman_on_21_October_2015_-_Badia_Fiesolana_(9)_(22354910356).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "rian-archive-699417-magnitogorsk-m-5c53": {
+   "w": 560,
+   "h": 700,
+   "dosya": "RIAN archive 699417 Magnitogorsk Metallurgical Combine.jpg",
+   "yazar": "Shagin / Иван Шагин",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:RIAN_archive_699417_Magnitogorsk_Metallurgical_Combine.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "besm-6-london-science-museum-8115": {
+   "w": 512,
+   "h": 640,
+   "dosya": "BESM-6 (London Science Museum).jpg",
+   "yazar": "Victor R. Ruiz",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:BESM-6_(London_Science_Museum).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "mississauga-on-walmart-supercentre-948a": {
+   "w": 512,
+   "h": 641,
+   "dosya": "Mississauga ON Walmart-Supercentre 2025-07-24.jpg",
+   "yazar": "Milan Suvajac",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Mississauga_ON_Walmart-Supercentre_2025-07-24.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "yakov-guminer-arithmetic-of-a-coun-d7fe": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Yakov Guminer - Arithmetic of a counter-plan poster (1931).jpg",
+   "yazar": "Yakov Guminer",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Yakov_Guminer_-_Arithmetic_of_a_counter-plan_poster_(1931).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "bedstuybrownstone1-3468": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Bedstuybrownstone1.jpg",
+   "yazar": "Newyork10r at English Wikipedia",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Bedstuybrownstone1.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "sulukule1-c2db": {
+   "w": 514,
+   "h": 643,
+   "dosya": "Sulukule1.jpg",
+   "yazar": "Bertramz",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Sulukule1.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "gecekondu-c8cd": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Gecekondu.JPG",
+   "yazar": "No machine-readable author provided. Bertilvidet~commonswiki assumed (based on copyright claims).",
+   "lisans": "CC BY 2.5",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.5",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Gecekondu.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "ankara-batikent-yenimahalle-in-201-8045": {
+   "w": 511,
+   "h": 639,
+   "dosya": "Ankara Batıkent Yenimahalle in 2011 21.jpg",
+   "yazar": "Dosseman",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ankara_Bat%C4%B1kent_Yenimahalle_in_2011_21.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "eastofhassallgrovedrone1-524f": {
+   "w": 560,
+   "h": 700,
+   "dosya": "EastofHassallGroveDrone1.jpg",
+   "yazar": "Dimitrijemat",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:EastofHassallGroveDrone1.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "any-offers-2248594349-552c": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Any offers ? (2248594349).jpg",
+   "yazar": "Tim Green from Bradford",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Any_offers_%3F_(2248594349).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "mietendeckel-demonstration-berlin--db09": {
+   "w": 512,
+   "h": 641,
+   "dosya": "Mietendeckel demonstration Berlin 2021-04-15 51.jpg",
+   "yazar": "Leonhard Lenz",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Mietendeckel_demonstration_Berlin_2021-04-15_51.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "740-736-730-724-leavenworth-st-low-aa8d": {
+   "w": 560,
+   "h": 700,
+   "dosya": "740, 736, 730 & 724 Leavenworth St., Lower Nob Hill Apartment Hotel District, San Francisco, CA 9-3-2012 4-03-29 PM.JPG",
+   "yazar": "Sanfranman59",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:740,_736,_730_%26_724_Leavenworth_St.,_Lower_Nob_Hill_Apartment_Hotel_District,_San_Francisco,_CA_9-3-2012_4-03-29_PM.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "afad-kilis-kampi-beaf": {
+   "w": 510,
+   "h": 638,
+   "dosya": "AFAD Kilis kampı.jpg",
+   "yazar": "Disaster and Emergency Management Presidency of Turkey",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:AFAD_Kilis_kamp%C4%B1.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "margaret-thatcher-1983-c1ed": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Margaret Thatcher (1983).jpg",
+   "yazar": "Rob Bogaerts",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Margaret_Thatcher_(1983).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "game-boy-and-tetris-f189": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Game Boy and Tetris.jpg",
+   "yazar": "Sammlung der Medien und Wissenschaft",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Game_Boy_and_Tetris.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "atomic-heart-booth-20230205-2df3": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Atomic Heart booth 20230205.jpg",
+   "yazar": "Solomon203",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Atomic_Heart_booth_20230205.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "istanbul-levent-skyline-ae8c": {
+   "w": 432,
+   "h": 540,
+   "dosya": "Istanbul Levent skyline.jpg",
+   "yazar": "ampersandyslexia",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Istanbul_Levent_skyline.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "president-john-f-kennedy-with-spec-9664": {
+   "w": 560,
+   "h": 700,
+   "dosya": "President John F. Kennedy with Special Assistant to the President, Arthur M. Schlesinger, Jr. JFKWHP-ST-322-1-62.jpg",
+   "yazar": "Cecil W. Stoughton",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:President_John_F._Kennedy_with_Special_Assistant_to_the_President,_Arthur_M._Schlesinger,_Jr._JFKWHP-ST-322-1-62.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "blue-plaque-joseph-lucas-64a4": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Blue plaque Joseph Lucas.jpg",
+   "yazar": "Original uploader was Oosoom at en.wikipedia",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Blue_plaque_Joseph_Lucas.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "bag-erfurt-003-00d4": {
+   "w": 560,
+   "h": 700,
+   "dosya": "BAG Erfurt 003.jpg",
+   "yazar": "Belirtilmemiş",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:BAG_Erfurt_003.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "grundy-virginia-walmart-supercente-75a6": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Grundy, Virginia Walmart Supercenter.jpg",
+   "yazar": "Aaron F. Stone",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Grundy,_Virginia_Walmart_Supercenter.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "palacio-de-la-moncloa-madrid-espan-4e82": {
+   "w": 497,
+   "h": 622,
+   "dosya": "Palacio de la Moncloa, Madrid, España edited.jpg",
+   "yazar": "Yeray Díaz Zbida from Melilla, España",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Palacio_de_la_Moncloa,_Madrid,_Espa%C3%B1a_edited.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "tubitakhqinankara-f829": {
+   "w": 560,
+   "h": 700,
+   "dosya": "TübitakHQinAnkara.jpg",
+   "yazar": "Metuboy",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:T%C3%BCbitakHQinAnkara.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "jan-tinbergen-1982-a26d": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Jan Tinbergen 1982.jpg",
+   "yazar": "Anefo / Croes, R.C.",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Jan_Tinbergen_1982.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "ulakbim-5982": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Ulakbim.JPG",
+   "yazar": "Vikiçizer",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ulakbim.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "bati-atasehir-31-07-2016-c6a9": {
+   "w": 460,
+   "h": 576,
+   "dosya": "Batı Atasehir 31-07-2016.jpg",
+   "yazar": "User:MiradaThe original uploader was Mirada at Turkish Wikipedia.",
+   "lisans": "CC BY-SA 2.5",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.5",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Bat%C4%B1_Atasehir_31-07-2016.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "constitutional-court-of-turkey-afd3": {
+   "w": 432,
+   "h": 540,
+   "dosya": "Constitutional Court of Turkey.jpg",
+   "yazar": "Murat Karabulut (VOA)",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Constitutional_Court_of_Turkey.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "turgut-ozal-as-turkish-prime-minis-3c04": {
+   "w": 511,
+   "h": 639,
+   "dosya": "Turgut Özal as Turkish Prime Minister.jpg",
+   "yazar": "European Communities / Christian Lambiotte",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "kars-castle-and-hill-3328-e840": {
+   "w": 510,
+   "h": 638,
+   "dosya": "Kars castle and hill 3328.jpg",
+   "yazar": "Dosseman",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kars_castle_and_hill_3328.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "central-bank-of-the-republic-of-tu-450a": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Central Bank of the Republic of Turkey Tower, Istanbul..jpg",
+   "yazar": "Hello40339",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Central_Bank_of_the_Republic_of_Turkey_Tower,_Istanbul..jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "constructions-in-menekse-adana-201-0ff8": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Constructions in Menekşe, Adana 2016-11-27 01-1.jpg",
+   "yazar": "Zeynel Cebeci",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Constructions_in_Menek%C5%9Fe,_Adana_2016-11-27_01-1.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "alanya-panoramio-1-7167": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Alanya - panoramio (1).jpg",
+   "yazar": "Fr0nt",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Alanya_-_panoramio_(1).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "beykent-simetrik-binalar-2009-aral-584a": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Beykent simetrik binalar ( 2009 aralık ) - panoramio.jpg",
+   "yazar": "buzkozan",
+   "lisans": "CC BY 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Beykent_simetrik_binalar_(_2009_aral%C4%B1k_)_-_panoramio.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "a-regular-street-in-kadikoy-istanb-0ce9": {
+   "w": 560,
+   "h": 700,
+   "dosya": "A regular street in Kadıköy, İstanbul.jpg",
+   "yazar": "Raicem",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:A_regular_street_in_Kad%C4%B1k%C3%B6y,_%C4%B0stanbul.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "haci-ahmet-bey-yali-on-bosphorus-k-90be": {
+   "w": 500,
+   "h": 626,
+   "dosya": "Haci Ahmet Bey Yali on Bosphorus, Kanlica, Turkey.JPG",
+   "yazar": "Moonik",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Haci_Ahmet_Bey_Yali_on_Bosphorus,_Kanlica,_Turkey.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "istanbul-view-from-istanbul-sapphi-6839": {
+   "w": 436,
+   "h": 544,
+   "dosya": "İstanbul view from İstanbul Sapphire observation deck Aug 2014, p12.JPG",
+   "yazar": "VikiPicture",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:%C4%B0stanbul_view_from_%C4%B0stanbul_Sapphire_observation_deck_Aug_2014,_p12.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "henry-farrell-political-scientist-1056": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Henry Farrell (political scientist).jpg",
+   "yazar": "Patrick Nielsen Hayden (pnh)",
+   "lisans": "CC BY-SA 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Henry_Farrell_(political_scientist).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "levent-alpoge-2024-mfo-5e09": {
+   "w": 214,
+   "h": 267,
+   "dosya": "Levent Alpöge 2024 MFO.jpg",
+   "yazar": "Marlene Ruf",
+   "lisans": "CC BY-SA 2.0 de",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Levent_Alp%C3%B6ge_2024_MFO.jpg",
+   "k2w": 214,
+   "k2h": 267,
+   "kw": 156,
+   "kh": 195
+  },
+  "news-cameramen-loc-hec-24719-e94d": {
+   "w": 560,
+   "h": 700,
+   "dosya": "News cameramen LOC hec 24719.jpg",
+   "yazar": "Harris & Ewing, photographer",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:News_cameramen_LOC_hec_24719.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "amazon-aws-us-west-2-morrow-east-a-1cbb": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Amazon AWS us-west-2 morrow east AZ 01.jpg",
+   "yazar": "Tedder",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Amazon_AWS_us-west-2_morrow_east_AZ_01.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "airplane-vortex-edit-1c1b": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Airplane vortex edit.jpg",
+   "yazar": "NASA Langley Research Center (NASA-LaRC), Edited by Fir0002",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Airplane_vortex_edit.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "nvidia-h100-geekerwan-025-3256": {
+   "w": 432,
+   "h": 540,
+   "dosya": "NVIDIA H100 (极客湾Geekerwan) 025.png",
+   "yazar": "极客湾Geekerwan",
+   "lisans": "CC BY 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:NVIDIA_H100_(%E6%9E%81%E5%AE%A2%E6%B9%BEGeekerwan)_025.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "cabinet-asile-d9af": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Cabinet Asile.jpg",
+   "yazar": "Robert.Harker",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Cabinet_Asile.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "yemeksepeti-grevi-voa-turkce-62b6": {
+   "w": 408,
+   "h": 510,
+   "dosya": "Yemeksepeti Grevi VOA Türkçe.png",
+   "yazar": "VOA Türkçe",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Yemeksepeti_Grevi_VOA_T%C3%BCrk%C3%A7e.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "gumrukveticaret-c900": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Gümrükveticaret.jpg",
+   "yazar": "Vikiçizer",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:G%C3%BCmr%C3%BCkveticaret.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "jamieson-greer-in-2025-cropped-9457": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Jamieson Greer in 2025 (cropped).jpg",
+   "yazar": "Österreichisches Außenministerium",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Jamieson_Greer_in_2025_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "petrol-yolu-kis-hali-panoramio-096f": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Petrol yolu kış hali - panoramio.jpg",
+   "yazar": "jaazz",
+   "lisans": "CC BY 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Petrol_yolu_k%C4%B1%C5%9F_hali_-_panoramio.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "fondation-friedrich-ebert-berlin-6-9e7c": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Fondation Friedrich Ebert (Berlin) (6304061198).jpg",
+   "yazar": "Jean-Pierre Dalbéra from Paris, France",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Fondation_Friedrich_Ebert_(Berlin)_(6304061198).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "manifest-bursa-050626-66e7": {
+   "w": 542,
+   "h": 678,
+   "dosya": "Manifest Bursa 050626.jpg",
+   "yazar": "ZethRod",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Manifest_Bursa_050626.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "deniz-goktas-14-10-22-6c5f": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Deniz Göktaş - 14.10.22.jpg",
+   "yazar": "Onur",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Deniz_G%C3%B6kta%C5%9F_-_14.10.22.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "baris-kilic-8b27": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Barış Kılıç.jpg",
+   "yazar": "Serkan Yakın",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Bar%C4%B1%C5%9F_K%C4%B1l%C4%B1%C3%A7.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "twitter-headquarters-in-san-franci-07e7": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Twitter Headquarters in San Francisco-L1001299.jpg",
+   "yazar": "Frank Schulenburg",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Twitter_Headquarters_in_San_Francisco-L1001299.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "turkey-internet-ban-protest-2011-bfbc": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Turkey internet ban protest 2011.jpg",
+   "yazar": "Erdem Civelek from Istanbul, Turkey",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Turkey_internet_ban_protest_2011.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "siege-de-rsf-588f": {
+   "w": 384,
+   "h": 480,
+   "dosya": "Siège de RSF.jpeg",
+   "yazar": "Justice.RSF",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Si%C3%A8ge_de_RSF.jpeg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "mahinur-ozdemir-goktas-2023-croppe-d9dc": {
+   "w": 500,
+   "h": 625,
+   "dosya": "Mahinur Özdemir Göktaş - 2023 (cropped).jpg",
+   "yazar": "Necati Savas / European Union, 2023 / EC - Audiovisual Service",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Mahinur_%C3%96zdemir_G%C3%B6kta%C5%9F_-_2023_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "ahmet-hamdi-akseki-camii-02-8e55": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Ahmet Hamdi Akseki Camii 02.jpg",
+   "yazar": "Konevi",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ahmet_Hamdi_Akseki_Camii_02.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "ministry-of-education-ankara-ab3d": {
+   "w": 432,
+   "h": 540,
+   "dosya": "Ministry of Education Ankara.jpg",
+   "yazar": "Metuboy",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ministry_of_Education_Ankara.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "rtuk-genel-merkezi-1335": {
+   "w": 432,
+   "h": 540,
+   "dosya": "RTÜK genel merkezi.png",
+   "yazar": "Eyyüp Demir",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:RT%C3%9CK_genel_merkezi.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "istanbul-hurriyet-2000-by-raboe-02-a440": {
+   "w": 330,
+   "h": 413,
+   "dosya": "Istanbul -Hürriyet- 2000 by RaBoe 02.jpg",
+   "yazar": "Ra Boe",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Istanbul_-H%C3%BCrriyet-_2000_by_RaBoe_02.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "tele1-eylemiimg-20251025-132541-01-91f2": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Tele1 eylemi–IMG 20251025 132541 01.jpg",
+   "yazar": "Kızıl",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Tele1_eylemi%E2%80%93IMG_20251025_132541_01.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "sermayepiyasasikurulu-2f9f": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Sermayepiyasasıkurulu.jpg",
+   "yazar": "Vikiçizer",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Sermayepiyasas%C4%B1kurulu.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "aliaga-www-alto-org-tr-panoramio-c798": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Aliağa - www.alto.org.tr - panoramio.jpg",
+   "yazar": "aokaratekin",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Alia%C4%9Fa_-_www.alto.org.tr_-_panoramio.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "chp-ankara-2024-local-election-cel-cd19": {
+   "w": 432,
+   "h": 540,
+   "dosya": "CHP Ankara 2024 local election celebration 02.jpg",
+   "yazar": "Yıldız Yazıcıoğlu",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:CHP_Ankara_2024_local_election_celebration_02.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "steven-levitsky-august-2025-5625": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Steven Levitsky, August 2025.jpg",
+   "yazar": "Lula Oficial",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Steven_Levitsky,_August_2025.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "president-ahmed-ben-bella-mono-cro-171f": {
+   "w": 500,
+   "h": 625,
+   "dosya": "Président Ahmed Ben Bella (mono) (cropped).jpg",
+   "yazar": "File:Président Ahmed Ben Bella.jpg: République Algérienne derivative work: Pbrks",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Pr%C3%A9sident_Ahmed_Ben_Bella_(mono)_(cropped).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "victor-cha-44022643002-5fb6": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Victor Cha (44022643002).jpg",
+   "yazar": "Heinrich-Böll-Stiftung from Berlin, Deutschland",
+   "lisans": "CC BY-SA 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Victor_Cha_(44022643002).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "14-12-2026-fotografia-de-familia-d-09a6": {
+   "w": 509,
+   "h": 637,
+   "dosya": "14.12.2026 - Fotografia de família dos Líderes do G-20 (55707216097).jpg",
+   "yazar": "Lula Oficial",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:14.12.2026_-_Fotografia_de_fam%C3%ADlia_dos_L%C3%ADderes_do_G-20_(55707216097).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "to-lam-tuyen-the-3bc2": {
+   "w": 502,
+   "h": 627,
+   "dosya": "Tô Lâm tuyên thệ.jpg",
+   "yazar": "Truyền hình Hưng Yên - HYTV",
+   "lisans": "CC BY 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:T%C3%B4_L%C3%A2m_tuy%C3%AAn_th%E1%BB%87.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "kementerian-pertahanan-ri-410b": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Kementerian Pertahanan RI.jpg",
+   "yazar": "Denny eR Ge",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kementerian_Pertahanan_RI.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "ho-chi-minh-city-dji-0124-hdr-c842": {
+   "w": 507,
+   "h": 634,
+   "dosya": "Ho Chi Minh City - DJI 0124-HDR.jpg",
+   "yazar": "Lê Minh Phát",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_City_-_DJI_0124-HDR.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "a20250212mr-1052-54327769730-0b34": {
+   "w": 512,
+   "h": 640,
+   "dosya": "A20250212MR-1052 - 54327769730.jpg",
+   "yazar": "The White House",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:A20250212MR-1052_-_54327769730.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "ministry-of-foreign-affairs-of-the-44bc": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Ministry of Foreign Affairs of the People's Republic of China headquarters.jpg",
+   "yazar": "EditQ",
+   "lisans": "CC0",
+   "lisans_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ministry_of_Foreign_Affairs_of_the_People%27s_Republic_of_China_headquarters.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "truman-building-390c": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Truman building.jpg",
+   "yazar": "Ctac",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Truman_building.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "taipei-skyline-2022-06-29-4311": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Taipei Skyline 2022.06.29.jpg",
+   "yazar": "毛貓大少爺",
+   "lisans": "CC BY-SA 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "cma-cgm-benjamin-franklin-44d6": {
+   "w": 513,
+   "h": 641,
+   "dosya": "CMA CGM Benjamin Franklin.jpeg",
+   "yazar": "Eric Garcetti",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:CMA_CGM_Benjamin_Franklin.jpeg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "japan-u-s-summit-meeting-000184120-eccc": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Japan-U.S. Summit Meeting 000184120.jpg",
+   "yazar": "Government of Japan",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Japan-U.S._Summit_Meeting_000184120.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "trump-tower-55283844524-1b01": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Trump Tower (55283844524).jpg",
+   "yazar": "ajay_suresh",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Trump_Tower_(55283844524).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "afl-cio-headquarters-53844536891-63d0": {
+   "w": 432,
+   "h": 540,
+   "dosya": "AFL-CIO Headquarters (53844536891).jpg",
+   "yazar": "ajay_suresh",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:AFL-CIO_Headquarters_(53844536891).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "tc-trk-pek-20190702141621-7b74": {
+   "w": 512,
+   "h": 640,
+   "dosya": "TC-TRK@PEK (20190702141621).jpg",
+   "yazar": "N509FZ",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:TC-TRK@PEK_(20190702141621).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "2022-05-12-berlaymont-building-883-5fa9": {
+   "w": 512,
+   "h": 640,
+   "dosya": "2022-05-12-Berlaymont building-8831.jpg",
+   "yazar": "Superbass",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:2022-05-12-Berlaymont_building-8831.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "agarak-armenia-e68f": {
+   "w": 512,
+   "h": 640,
+   "dosya": "Agarak Armenia.jpg",
+   "yazar": "Triin Olvet",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Agarak_Armenia.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "armenia-turkey-border-ec52": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Armenia-Turkey border.jpg",
+   "yazar": "Valen1988",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Armenia-Turkey_border.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "engin-altan-duzyatan-in-2023-cfb8": {
+   "w": 422,
+   "h": 527,
+   "dosya": "Engin Altan Düzyatan in 2023.jpg",
+   "yazar": "Food and Agriculture Organization of the United Nations",
+   "lisans": "CC BY 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Engin_Altan_D%C3%BCzyatan_in_2023.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "paddy-breathnach-2016-8266": {
+   "w": 442,
+   "h": 553,
+   "dosya": "Paddy Breathnach 2016.jpg",
+   "yazar": "Dublin Film Festival",
+   "lisans": "CC BY 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Paddy_Breathnach_2016.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "baykarcezeri-teknofest2019-5-5121": {
+   "w": 508,
+   "h": 636,
+   "dosya": "BaykarCezeri Teknofest2019 (5).jpg",
+   "yazar": "CeeGee",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:BaykarCezeri_Teknofest2019_(5).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "1122-was-the-white-house-01be": {
+   "w": 512,
+   "h": 640,
+   "dosya": "1122-WAS-The White House.JPG",
+   "yazar": "Ingfbruno",
+   "lisans": "CC BY-SA 3.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:1122-WAS-The_White_House.JPG",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "millet-kutuphanesi-bbc6": {
+   "w": 420,
+   "h": 526,
+   "dosya": "Millet Kütüphanesi.jpg",
+   "yazar": "Dominator1071",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Millet_K%C3%BCt%C3%BCphanesi.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "president-az-75136-masanin-tamami-16": {
+   "w": 560,
+   "h": 383,
+   "dosya": "Trump Rotası imza töreninde masanın tamamı, Doral, 15 Aralık 2026 (President.az).jpg",
+   "yazar": "President.az",
+   "lisans": "CC BY 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/4.0",
+   "kaynak": "https://president.az/en/articles/view/75136",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
   }
  }
 }
