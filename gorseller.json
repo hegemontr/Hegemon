@@ -1013,10 +1013,10 @@
    "video": "rYyIRmaFhRA"
   },
   "dune-mesih": {
-   "g": "rub-al-khali-002-1058",
-   "alt": "Rubülhali çölünde kumullar",
+   "alt": "Video kapağı: Kurgu değil.",
    "w": 1280,
-   "h": 720
+   "h": 720,
+   "video": "hLVLVzyo_bI"
   },
   "g20-miami": {
    "g": "president-az-75118-g20-liderleri-m-888b",
@@ -2796,17 +2796,6 @@
    "lisans": "Kamu malı",
    "lisans_url": "",
    "kaynak": "https://commons.wikimedia.org/wiki/File:Adnan_Menderes_VI._Yasama_D%C3%B6nemi.jpg"
-  },
-  "rub-al-khali-002-1058": {
-   "w": 560,
-   "h": 313,
-   "kw": 322,
-   "kh": 180,
-   "dosya": "Rub al Khali 002.JPG",
-   "yazar": "Nepenthes",
-   "lisans": "CC BY-SA 3.0",
-   "lisans_url": "https://creativecommons.org/licenses/by-sa/3.0",
-   "kaynak": "https://commons.wikimedia.org/wiki/File:Rub_al_Khali_002.JPG"
   },
   "karagoz-kanlikavak-a4cd": {
    "w": 493,
