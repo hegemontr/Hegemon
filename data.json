@@ -29,6 +29,379 @@
  ],
  "bolumler": [
   {
+   "id": "made-in-europe",
+   "no": 8,
+   "baslik": "Avrupa'nın Fabrikası Neden Avrupalı Değil?",
+   "tarih": "2026-12-24",
+   "sure": "24:12",
+   "youtube": "35eG5_joorQ",
+   "ozet": "Kocaeli'de hattan bir minibüs iniyor: arkasında Volkswagen amblemi var, Ford'la ortak tasarlandı, Türkiye'de monte edildi, yolu Avrupa'ya. Avrupa Parlamentosu'nun Aralık 2026'da kabul ettiği metne göre bu minibüsün elektrikli kardeşi, kamu desteği söz konusu olduğunda kural olarak Avrupa malı sayılmayacak. Bölüm Made in Europe yasasından içeri girip altındaki düzene bakıyor: tam zamanında üretimle kurulan küreselleşme, kopan zincir, Draghi raporu ve Avrupa'nın kalesi, Immanuel Wallerstein'ın yarı-çevresi, 24 Ocak'tan Gümrük Birliği'ne Türkiye'nin yeri. Sonda tez en güçlü itirazla sınanıyor: suç yapıda mı, Ankara'da mı? Yasa henüz yürürlükte değil; bilgiler 24.12.2026 itibarıyladır.",
+   "kesit": {
+    "yuzey": "Avrupa korumacı oldu, Çin'den korkuyor, Türkiye arada kaldı.",
+    "kurum": "Sanayi Hızlandırıcı Yasası ve Gümrük Birliği: kuralı Brüksel yazıyor; Türkiye otuz yıldır aynı gümrük duvarını paylaşıyor, ama kararda oyu yok.",
+    "altyapi": "Dünya ekonomisindeki iş bölümü: merkez tasarlar ve kuralı koyar, yarı-çevre monte eder. Türkiye'nin kırk yıllık kozu ucuz emek.",
+    "cevap": "Küreselleşmenin kuralı \"en ucuz yerde üret\"ten \"güvendiğin yerde üret\"e dönüyor. Made in Europe bu dönüşte Türkiye'nin yerini yazıya geçiriyor: gümrük duvarının içinde, karar masasının dışında.",
+    "soru": "Kale duvarları yükselirken Türkiye'nin içeri girme ihtimalinin ne kadarı yapının, ne kadarı siyasetin elinde?"
+   },
+   "itiraz": {
+    "baslik": "En güçlü itiraz: Suç yapıda değil, Ankara'da",
+    "metin": "Ana akımın itirazı dört bulguya dayanıyor. Karşılıklılık: yasa, ortak ülkeye Avrupa malı muamelesini o ülkenin Avrupa mallarına eşit muamele etmesine bağlıyor; Türkiye'nin ihale kanunu ise yerli mala yüzde 15'e kadar fiyat avantajı tanıyor. Siyaset: Chatham House'a göre Gümrük Birliği'nin güncellenmesi 2016'dan sonraki baskı dönemi yüzünden dondu. Rekabet: Fransa, İtalya ve Almanya, Parlamento'nun Avrupalı saydığı Japon ve Kore parçalarına bile karşı çıktı; kale yalnızca Türkiye'ye karşı değil. İktisat: Dünya Bankası'na göre Gümrük Birliği Türkiye'nin verimliliğine doğrudan katkı yaptı. Bu tezi en çok zayıflatacak bulgu, Türkiye kamu ihalelerini Avrupa'ya açtığında ve hukuk devleti sorunlarını çözdüğünde otomobil kapısının kendiliğinden açılması olurdu. Veri iki tarafı da destekliyor; bölüm bu yüzden iddiasını daraltıyor: dışarıda kalmayı tek başına yapı açıklamıyor, Ankara'nın siyaseti de katkıda bulundu. Ama Ankara'nın payı yalnızca hukuk değil; kırk yıldır ucuz emeği ve gümrük kapısını pazarlık kozu yapan bir büyüme modeli."
+   },
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Hattan inen minibüs"
+    },
+    {
+     "t": "1:21",
+     "baslik": "Kuralı kim yazıyor?"
+    },
+    {
+     "t": "3:28",
+     "baslik": "Tam zamanında"
+    },
+    {
+     "t": "7:06",
+     "baslik": "Kömürden kaleye"
+    },
+    {
+     "t": "10:42",
+     "baslik": "Merkez, çevre ve arası"
+    },
+    {
+     "t": "13:09",
+     "baslik": "Duvarın içinde, masanın dışında"
+    },
+    {
+     "t": "17:31",
+     "baslik": "Suç Ankara'da mı?"
+    },
+    {
+     "t": "21:00",
+     "baslik": "Ne yapılabilir?"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "0:10",
+     "metin": "Minibüs: Volkswagen amblemi, Ford'la ortak tasarım, Türkiye'de montaj."
+    },
+    {
+     "t": "0:25",
+     "metin": "2025'te Türkiye'den Avrupa Birliği'ne yaklaşık 800 bin yeni araç gitti."
+    },
+    {
+     "t": "0:52",
+     "metin": "Tez: \"en ucuz yerde üret\"ten \"güvendiğin yerde üret\"e."
+    },
+    {
+     "t": "1:28",
+     "metin": "Yasanın üç aracı: devletin parası, otomobil, yabancı sermaye."
+    },
+    {
+     "t": "2:19",
+     "metin": "\"Avrupa\" nerede bitiyor? Birleşik Krallık içeride, Türkiye dışarıda."
+    },
+    {
+     "t": "3:39",
+     "metin": "Kavram: tam zamanında üretim."
+    },
+    {
+     "t": "4:23",
+     "metin": "Çin'in dünya imalatındaki payı yüzde 9'un altından yaklaşık yüzde 27'ye."
+    },
+    {
+     "t": "5:00",
+     "metin": "Zincir kopuyor: salgın, Süveyş, Ukrayna."
+    },
+    {
+     "t": "5:31",
+     "metin": "Yeni kelime: her ihtimale karşı."
+    },
+    {
+     "t": "7:01",
+     "metin": "Paris, 18 Nisan 1951: Avrupa Birliği'nin doğum belgesi bir sanayi politikası."
+    },
+    {
+     "t": "8:13",
+     "metin": "Gerçek kayıt: Mario Draghi, \"varlığımızı koruyamamaktan gerçekten korkmalıyız.\""
+    },
+    {
+     "t": "8:48",
+     "metin": "Volkswagen: Almanya'da 35 bin, dünya genelinde yaklaşık 50 bin kişilik kesinti."
+    },
+    {
+     "t": "9:13",
+     "metin": "Bir kale. Ama kimin kalesi?"
+    },
+    {
+     "t": "10:52",
+     "metin": "Gerçek kayıt: Immanuel Wallerstein."
+    },
+    {
+     "t": "11:07",
+     "metin": "Kavram: yarı-çevre. Kuralı yazan değil, kurala uyan ülkeler."
+    },
+    {
+     "t": "13:21",
+     "metin": "24 Ocak 1980 ve 12 Eylül: ucuz emek bir kaza değil, bir politika."
+    },
+    {
+     "t": "13:56",
+     "metin": "Gümrük Birliği: oy değil, yalnızca danışma hakkı."
+    },
+    {
+     "t": "14:59",
+     "metin": "Elektrikli payı: Avrupa'dan gelenlerde yüzde 17, Türkiye'den gidenlerde yüzde 1."
+    },
+    {
+     "t": "16:11",
+     "metin": "Ankara'nın talebi tek: bizi kalenin içine geri alın."
+    },
+    {
+     "t": "17:00",
+     "metin": "Yerli sermaye ve \"komprador\" yol."
+    },
+    {
+     "t": "19:31",
+     "metin": "Bu tezi en çok zayıflatacak bulgu."
+    },
+    {
+     "t": "20:40",
+     "metin": "BYD Manisa: inşaat hiç başlamadı, proje askıya alındı."
+    },
+    {
+     "t": "21:06",
+     "metin": "Gerçek kayıt: Stéphane Séjourné, \"ulusal tercih\"."
+    },
+    {
+     "t": "22:15",
+     "metin": "AKP iktidarında 23 grev ertelendi."
+    },
+    {
+     "t": "23:32",
+     "metin": "Açık kalan soru."
+    }
+   ],
+   "muzik": "Kevin MacLeod ve Scott Buckley, CC BY 4.0",
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "temel",
+      "baslik": "Temel kaynaklar",
+      "not": "Videodaki olgular en az iki kaynaktan ya da birincil belgeden kontrol edildi. Hesabı bize ait olan oranlar ayrıca belirtildi.",
+      "gruplar": [
+       {
+        "baslik": "Ana metinler",
+        "ogeler": [
+         "Immanuel Wallerstein, <i>World-Systems Analysis: An Introduction</i> (Duke University Press, 2004)",
+         "Immanuel Wallerstein, <i>The Modern World-System I</i> (Academic Press, 1974)",
+         "Immanuel Wallerstein, \"Cores and Peripheries in the 21st Century\", konuşma, Penn Wolf Humanities Center, 10.10.2012 · <a href=\"https://www.youtube.com/watch?v=6Q-SGe087HQ\">youtube.com/watch?v=6Q-SGe087HQ</a>. Wallerstein burada merkez ve çevrenin ülke adı değil, üretimler arası bir ilişki olduğunu anlatır.",
+         "Mario Draghi, <i>The future of European competitiveness</i> (Avrupa Komisyonu, 09.09.2024)"
+        ]
+       },
+       {
+        "baslik": "Birincil belgeler",
+        "ogeler": [
+         "Avrupa Komisyonu, Sanayi Hızlandırıcı Yasası önerisi, COM(2026) 100, 04.03.2026 · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100\">eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100</a>",
+         "Avrupa Parlamentosu, A10-0349/2026 sayılı rapor, Ek III; Genel Kurul 17.12.2026 · <a href=\"https://www.europarl.europa.eu/doceo/document/A-10-2026-0349_EN.html\">www.europarl.europa.eu/doceo/document/A-10-2026-0349_EN.html</a>",
+         "Avrupa Parlamentosu Araştırma Servisi, BRI(2026)789300",
+         "Uygulama Tüzüğü (AB) 2024/2754, Çin'den gelen elektrikli otomobillere telafi edici vergi · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2754\">eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2754</a>",
+         "AT–Türkiye Ortaklık Konseyi, 1/95 sayılı Karar, 22.12.1995 (videoda md. 13 ve md. 55) · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:21996D0213(01)\">eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:21996D0213(01)</a>",
+         "Avrupa Komisyonu, Türkiye 2026 Raporu, SWD(2026) 696, 04.11.2026 · <a href=\"https://www.parlament.gv.at/gegenstand/XXVIII/EU/101658\">www.parlament.gv.at/gegenstand/XXVIII/EU/101658</a>",
+         "4734 sayılı Kamu İhale Kanunu, md. 63 · <a href=\"https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4734&MevzuatTur=1&MevzuatTertip=5\">www.mevzuat.gov.tr/mevzuat?MevzuatNo=4734&MevzuatTur=1&MevzuatTertip=5</a>",
+         "7590 sayılı Kanun, md. 13 (4734'e Ek Madde 13, kamu alımlarında mütekabiliyet), Resmî Gazete 31.07.2026, sayı 33326 · <a href=\"https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm\">www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm</a>",
+         "24 Ocak kararları, Resmî Gazete 25.01.1980, sayı 16880 Mükerrer · <a href=\"https://www.resmigazete.gov.tr/arsiv/16880_1.pdf\">www.resmigazete.gov.tr/arsiv/16880_1.pdf</a>",
+         "Millî Güvenlik Konseyi bildiri ve kararları, Resmî Gazete 12, 14 ve 15.09.1980, sayı 17103 Mükerrer, 17105, 17106 · <a href=\"https://www.resmigazete.gov.tr/arsiv/17103_1.pdf\">www.resmigazete.gov.tr/arsiv/17103_1.pdf</a>",
+         "Cumhurbaşkanı Kararı 8724, Resmî Gazete 05.07.2024, sayı 32593 · <a href=\"https://www.resmigazete.gov.tr/eskiler/2024/07/20240705-5.pdf\">www.resmigazete.gov.tr/eskiler/2024/07/20240705-5.pdf</a>",
+         "Grev ertelemeleri: Karar 9231 (14.12.2024), 10150 (31.07.2025), 10391 (13.09.2025) · <a href=\"https://www.resmigazete.gov.tr/eskiler/2024/12/20241214-1.pdf\">www.resmigazete.gov.tr/eskiler/2024/12/20241214-1.pdf</a>",
+         "Avrupa Birliği'nin İşleyişi Hakkında Antlaşma (ABİHA), md. 107(1) · <a href=\"https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E107\">eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:12008E107</a>",
+         "AB Konseyi, Genişleme ve İstikrar ve Ortaklık Süreci sonuçları, 10555/18, 26.06.2018",
+         "Avrupa Parlamentosu, 22.11.2016 tarihli oturum tutanağı, PV-8-2016-11-22, madde 11 (Federica Mogherini'nin konuşması)",
+         "T.C. Ticaret Bakanlığı, 16–17 Temmuz 2026 Brüksel temaslarına ilişkin basın bildirisi, 18.07.2026",
+         "Volkswagen AG basın bülteni, 20.12.2024 · ETUC açıklaması, 04.03.2026"
+        ]
+       },
+       {
+        "baslik": "Akademik çalışmalar",
+        "ogeler": [
+         "Giovanni Arrighi ve Jessica Drangel, \"The Stratification of the World-Economy: An Exploration of the Semiperipheral Zone\", <i>Review (Fernand Braudel Center)</i> 10(1), 1986",
+         "Arghiri Emmanuel, <i>Unequal Exchange: A Study of the Imperialism of Trade</i> (Monthly Review Press, 1972)",
+         "Nicos Poulantzas, <i>Classes in Contemporary Capitalism</i> (NLB, 1975)",
+         "Şevket Pamuk, <i>The Ottoman Empire and European Capitalism, 1820–1913</i> (Cambridge University Press, 1987)",
+         "Huri İslamoğlu-İnan (der.), <i>The Ottoman Empire and the World-Economy</i> (Cambridge University Press, 1987)",
+         "Korkut Boratav, <i>Türkiye İktisat Tarihi</i> (İmge Kitabevi)",
+         "Taiichi Ohno, <i>Toyota Production System: Beyond Large-Scale Production</i> (Productivity Press, 1988)",
+         "Anu Bradford, <i>The Brussels Effect: How the European Union Rules the World</i> (Oxford University Press, 2020)",
+         "David Autor, David Dorn ve Gordon Hanson, \"The China Shock: Learning from Labor-Market Adjustment to Large Changes in Trade\", <i>Annual Review of Economics</i> 8, 2016 · <a href=\"https://doi.org/10.1146/annurev-economics-080315-015041\">doi.org/10.1146/annurev-economics-080315-015041</a>",
+         "Raphael Auer, Kathrin Degen ve Andreas Fischer, \"Low-wage import competition, inflationary pressure, and industry dynamics in Europe\", <i>European Economic Review</i>, 2013 · <a href=\"https://doi.org/10.1016/j.euroecorev.2012.11.007\">doi.org/10.1016/j.euroecorev.2012.11.007</a>",
+         "Mary Amiti ve diğerleri, \"How did China's WTO entry affect U.S. prices?\", <i>Journal of International Economics</i>, 2020 · <a href=\"https://doi.org/10.1016/j.jinteco.2020.103339\">doi.org/10.1016/j.jinteco.2020.103339</a>",
+         "Peter Evans, <i>Dependent Development: The Alliance of Multinational, State, and Local Capital in Brazil</i> (Princeton University Press, 1979)",
+         "Wolfgang Dauth, Sebastian Findeisen ve Jens Suedekum, \"The Rise of the East and the Far East: German Labor Markets and Trade Integration\", <i>Journal of the European Economic Association</i> 12(6), 2014 · <a href=\"https://doi.org/10.1111/jeea.12092\">doi.org/10.1111/jeea.12092</a>"
+        ]
+       },
+       {
+        "baslik": "Karşı tez ve Gümrük Birliği",
+        "ogeler": [
+         "Dünya Bankası, <i>Evaluation of the EU–Turkey Customs Union</i>, rapor no 85830-TR, 28.03.2014 · <a href=\"https://openknowledge.worldbank.org/entities/publication/12cbc83e-d185-5b12-891a-8870e88f36cb/full\">openknowledge.worldbank.org</a>",
+         "Erol Taymaz ve Kamil Yılmaz, \"Productivity and Trade Orientation: Turkish Manufacturing Industry Before and After the Customs Union\", MPRA 58843, 2007 · <a href=\"https://ideas.repec.org/p/pra/mprapa/58843.html\">ideas.repec.org/p/pra/mprapa/58843.html</a>",
+         "Fadi Hakura, <i>EU–Turkey Customs Union: Prospects for Modernization and Lessons for Brexit</i> (Chatham House, 12.12.2018) · <a href=\"https://www.chathamhouse.org/2018/12/eu-turkey-customs-union\">www.chathamhouse.org/2018/12/eu-turkey-customs-union</a>",
+         "Ignacio García Bercero, Antoine Mathieu Collin, Ben McWilliams ve Simone Tagliapietra, \"The flaws in the European Union's proposed Industrial Accelerator Act and how to fix them\", Bruegel Policy Brief 10/2026, 21.05.2026 · <a href=\"https://www.bruegel.org/policy-brief/flaws-european-unions-proposed-industrial-accelerator-act-and-how-fix-them\">www.bruegel.org/policy-brief/flaws-european-unions-proposed-industrial-accelerator-act-and-how-fix-them</a>",
+         "Sinan Ülgen, \"Trade as Turkey's EU Anchor\" (Carnegie Europe, 13.12.2017) · <a href=\"https://carnegieendowment.org/research/2017/12/trade-as-turkeys-eu-anchor?lang=en\">carnegieendowment.org/research/2017/12/trade-as-turkeys-eu-anchor</a>"
+        ]
+       },
+       {
+        "baslik": "Veri",
+        "ogeler": [
+         "ACEA, AB–Türkiye araç ticareti bilgi notu, Temmuz 2026: 797.721 yeni araç; elektrikli payı %17,4 ve %1,3",
+         "Uludağ Otomotiv Endüstrisi İhracatçıları Birliği (OİB), 2025 ihracatı: otomotivde AB payı %72,5",
+         "İktisadi Kalkınma Vakfı (İKV), 2025 bilgi notu: AB'ye ihracat 117 milyar dolar. Toplam ihracattaki yaklaşık %43'lük pay bizim hesabımız (117 / 273,4)",
+         "Dünya Bankası, NV.IND.MANF.CD, imalat katma değeri: Çin'in payı 2004'te %8,5, 2023'te %27,4. Pay bizim hesabımız",
+         "Uluslararası Enerji Ajansı (IEA), <i>Global EV Outlook 2026</i>"
+        ]
+       },
+       {
+        "baslik": "Haber kaynakları",
+        "ogeler": [
+         "Açılıştaki üç başlık: Dünya 17.12.2026 · Yenigün 17.12.2026 · Gazete Oksijen (Uğur Gürses) 18.12.2026",
+         "Yasanın seyri: Agence Europe · eunews 04.03 ve 21.12.2026 · NTV 17.12.2026 · Daily Sabah 18.12.2026 · Hürriyet Daily News 04.12.2026 · Euronews 24.09 ve 16.12.2026 · Forbes Türkiye 15.12.2026",
+         "Türkiye'nin tepkisi: Gazete Oksijen 15–16.12.2026 · Bloomberg HT 16.12.2026 · Euronews 16.12.2026 · NTV 17–18.12.2026 · Daily Sabah 18.12.2026",
+         "Transporter: electrive 18.02.2025 · Electrek 09.10.2023 · Daily Sabah 16.09.2024 · fordotosan.com.tr",
+         "BYD: electrive 11.06 ve 25.11.2026 · Dünya 10–11.06.2026 · Cumhuriyet 02.12.2026 · Fortune 06.07.2024",
+         "Grevler ve Bursa 2015: bianet 13.09.2025 · BirGün 14.09.2025 · Daily Sabah 15.05.2015",
+         "Avrupa çeliği: EUROMETAL 03.09.2026 · GMK Center 05.11.2025",
+         "Volkswagen: Volkswagen Group basın bülteni 03.09.2026 · IG Metall Mitte 07.09.2026",
+         "Almanya–Fransa uzlaşması: Agence Europe 16.10.2026 · Habertürk 19.10.2026",
+         "24 Ocak ve 12 Eylül: Euronews 24.01.2025"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Notlar ve ek bilgi",
+      "not": "Videodaki bazı anlara ilişkin notlar. Son güncelleme 24.12.2026.",
+      "gruplar": [
+       {
+        "baslik": "Güncelleme",
+        "ogeler": [
+         "16:11: Video kaydedildikten sonra, 24.12.2026'da haberlere yansıyan açıklamasında Bakan Mehmet Fatih Kacır yedi maddelik bir otomotiv yol haritası duyurdu: Türkiye'nin kapsama alınması için diplomasi sürecek, ocakta bir Elektrikli Araç Yatırım ve Dönüşüm Programı ilan edilecek; elektrikli araç bileşenlerinin Türkiye'de üretilmesi, yeni ihracat pazarları ve yılda 2 milyon araçlık kapasite hedefleniyor. Anlatımdaki \"talep tek\" cümlesi bu açıklamadan önceye ait. Okuduğumuz haberlerde ücretlerle ya da işçilerle ilgili bir madde yok (CNBC-e, Forbes Türkiye, Ekonomim, 24.12.2026)."
+        ]
+       },
+       {
+        "baslik": "Düzeltme",
+        "ogeler": [
+         "5:10: Süveyş Kanalı'nda karaya oturan gemi anlatımda \"Evergreen\" diye anılıyor. Geminin adı Ever Given; Evergreen, gemiyi işleten şirket."
+        ]
+       },
+       {
+        "baslik": "Ek bilgi",
+        "ogeler": [
+         "18:06: Anlatımda geçen ihale yasası değişikliği 7590 sayılı Kanun'dur (Resmî Gazete 31.07.2026, sayı 33326). Yayın tarihine kadar, bu yetkinin kullanıldığını gösteren bir Cumhurbaşkanı kararı bulamadık.",
+         "0:43: \"Kural olarak\" dedik, çünkü Parlamento metninde bir istisna var: bir üretici, Avrupa'da monte edilen uygun araçlarda belirli bir orana (ihalede %85, destekte %80) ulaşırsa bütün elektrikli araçları 12 ay boyunca uygun sayılabiliyor.",
+         "Volkswagen, sonraki Transporter'ı Ford'la değil kendi platformunda yapmayı planlıyor; bugünkü modelin 2030'ların başına kadar sürmesi bekleniyor (carsales.com.au 31.10.2026 · auto motor und sport 19.08.2026)."
+        ]
+       },
+       {
+        "baslik": "Anlatıma ilişkin notlar",
+        "ogeler": [
+         "0:30: \"Yaklaşık 800 bin\" denen sayı 797.721'dir (ACEA).",
+         "4:32: \"%9'dan az\" ve \"yaklaşık %27\" denen oranlar %8,5 ve %27,4'tür; Dünya Bankası verisinden bizim hesabımız.",
+         "8:28: Draghi raporundaki rakam yılda 750–800 milyar avrodur; ekranda ve altyazıda böyle yazar.",
+         "14:44: İhracattaki yaklaşık %43'lük pay bizim hesabımız (117 / 273,4 milyar dolar).",
+         "Draghi, Wallerstein ve Séjourné'nin sözlerinin çevirisi bize ait.",
+         "Haritalarda parçaların yeri kısmen, 797.721 aracın dağılımı tümüyle temsilîdir."
+        ]
+       },
+       {
+        "baslik": "Düzeltme politikası",
+        "ogeler": [
+         "Yayından sonra fark edilen hatalar video açıklamasında ve sabit yorumda tarihiyle yazılır."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gercek-ses",
+      "baslik": "Gerçek ses kayıtları",
+      "not": "Zaman damgası videodaki yerini gösterir.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "8:13 · Mario Draghi · raporun sunumu, 09.09.2024 · © European Union, 2024 · CC BY 4.0 · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-260626\">https://audiovisual.ec.europa.eu/en/media/video/I-260626</a>",
+         "10:57 · Immanuel Wallerstein · \"Cores and Peripheries in the 21st Century\", 10.10.2012 · Wolf Humanities Center, University of Pennsylvania (kısa alıntı) · <a href=\"https://www.youtube.com/watch?v=6Q-SGe087HQ\">https://www.youtube.com/watch?v=6Q-SGe087HQ</a>",
+         "21:11 · Stéphane Séjourné · yasanın sunumu, 04.03.2026 · © European Union, 2026 · CC BY 4.0 · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-285446\">https://audiovisual.ec.europa.eu/en/media/video/I-285446</a>"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "muzik",
+      "baslik": "Müzik",
+      "not": "CC BY 4.0 · creativecommons.org/licenses/by/4.0. Parçalar kısaltılmış ve sesi ayarlanmıştır.",
+      "gruplar": [
+       {
+        "baslik": "",
+        "ogeler": [
+         "Kevin MacLeod (incompetech.com): Over Under · Clean Soul · String Impromptu Number 1 · Metaphysik",
+         "Scott Buckley (scottbuckley.com.au): In This Moment · Hiraeth"
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görsel atıfları",
+      "not": "Videoda kullanılan görüntü ve fotoğraflar. Aksi yazmadıkça kareler kesilmiş, video kadrajına göre kırpılmış ve renkleri düzeltilmiştir.",
+      "gruplar": [
+       {
+        "baslik": "Avrupa Birliği kurumları",
+        "ogeler": [
+         "AB Görsel-İşitsel Servisi, video · © European Union / European Communities · CC BY 4.0 · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-030391\">I-030391</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-046487\">I-046487</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-049484\">I-049484</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-049707\">I-049707</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-129488\">I-129488</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-169533\">I-169533</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-188486\">I-188486</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-213295\">I-213295</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-226144\">I-226144</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-260626\">I-260626</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-260627\">I-260627</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-268131\">I-268131</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-285446\">I-285446</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-285843\">I-285843</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-299232\">I-299232</a> · <a href=\"https://audiovisual.ec.europa.eu/en/media/video/I-299607\">I-299607</a>",
+         "AB Görsel-İşitsel Servisi, fotoğraf · © European Communities · CC BY 4.0 · <a href=\"https://audiovisual.ec.europa.eu/en/media/photo/P-010487\">P-010487</a> (1963) · <a href=\"https://audiovisual.ec.europa.eu/en/media/photo/P-004913\">P-004913</a> (1981)",
+         "Avrupa Parlamentosu, I-267260, kısa bölümler · © European Union, 2025 – EP · <a href=\"https://multimedia.europarl.europa.eu/en/video/AV_I267260\">multimedia.europarl.europa.eu/en/video/AV_I267260</a>"
+        ]
+       },
+       {
+        "baslik": "Wikimedia Commons",
+        "ogeler": [
+         "Avrupa Parlamentosu genel kurul salonu · © European Union 2023 – Source: EP · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:European_Parliament_hemicycle.jpg\">Wikimedia Commons</a>",
+         "António Costa, Recep Tayyip Erdoğan ve Ursula von der Leyen, NATO Zirvesi, Ankara, 07.07.2026 · Alexandros Michailidis / © European Union, 2026 · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Ant%C3%B3nio_Costa,_Recep_Tayyip_Erdo%C4%9Fan_and_Ursula_von_der_Leyen_-_NATO_Summit_2026_in_Ankara,_T%C3%BCrkiye_(02).jpg\">Wikimedia Commons</a>",
+         "Harkiv, 14.03.2022 · State Emergency Service of Ukraine · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:House_in_Kharkiv_(8_Svobody_Street)_after_Russian_shelling_on_14_March_2022.webm\">Wikimedia Commons</a>",
+         "Süveyş Kanalı'nda Ever Given, 24.03.2021 · Contains modified Copernicus Sentinel data 2021, processed by Pierre Markuse · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Container_Ship_%27Ever_Given%27_stuck_in_the_Suez_Canal,_Egypt_-_March_24th,_2021_cropped.jpg\">Wikimedia Commons</a>",
+         "Immanuel Wallerstein, 2017 · Mohammad Rezvanipour · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Immanuel_Wallerstein_2017-08-13.jpg\">Wikimedia Commons</a>",
+         "Ankara Adliyesi, 24.03.2023 · Gargarapalvin · CC BY 4.0 · <a href=\"https://commons.wikimedia.org/wiki/File:Ankara_Adliyesi,_Ankara_(24.03.2023)_02.jpg\">Wikimedia Commons</a>",
+         "Dünya Bankası binası · ajay_suresh · CC BY 2.0 · <a href=\"https://commons.wikimedia.org/wiki/File:The_World_Bank_Group_(53844804648).jpg\">Wikimedia Commons</a>",
+         "Volkswagen Transporter · Alexander Migl · CC BY-SA 4.0 · değiştirilmedi · <a href=\"https://commons.wikimedia.org/wiki/File:Volkswagen_T7_Transporter_DSC_7384.jpg\">Wikimedia Commons</a>",
+         "Doha Bakanlar Konferansı, 2001 · World Trade Organization · CC BY-SA 2.0 · değiştirilmedi · <a href=\"https://commons.wikimedia.org/wiki/File:Doha_Ministerial_Conference_9-13_November_2001_(9308714762).jpg\">Wikimedia Commons</a>"
+        ]
+       },
+       {
+        "baslik": "Kamu malı",
+        "ogeler": [
+         "U.S. National Archives, 642010 (<a href=\"https://archive.org/details/gov.archives.arc.642010\">archive.org</a>) · Taiichi Ohno portresi, Toyota şirket tarihi (<a href=\"https://commons.wikimedia.org/wiki/File:Ohno-Taiichi-1.jpg\">Wikimedia Commons</a>) · Carol M. Highsmith / Library of Congress, Holyoke, 2019 · Rijksmuseum: Joseph Mulder (RP-P-2019-659), Ludolf Bakhuysen (<a href=\"https://www.rijksmuseum.nl/en/collection/SK-A-1428\">SK-A-1428</a>), <a href=\"https://www.rijksmuseum.nl/en/collection/RP-F-F00998-AP\">RP-F-F00998-AP</a> · NASA Earth Observatory, Joshua Stevens ve Lauren Dauphin, Landsat 8 (USGS): <a href=\"https://science.nasa.gov/earth/earth-observatory/waiting-to-unload-148956\">Waiting to Unload</a>, <a href=\"https://science.nasa.gov/earth/earth-observatory/traffic-jam-on-the-suez-canal-148114\">Traffic Jam on the Suez Canal</a> · Enterprise Cotton Mill, Indy beetle (CC0)"
+        ]
+       },
+       {
+        "baslik": "Kurum kayıtları (kısa alıntı)",
+        "ogeler": [
+         "Ford Otosan (<a href=\"https://www.youtube.com/watch?v=zSSNHlUM0B8\">1</a>, <a href=\"https://www.youtube.com/watch?v=4u5-SSTogmc\">2</a>, <a href=\"https://www.youtube.com/watch?v=qIl0bfvhjLM\">3</a>, <a href=\"https://www.youtube.com/watch?v=kjTuxffYPjA\">4</a>) · Ford Europe (<a href=\"https://www.youtube.com/watch?v=XtFKGoAX_yE\">1</a>) · Toyota Motor Corporation (<a href=\"https://www.youtube.com/watch?v=TUKpxjAftnk\">1</a>) · Port Yarımca (<a href=\"https://www.youtube.com/watch?v=iqmehBwxAA8\">1</a>, <a href=\"https://www.youtube.com/watch?v=0V0FkSgqGrA\">2</a>) · Birleşik Metal-İş (<a href=\"https://www.youtube.com/watch?v=uwed1Q6Z-Kw\">1</a>)"
+        ]
+       },
+       {
+        "baslik": "Harita ve masa sahneleri",
+        "ogeler": [
+         "Çizim ve 3B sahneler Hegemon. Parçaların haritadaki yeri kısmen, 797.721 aracın dağılımı tümüyle temsilîdir. Yükseklik verisi: Terrain Tiles (Mapzen/AWS Open Data), Copernicus/EU-DEM (Avrupa Birliği), SRTM ve GMTED2010 (USGS), ETOPO1 (NOAA), Birleşik Krallık © Environment Agency 2015, Norveç © Kartverket, Avusturya © offene Daten Österreichs. Sınır, nehir, yol ve kentler: Natural Earth"
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Harita, masa sahneleri, belge kartları ve grafikler Hegemon yapımıdır. Bilgiler 24.12.2026 itibarıyladır."
+   }
+  },
+  {
    "id": "g20-miami",
    "no": 7,
    "baslik": "G20 Miami: Kim Kiminle Ne Konuştu?",
@@ -4540,6 +4913,10 @@
     {
      "id": "cyberpunk-teknofeodalizm",
      "t": "19:26"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "10:43"
     }
    ],
    "id": "r145"
@@ -4825,6 +5202,18 @@
     {
      "id": "cyberpunk-teknofeodalizm",
      "t": "19:26"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "10:35"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "10:52"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "11:07"
     }
    ],
    "id": "r162"
@@ -5501,7 +5890,7 @@
    "kat": "isim",
    "baslik": "Recep Tayyip Erdoğan",
    "alt": "Cumhurbaşkanı",
-   "aciklama": "2017'de \"kültürel iktidarımız konusunda sıkıntılarımız var\" dedi; bölümün sorusu bu cümleden çıkıyor. Videoda üç gerçek ses kaydı. G20 bölümünde fotoğrafta Trump'ın yanında; masasında F-35, S-400 ve Made in EU var.",
+   "aciklama": "2017'de \"kültürel iktidarımız konusunda sıkıntılarımız var\" dedi; bölümün sorusu bu cümleden çıkıyor. Videoda üç gerçek ses kaydı. G20 bölümünde fotoğrafta Trump'ın yanında; masasında F-35, S-400 ve Made in EU var. Made in Europe bölümünde: taslağı Gümrük Birliği'ne aykırı buldu.",
    "bolumler": [
     {
      "id": "hegemonya",
@@ -5530,6 +5919,10 @@
     {
      "id": "g20-miami",
      "t": "5:41"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "15:59"
     }
    ],
    "id": "r208"
@@ -7671,6 +8064,10 @@
     {
      "id": "g20-miami",
      "t": "4:07"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "15:53"
     }
    ],
    "etiket": "Olay",
@@ -7717,6 +8114,597 @@
    ],
    "etiket": "Olay",
    "id": "r351"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Mario Draghi",
+   "alt": "Avrupa Merkez Bankası eski başkanı",
+   "aciklama": "Eylül 2024'te Komisyon'a sunduğu rapor, sanayi politikasını Brüksel'de yeniden saygın kıldı. Videoda kendi sesi: \"Soğuk Savaş'tan bu yana ilk kez, varlığımızı koruyamamaktan gerçekten korkmalıyız.\"",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "8:02"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "8:13"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "8:25"
+    }
+   ],
+   "id": "r352"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Stéphane Séjourné",
+   "alt": "Avrupa Komisyonu başkan yardımcısı",
+   "aciklama": "Yasayı 4 Mart 2026'da sundu. Videoda kendi sesi: \"Ortaklarımızın birçoğu kendi ülkesinde ulusal tercih uyguluyor.\"",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "21:02"
+    }
+   ],
+   "id": "r353"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Taiichi Ohno",
+   "alt": "Toyota mühendisi",
+   "aciklama": "Tam zamanında üretimin savaş sonrası Toyota'da kurulmasında adı öne çıkan mühendis. Videoda fotoğrafıyla.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "3:32"
+    }
+   ],
+   "id": "r354"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Süleyman Demirel",
+   "alt": "Başbakan, 1980",
+   "aciklama": "24 Ocak 1980 kararlarını alan hükümetin başbakanı.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "13:21"
+    }
+   ],
+   "id": "r355"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Turgut Özal",
+   "alt": "24 Ocak paketini hazırlayan isim",
+   "aciklama": "Paket ekonomiyi kendi pazarı için değil, dünya için üretmeye yöneltti: ihracata dayalı büyüme, değeri düşürülmüş lira ve ucuz emek.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "13:26"
+    }
+   ],
+   "id": "r356"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Tansu Çiller",
+   "alt": "Başbakan, 1995",
+   "aciklama": "Gümrük Birliği kararını kabul eden hükümetin başbakanı. Düzen Türkiye'ye oy değil, yalnızca danışma hakkı tanıyor.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "14:08"
+    }
+   ],
+   "id": "r357"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The future of European competitiveness",
+   "alt": "Mario Draghi · Avrupa Komisyonu, 09.09.2024",
+   "aciklama": "Teşhis: Avrupa yatırım yapmıyor, yeni teknoloji şirketi çıkaramıyor, enerjiyi rakiplerinden çok daha pahalıya alıyor. Rapora göre Birlik'in her yıl 750–800 milyar avroluk ek yatırıma ihtiyacı var.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "8:16"
+    }
+   ],
+   "id": "r358"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Toyota Production System: Beyond Large-Scale Production",
+   "alt": "Taiichi Ohno · Productivity Press, 1988",
+   "aciklama": "Depo dolusu stok gömülmüş paradır; parça ihtiyaç anında, ihtiyaç kadar gelir. Bölümün ilk kavramı: tam zamanında üretim.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "3:39"
+    }
+   ],
+   "id": "r359"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Classes in Contemporary Capitalism",
+   "alt": "Nicos Poulantzas · NLB, 1975",
+   "aciklama": "Komprador burjuvazi ve iç burjuvazi ayrımı. Videoda \"Marksist literatürün komprador dediği yol\" diye anılıyor.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "17:00"
+    }
+   ],
+   "id": "r360"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "EU–Turkey Customs Union: Prospects for Modernization and Lessons for Brexit",
+   "alt": "Fadi Hakura · Chatham House, 12.12.2018",
+   "aciklama": "Karşı kesitin ikinci bulgusu: Gümrük Birliği'nin güncellenmesi siyaset yüzünden dondu.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "18:15"
+    }
+   ],
+   "link": "https://www.chathamhouse.org/2018/12/eu-turkey-customs-union",
+   "id": "r361"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Evaluation of the EU–Turkey Customs Union",
+   "alt": "Dünya Bankası · rapor no 85830-TR, 28.03.2014",
+   "aciklama": "Rapora göre Gümrük Birliği Türkiye'nin verimliliğine doğrudan katkı yaptı, ihracatının kalitesini yükseltti. Bölümün cevabı: daha iyi üretmek, kuralı yazmak demek değil.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "18:59"
+    }
+   ],
+   "link": "https://openknowledge.worldbank.org/entities/publication/12cbc83e-d185-5b12-891a-8870e88f36cb/full",
+   "id": "r362"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The flaws in the European Union's proposed Industrial Accelerator Act and how to fix them",
+   "alt": "García Bercero, Mathieu Collin, McWilliams, Tagliapietra · Bruegel Policy Brief 10/2026",
+   "aciklama": "Yerlilik şartları girdileri pahalılaştırır, temiz teknolojiye geçişi yavaşlatır; faturayı tüketici ve vergi mükellefi öder.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "19:12"
+    }
+   ],
+   "link": "https://www.bruegel.org/policy-brief/flaws-european-unions-proposed-industrial-accelerator-act-and-how-fix-them",
+   "id": "r363"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Sanayi Hızlandırıcı Yasası önerisi",
+   "alt": "Avrupa Komisyonu · COM(2026) 100, 04.03.2026",
+   "aciklama": "Made in Europe'un resmî adı. Üç araç: kamu parasında Avrupa'da üretilmiş, düşük karbonlu mala öncelik; elektrikli araç desteğine montaj ve parça şartı; büyük yabancı yatırıma ortak girişim, teknoloji paylaşımı ve Avrupalı işçi şartı.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "1:14"
+    }
+   ],
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0100",
+   "etiket": "Belge",
+   "id": "r364"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Avrupa Parlamentosu'nun tutumu",
+   "alt": "A10-0349/2026 · Genel Kurul, 17.12.2026",
+   "aciklama": "318 evet, 185 hayır, 20 çekimser. Otomobilde \"Avrupa\": Birlik, birkaç komşusu ve Birleşik Krallık; Türkiye, bütün üyelik adayları gibi, dışarıda. Metin henüz yasa değil; üye devletler uzlaşamadı.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "2:19"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "2:46"
+    }
+   ],
+   "link": "https://www.europarl.europa.eu/doceo/document/A-10-2026-0349_EN.html",
+   "etiket": "Belge",
+   "id": "r365"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Çin'in dünya imalatındaki payı",
+   "alt": "Dünya Bankası, NV.IND.MANF.CD · hesap bize ait",
+   "aciklama": "2004'te %8,5, 2023'te %27,4. Çin Dünya Ticaret Örgütü'ne 2001'de girdi.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "4:23"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r366"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Süveyş Kanalı'nda Ever Given",
+   "alt": "Mart 2021",
+   "aciklama": "Karaya oturan gemi dünya ticaretinin büyük bir damarını günlerce tıkadı. Videoda gemi \"Evergreen\" diye anılıyor: geminin adı Ever Given, Evergreen ise gemiyi işleten şirket.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "5:08"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r367"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Global EV Outlook 2026",
+   "alt": "Uluslararası Enerji Ajansı (IEA)",
+   "aciklama": "2025'te dünyadaki elektrikli otomobillerin yaklaşık %70'i, batarya hücrelerinin %80'den fazlası Çin'de üretildi.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "5:48"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r368"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Çin'de Üretildi 2025",
+   "alt": "Made in China 2025 · Pekin, 2015",
+   "aciklama": "On stratejik sektörde ucuz montajcı olmaktan çıkıp teknolojinin sahibi olma stratejisi.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "5:51"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r369"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Paris Antlaşması",
+   "alt": "18.04.1951 · Avrupa Kömür ve Çelik Topluluğu",
+   "aciklama": "Altı ülke kömürü ve çeliği ortak bir otoriteye bağladı. Bölüme göre Avrupa Birliği'nin doğum belgesi bir sanayi politikası.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "7:01"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r370"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Mario Draghi · raporun sunumu",
+   "alt": "AB Görsel-İşitsel Servisi, I-260626, 09.09.2024 · gerçek ses",
+   "aciklama": "\"Soğuk Savaş'tan bu yana ilk kez, varlığımızı koruyamamaktan gerçekten korkmalıyız.\"",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "8:13"
+    }
+   ],
+   "link": "https://audiovisual.ec.europa.eu/en/media/video/I-260626",
+   "etiket": "Ses",
+   "id": "r371"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Çin'den gelen elektrikli otomobillere ek vergi",
+   "alt": "Uygulama Tüzüğü (AB) 2024/2754 · Ekim 2024",
+   "aciklama": "Bölümün notu: gümrük vergisi yalnızca kapıyı kapatır; içeride fabrika kurmaz.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "8:34"
+    }
+   ],
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2754",
+   "etiket": "Belge",
+   "id": "r372"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Volkswagen'de iş kesintisi",
+   "alt": "Volkswagen basın bültenleri, 20.12.2024 ve 03.09.2026",
+   "aciklama": "Aralık 2024'te sendikayla Almanya'da 35 bin kişilik kesintide anlaşma; Eylül 2026'da dünya genelinde yaklaşık 50 bin kişilik kesinti daha plana alındı.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "8:48"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r373"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "\"Avrupa'da\" ile \"Avrupa ile\"",
+   "alt": "Almanya'nın önerisi, Eylül 2026",
+   "aciklama": "Berlin, gümrük birliği ya da ticaret anlaşması olan ve kendi pazarını açan ortakları da kapsayan bir formül önerdi; bir ay sonra otomobilde dar kapıya razı oldu, Paris de karşılığında emisyon kuralının gevşemesini kabul etti.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "9:54"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r374"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Wallerstein · \"Cores and Peripheries in the 21st Century\"",
+   "alt": "Wolf Humanities Center, University of Pennsylvania, 10.10.2012 · gerçek ses",
+   "aciklama": "\"Bir ürün büyük ölçüde tekelleşmişse, ondan çok para kazanabilirsiniz…\"",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "10:52"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=6Q-SGe087HQ",
+   "etiket": "Ses",
+   "id": "r375"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Séjourné · yasanın sunumu",
+   "alt": "AB Görsel-İşitsel Servisi, I-285446, 04.03.2026 · gerçek ses",
+   "aciklama": "\"Ortaklarımızın birçoğu kendi ülkesinde ulusal tercih uyguluyor.\"",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "21:06"
+    }
+   ],
+   "link": "https://audiovisual.ec.europa.eu/en/media/video/I-285446",
+   "etiket": "Ses",
+   "id": "r376"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Ford Otosan, Kocaeli",
+   "alt": "Koç ve Ford ortaklığı",
+   "aciklama": "Bölümün izlediği minibüs burada üretiliyor: Volkswagen amblemli, Ford'la ortak tasarlanmış. Şirket Türkiye'nin en büyük ar-ge merkezlerinden birini işletiyor.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "0:10"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "16:33"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "17:09"
+    }
+   ],
+   "etiket": "Yer",
+   "id": "r377"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "797.721 araç",
+   "alt": "ACEA, AB–Türkiye araç ticareti bilgi notu, Temmuz 2026",
+   "aciklama": "2025'te Türkiye'den Avrupa Birliği'ne giden yeni araç sayısı; seslendirmede \"yaklaşık 800 bin\".",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "0:25"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r378"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "BYD Manisa",
+   "alt": "2024 yazı – Haziran 2026",
+   "aciklama": "1 milyar dolarlık fabrika açıklandı; Ankara, fabrika bitene kadar şirketin getirdiği arabaları %40'lık ek gümrük vergisinden muaf tuttu. İnşaat hiç başlamadı, proje Haziran 2026'da askıya alındı; Kasım sonunda BYD Fransa'da hazır bir fabrika için masaya oturdu.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "6:40"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "20:30"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r379"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Ankara Anlaşması",
+   "alt": "1963",
+   "aciklama": "Ortaklık anlaşması; hedef gümrük birliği ve günün birinde üyelik.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "13:05"
+    }
+   ],
+   "etiket": "Belge",
+   "id": "r380"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "24 Ocak kararları",
+   "alt": "Resmî Gazete 25.01.1980, sayı 16880 Mükerrer",
+   "aciklama": "İhracata dayalı büyüme, değeri düşürülmüş lira ve ucuz emek. Belgede 1 ABD doları 70 lira.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "13:21"
+    }
+   ],
+   "link": "https://www.resmigazete.gov.tr/arsiv/16880_1.pdf",
+   "etiket": "Belge",
+   "id": "r381"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "12 Eylül 1980",
+   "alt": "Millî Güvenlik Konseyi bildiri ve kararları · Resmî Gazete 17103 Mükerrer, 17105, 17106",
+   "aciklama": "Grevler yasaklandı, DİSK'in faaliyetleri durduruldu. Bölüme göre paketin ücret hedefini darbe mümkün kıldı.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "13:43"
+    }
+   ],
+   "link": "https://www.resmigazete.gov.tr/arsiv/17103_1.pdf",
+   "etiket": "Belge",
+   "id": "r382"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Gümrük Birliği",
+   "alt": "1/95 sayılı Ortaklık Konseyi Kararı · 31.12.1995'te yürürlükte",
+   "aciklama": "Sanayi mallarında gümrük kalktı; Türkiye Birlik'in dış tarifesini uyguluyor. Birlik bir ülkeyle serbest ticaret anlaşması imzaladığında Türkiye o ülkeye gümrüğünü açmak zorunda; karşı tarafın böyle bir zorunluluğu yok.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "13:56"
+    },
+    {
+     "id": "made-in-europe",
+     "t": "15:34"
+    }
+   ],
+   "link": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:21996D0213(01)",
+   "etiket": "Belge",
+   "id": "r383"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "İhracatta Avrupa Birliği'nin payı",
+   "alt": "İKV ve OİB, 2025",
+   "aciklama": "Türkiye'nin ihracatının yaklaşık %43'ü Avrupa Birliği'ne gitti (117 / 273,4 milyar dolar; hesap bize ait). Otomotivde bu oran %72,5.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "14:40"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r384"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Elektrikli payı: %17 ve %1",
+   "alt": "ACEA, Temmuz 2026",
+   "aciklama": "2025'te Avrupa'dan Türkiye'ye gelen otomobillerin %17,4'ü tam elektrikliydi; Türkiye'den Avrupa'ya giden 566.888 otomobilin 7.517'si (%1,3).",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "14:59"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r385"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Otomobil fabrikalarının sahipleri",
+   "alt": "Koç, Oyak ve yabancı markalar",
+   "aciklama": "Büyük fabrikaların neredeyse hepsi ya yabancı bir şirketin kendisi ya da Koç, Oyak gibi grupların yabancı markalarla ortaklığı; otomobil üreten fabrikalardan yalnızca biri Türk markası.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "16:38"
+    }
+   ],
+   "etiket": "Veri",
+   "id": "r386"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Anadol",
+   "alt": "Otosan · 1966",
+   "aciklama": "Koç'un Otosan'ı 1966'da seri üretime başladı. Bölümdeki çekince: yerli sermaye, Anadol'u saymazsak, kendi markasını kurmadı.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "16:49"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r387"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Kamu İhale Kanunu, madde 63",
+   "alt": "4734 sayılı Kanun",
+   "aciklama": "İhalelerde yerli mala %15'e kadar fiyat avantajı. Karşı kesitin ilk bulgusu: karşılıklılık.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "17:58"
+    }
+   ],
+   "link": "https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=4734&MevzuatTur=1&MevzuatTertip=5",
+   "etiket": "Yasa",
+   "id": "r388"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "7590 sayılı Kanun, madde 13",
+   "alt": "Resmî Gazete 31.07.2026, sayı 33326",
+   "aciklama": "Yerli mala tanınan avantajı karşılıklılık şartıyla Avrupa mallarına da tanıma yetkisini Cumhurbaşkanı'na verdi. Yayın tarihine kadar bu yetkinin kullanıldığını gösteren bir karar bulunamadı.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "18:01"
+    }
+   ],
+   "link": "https://www.resmigazete.gov.tr/eskiler/2026/07/20260731-2.htm",
+   "etiket": "Yasa",
+   "id": "r389"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Grev ertelemeleri",
+   "alt": "Resmî Gazete · Karar 9231 (14.12.2024), 10150 (31.07.2025), 10391 (13.09.2025)",
+   "aciklama": "AKP iktidarında 23 grev ertelendi, çoğu \"milli güvenliği bozucu\" denilerek; aralarında metal işçilerinin toplu sözleşme grevleri de var.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "22:15"
+    }
+   ],
+   "link": "https://www.resmigazete.gov.tr/eskiler/2024/12/20241214-1.pdf",
+   "etiket": "Veri",
+   "id": "r390"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Bursa, 2015 baharı",
+   "alt": "Renault ve Tofaş",
+   "aciklama": "İşçiler ücret farkını ve kendi sendikalarını protesto ederek hatları durdurdu.",
+   "bolumler": [
+    {
+     "id": "made-in-europe",
+     "t": "22:24"
+    }
+   ],
+   "etiket": "Olay",
+   "id": "r391"
   }
  ]
 }
