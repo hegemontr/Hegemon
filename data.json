@@ -29,6 +29,344 @@
  ],
  "bolumler": [
   {
+   "id": "asgari-ucret",
+   "no": 9,
+   "baslik": "Maaşınız Siz Yokken Pazarlık Edildi",
+   "tarih": "2026-12-27",
+   "sure": "22:36",
+   "youtube": "86xAYyo9oBI",
+   "ozet": "Elinizde iki maaş bordrosu var: birinde asgari ücret, diğerinde Türkiye'deki ortalama maaş. Üst üste koyup ışığa tuttuğunuzda aralarındaki mesafenin yıldan yıla oynadığı görülüyor. Bölüm o mesafeyi oynatan eli arıyor: beş sandalyesi boşken de karar çıkaran on beş kişilik masa, ara zam yapılan ve yapılmayan iki temmuz, Karl Marx'ın küçük evi ile yanındaki saray, Esenyurt'taki Migros deposu, 2015'in miting meydanları ve İşsizlik Sigortası Fonu. Sonda tez en güçlü üç itirazla sınanıyor ve yasal asgari ücreti hiç olmayan Avusturya'ya gidiliyor.",
+   "kesit": {
+    "yuzey": "Her aralıkta aynı iki cümle konuşuluyor: zam enflasyonu azdırır, artık herkes asgari ücretli. İkisinde de suçlu, en az kazanan oluyor.",
+    "kurum": "Asgari Ücret Tespit Komisyonu: on beş sandalyeli masa on kişiyle toplanıyor, işçi tarafı gelmese de karar çıkıyor ve kesin sayılıyor. Özel sektörde yüz işçiden doksan üçü toplu sözleşmenin dışında; Ankara'daki masa onların masasının yerine geçiyor.",
+    "altyapi": "Bölüşüm: bir maaşın iki mesafesi var, biri komşuya, diğeri saraya. 2022'de asgari ücretle ortalama maaş birbirine yaklaşırken, Türkiye'de üretilen her yüz liradan çalışanlara ödenen pay 36 liradan 26 liraya inmişti.",
+    "cevap": "Maaşınızı kimin belirlediği, bir masanız olup olmadığına göre değişiyor. Masanız yoksa asgari ücret masası, siz orada yokken sizin zammınızı da kuruyor: vekil pazarlık.",
+    "soru": "2026 yazında ara zam yapılmadığı hâlde saatlik kazanç fiyatlardan hızlı arttı. Masasız ilerleyen yeni bir saat mi kuruluyor, yoksa tek yazlık bir kıpırtı mıydı? Cevabı Temmuz 2027'de gelecek."
+   },
+   "itiraz": {
+    "baslik": "En güçlü itiraz: Maaşları masa değil, fiyatlar artırır",
+    "metin": "İtiraza göre maaşları masa değil fiyatlar artırır, masa da herkes gibi fiyatları izler. En iyi kanıtı 2026 yazı: ara zam yapılmadı, yine de sanayide, inşaatta ve hizmetlerde saatlik kazanç üç ayda yüzde 8,5 arttı, fiyatlar ise yüzde 4,9. Bu yüzden tez daralıyor: o masa Türkiye'nin tek saati değil, en büyük saati. Ara zam yapılan yaz sayısı yalnızca iki, birinde fiyatlar da hızla artıyordu; iki yaz kesin konuşmak için çok az. Tezi en çok zayıflatacak bulgu şu olurdu: ara zam gelmeyen bir yılda, asgari ücretin epey üstünde kazanan ve sözleşmesi olmayan işçilerin de aynı hızda zam aldığını görmek. Bunun için kişileri tek tek izleyen bir veri gerekiyor; bölümde öyle bir veriye bakılamadı. İkinci itiraz, zammın enflasyonu patlatacağı: 2016'da asgari ücret yüzde 30 arttı, yıl sonunda enflasyon bir önceki yıldan biraz düşüktü; Merkez Bankası'nın kendi ölçüsüyle 2023'ün zamları yüzde 65'lik enflasyonun en çok beşte birini açıklıyor. Üçüncü itiraz en ciddisi: alttaki yükseldiği için mesafe kapanıyorsa bunun neresi kötü? Hiçbir şey. Kâğıtların yaklaşması kendi başına kayıp değil; kayıp, o tabanın üstüne basamak koyacak birinin masada bulunmaması."
+   },
+   "senaryolar": [],
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "İki bordro"
+    },
+    {
+     "t": "1:24",
+     "baslik": "On beş sandalye"
+    },
+    {
+     "t": "5:14",
+     "baslik": "İki temmuz"
+    },
+    {
+     "t": "7:58",
+     "baslik": "Ev ve saray"
+    },
+    {
+     "t": "10:35",
+     "baslik": "Komşudan saraya"
+    },
+    {
+     "t": "14:18",
+     "baslik": "Sandıktaki bordro"
+    },
+    {
+     "t": "17:16",
+     "baslik": "Kâğıdın öbür yüzü"
+    },
+    {
+     "t": "19:43",
+     "baslik": "Başka masalar"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "0:11",
+     "metin": "Ocak 2022: ortalama maaş, asgari ücretin yalnızca yüzde 18 üstünde."
+    },
+    {
+     "t": "0:31",
+     "metin": "22 Aralık 2026: yeni asgari ücret 36.521,10 lira olarak açıklanıyor."
+    },
+    {
+     "t": "0:47",
+     "metin": "Tez: on beş kişilik masa, asgari ücretle işi olmadığını düşünenlerin maaşını da oynatıyor."
+    },
+    {
+     "t": "1:30",
+     "metin": "JPMorgan, sayıyı on iki gün önceden yalnızca 23 lira farkla yazmıştı."
+    },
+    {
+     "t": "1:57",
+     "metin": "Masanın kuralı: on beş sandalye, toplanmak için on kişi yetiyor."
+    },
+    {
+     "t": "2:43",
+     "metin": "Bir yıl önceki karar işçi tarafı yokken alındı: \"katılanların oy birliğiyle\"."
+    },
+    {
+     "t": "3:01",
+     "metin": "On sekiz kararda değişmeyen cümle: \"Asgari ücret, pazarlık ücreti değildir.\""
+    },
+    {
+     "t": "3:44",
+     "metin": "Özel sektörde yüz işçiden doksan üçü toplu sözleşmenin dışında."
+    },
+    {
+     "t": "4:15",
+     "metin": "Kavram: vekil pazarlık."
+    },
+    {
+     "t": "4:40",
+     "metin": "Yüz bordro: ilk yirmi yedisi yasal sınırın bile altında."
+    },
+    {
+     "t": "5:47",
+     "metin": "İki temmuz: ortalama maaş 2023 yazında yüzde 38, 2024 yazında yüzde 7 arttı."
+    },
+    {
+     "t": "6:56",
+     "metin": "Duvarda başka saat asılı olmadığı için herkes aynı saate bakıyor."
+    },
+    {
+     "t": "7:41",
+     "metin": "2024: on iki maaşla ancak dokuz buçuk maaşlık alışveriş."
+    },
+    {
+     "t": "8:27",
+     "metin": "Kavram: bir maaşın iki mesafesi, komşuya ve saraya."
+    },
+    {
+     "t": "8:52",
+     "metin": "2022: üretilen her yüz liranın 26'sı çalışanlara; altı yıl önce 36 liraydı."
+    },
+    {
+     "t": "9:22",
+     "metin": "Duvan'a göre 2022'deki fiyat artışının üçte ikisinden fazlası birim kâra karşılık geliyor."
+    },
+    {
+     "t": "10:49",
+     "metin": "Honiton, 1766: dantel işçileri ve hak bilinen fiyat."
+    },
+    {
+     "t": "11:24",
+     "metin": "Esenyurt, 3 Şubat 2022: Migros deposunda iş bırakılıyor."
+    },
+    {
+     "t": "11:59",
+     "metin": "9 Şubat: 257 işçi işten çıkarılıyor, haber telefona mesajla geliyor."
+    },
+    {
+     "t": "13:03",
+     "metin": "Hiçbir kanunda adı geçmeyen bir masa: en düşük maaş asgari ücretin yüzde 20 üstüne çıkıyor."
+    },
+    {
+     "t": "14:32",
+     "metin": "2015: miting meydanlarında asgari ücret vaatleri."
+    },
+    {
+     "t": "15:34",
+     "metin": "Bankanın raporundaki ikinci tahmin: sandık Nisan 2028'de."
+    },
+    {
+     "t": "16:09",
+     "metin": "2027: asgari ücrete yüzde 30 zam, işveren desteğine yüzde 79 artış."
+    },
+    {
+     "t": "16:34",
+     "metin": "DİSK-AR'a göre 2025'te Fon'dan işverenlere 126 milyar, işsizlere 81 milyar lira."
+    },
+    {
+     "t": "17:39",
+     "metin": "Tez daralıyor: tek saat değil, en büyük saat."
+    },
+    {
+     "t": "17:56",
+     "metin": "Bu tezi en çok zayıflatacak bulgu."
+    },
+    {
+     "t": "19:49",
+     "metin": "Avusturya'da yasal asgari ücret yok; yüz işçiden doksan sekizi toplu sözleşme kapsamında."
+    },
+    {
+     "t": "21:02",
+     "metin": "1989 baharı: altı yüz bin kamu işçisi, yüzde 40 teklif, yüzde 140 zam."
+    },
+    {
+     "t": "22:15",
+     "metin": "Kapanış: masanız yoksa size en öndeki kâğıdı imzalamak kalıyor."
+    }
+   ],
+   "muzik": "Özgün müzik: Hegemon. Nota kayıtları: Salamander Grand Piano V3 (Alexander Holm, CC BY 3.0), VSCO 2 CE (Versilian Studios, CC0)",
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "temel",
+      "baslik": "Temel kaynaklar",
+      "not": "Ana metin, resmî belge ve veriler, akademik çalışmalar ve haber kaynakları. Hesabı bize ait olan oranlar notlar bölümünde ayrıca belirtildi.",
+      "gruplar": [
+       {
+        "baslik": "Ana metin",
+        "ogeler": [
+         "A. K. Acar, <i>Pazarlık Ücreti Değildir: Türkiye'de Asgari Ücret, Vekil Pazarlık ve Ücretin İki Mesafesi (2015–2026)</i> (2026). Makale ve veri dosyası."
+        ]
+       },
+       {
+        "baslik": "Resmî belge ve veri",
+        "ogeler": [
+         "4857 sayılı İş Kanunu, md. 39. Asgari Ücret Tespit Komisyonu kararları, 2010–2025 (Resmî Gazete).",
+         "TÜİK: Tüketici fiyat endeksi · Yıllık GSYH · İşgücü girdi ve maliyet endeksleri · İşgücü maliyeti istatistikleri 2020, 2024.",
+         "ÇSGB, Ücret ve sendikal istatistikler (Temmuz 2026).",
+         "TCMB, Enflasyon Raporu 2018-IV, Kutu 4.1 · 2023-III, Kutu 2.6.",
+         "Eurostat, Minimum wage statistics (2026) · Eurofound, Working life in Austria.",
+         "DİSK-AR, Asgari Ücret Araştırması 2027 (Aralık 2026) · <a href=\"https://arastirma.disk.org.tr/wp-content/uploads/2026/12/Asgari-Ucret-2027-Rev2.pdf\">arastirma.disk.org.tr/wp-content/uploads/2026/12/Asgari-Ucret-2027-Rev2.pdf</a>",
+         "DİSK-AR, İşsizlik Sigortası Fonu bülteni (Ağustos 2026) · <a href=\"https://arastirma.disk.org.tr/wp-content/uploads/2026/08/Issizlik-Sigortasi-Fonu-DiSK-AR-2026-Agustos-SON-1.pdf\">arastirma.disk.org.tr/wp-content/uploads/2026/08/Issizlik-Sigortasi-Fonu-DiSK-AR-2026-Agustos-SON-1.pdf</a>"
+        ]
+       },
+       {
+        "baslik": "Akademik çalışmalar",
+        "ogeler": [
+         "L. Pinedo Caro, BETAM Research Brief 26/284 (2026) · <a href=\"https://betam.bahcesehir.edu.tr/wp-content/uploads/2026/08/ResearchBrief284.pdf\">betam.bahcesehir.edu.tr/wp-content/uploads/2026/08/ResearchBrief284.pdf</a>",
+         "C. Oyvat, C. Elgin, A. Y. Elveren, \"Minimum wages in a high-inflation economy\" (2026) · <a href=\"https://doi.org/10.1016/j.strueco.2026.09.008\">doi.org/10.1016/j.strueco.2026.09.008</a>",
+         "O. B. Duvan, \"Contribution of corporate profits to inflation in Türkiye after Covid-19\" (2024) · <a href=\"https://doi.org/10.30586/pek.1418545\">doi.org/10.30586/pek.1418545</a>",
+         "Y. S. Kaçmaz ve diğerleri, \"Unequal outcomes in unequal times\" (2025) · <a href=\"https://doi.org/10.1017/npt.2025.10050\">doi.org/10.1017/npt.2025.10050</a>",
+         "M. Kahveci, S. Pelek, \"Asgari ücret ve politika: Asgari ücreti seçimler mi belirliyor?\", <i>Amme İdaresi Dergisi</i> 54(1), 2021.",
+         "A. Duman, A. Duman, \"Sendika üyeliğinin ücretler üzerindeki etkileri\", <i>Çalışma ve Toplum</i> 2016(1).",
+         "A. Güzel, D. Ugan Çatalkaya, H. Heper, \"Toplu iş sözleşmesi yetkisine itiraz davasının toplu sözleşme hakkını ortadan kaldıran 'yapısal soruna' dönüşmesi\", <i>Çalışma ve Toplum</i> 2025/4 (87), 1537–1568 · <a href=\"https://www.calismatoplum.org/wp-content/uploads/2025/10/2025_87_guzel_vd-1.pdf\">www.calismatoplum.org/wp-content/uploads/2025/10/2025_87_guzel_vd-1.pdf</a>. Yetki davalarının süresi (Petrol-İş raporu, 2012–2024) ve Anayasa Mahkemesi'nin 2020/34550 başvuru numaralı kararı bu çalışmadan.",
+         "M. Gülmez, \"'Örgütlenme ÖzgürSÜZlüğü' cephesinde yeni bir şey yok!\", <i>Çalışma ve Toplum</i> 2013/2 · <a href=\"https://dergipark.org.tr/en/download/article-file/2576311\">dergipark.org.tr/en/download/article-file/2576311</a>",
+         "S. Tezsezer, \"Toplu iş ilişkileri ve sendikal haklar bakımından yeni yasanın değerlendirilmesi\", <i>Hukuk ve İktisat Araştırmaları Dergisi</i> 5(1), 2013, 41–49 · <a href=\"https://dergipark.org.tr/tr/download/article-file/85296\">dergipark.org.tr/tr/download/article-file/85296</a>",
+         "F. Eyraud, C. Saget, <i>The fundamentals of minimum wage fixing</i> (ILO, 2005)."
+        ]
+       },
+       {
+        "baslik": "Kuram ve tarih",
+        "ogeler": [
+         "Karl Marx, <i>Ücretli Emek ve Sermaye</i> (1849), 6. bölüm · <a href=\"https://www.marxists.org/archive/marx/works/1847/wage-labour/ch06.htm\">www.marxists.org/archive/marx/works/1847/wage-labour/ch06.htm</a>",
+         "E. P. Thompson, \"The moral economy of the English crowd\", <i>Past &amp; Present</i> 50, 1971 · <a href=\"https://doi.org/10.1093/past/50.1.76\">doi.org/10.1093/past/50.1.76</a>",
+         "A. Çelik, \"İşçi sınıfının ayağa kalktığı yıllar\", Bianet · <a href=\"https://bianet.org/yazi/isci-sinifinin-ayaga-kalktigi-yillar-161305\">bianet.org/yazi/isci-sinifinin-ayaga-kalktigi-yillar-161305</a>",
+         "A. Özsever, \"1989 baharından 2025 baharına\", soL · <a href=\"https://haber.sol.org.tr/yazarlar/atilla-ozsever/1989-baharindan-2025-baharina-397228\">haber.sol.org.tr/yazarlar/atilla-ozsever/1989-baharindan-2025-baharina-397228</a>"
+        ]
+       },
+       {
+        "baslik": "Haber",
+        "ogeler": [
+         "2027 kararı: <a href=\"https://www.bloomberght.com/asgari-ucret-belli-oldu-3798507\">Bloomberg HT</a> · <a href=\"https://www.cumhuriyet.com.tr/ekonomi/bakan-isikhan-dan-sendikalara-asgari-ucret-ziyareti-isci-yine-masada-yok-2566824\">Cumhuriyet</a> · JPMorgan tahmini: <a href=\"https://www.ekonomim.com/ekonomi/asgari-ucreti-23-lira-farkla-bildi-secim-hesabi-gundemde-jpmorgan-hangi-tarihi-isaret-etti-haberi-939210\">Ekonomim</a>",
+         "Migros deposu, 2022: Medyascope <a href=\"https://medyascope.tv/2022/02/03/migros-depo-iscileri-yuzde-sekiz-zammi-protesto-ediyor-is-birakti/\">03.02</a> · <a href=\"https://medyascope.tv/2022/02/09/migros-iscileri-medyascopea-konustu-bize-yapilan-zorbalik-hakkimizi-aramaya-devam-edecegiz/\">09.02</a> · <a href=\"https://medyascope.tv/2022/02/21/migros-eyleminin-simgesi-gulabi-aksu-medyascopea-konustu-bana-takilan-kelepceyi-unutmayacagim/\">21.02</a> · şirketin açıklaması: <a href=\"https://bianet.org/1/12/257613-migros-direnen-iscileri-isten-cikardigini-dogruladi\">Bianet</a>",
+         "Migros depoları, 2026: Bianet <a href=\"https://bianet.org/haber/migros-direnisi-hakkinda-neler-biliyoruz-316298\">03.02</a> · <a href=\"https://bianet.org/haber/migros-depo-iscileri-kazandi-316742\">16.02</a> · <a href=\"https://medyascope.tv/2026/02/04/migros-depo-iscileri-neden-eylemde/\">Medyascope</a> · şirketin açıklaması: <a href=\"https://www.cnbce.com/gundem/migrostan-aciklama-isten-cikarilan-depo-calisanlariyla-uzlasi-saglandi-h25027\">CNBC-e</a> · geri alınmayan işçiler: <a href=\"https://haber.sol.org.tr/haber/migrosun-ise-iadesini-kabul-etmedigi-isciler-sola-konustu-bir-kisi-dahi-geride\">soL</a>",
+         "2022 grevleri: <a href=\"https://bianet.org/haber/turkiye-nin-iki-aylik-grev-karnesi-17-bin-isci-108-grev-258497\">Bianet</a>",
+         "Sendikalaşma ve grev ertelemeleri: Bianet <a href=\"https://bianet.org/haber/disk-ar-her-100-isciden-87si-sendikasiz-grevler-dibe-vurdu-322107\">31.07.2026</a> · <a href=\"https://bianet.org/haber/strike-bans-affected-over-200-000-workers-in-turkey-during-erdogan-s-rule-302724\">ertelenen grevler</a>",
+         "İşsizlik Sigortası Fonu, 2023'ün ilk yarısı: <a href=\"https://www.sozcu.com.tr/issize-9-milyar-isverene-19-milyar-wp7740646\">Sözcü</a>",
+         "Avusturya metal grevi, 2023: <a href=\"https://orf.at/stories/3341454/\">ORF</a> · <a href=\"https://industriall-europe.eu/Article/991\">IndustriAll Europe</a>"
+        ]
+       },
+       {
+        "baslik": "Karşı tez",
+        "ogeler": [
+         "Pinedo Caro (2026) ve TCMB (2023): mesafeyi ve fiyat etkisini bu videodan farklı yorumlayan iki çalışma. Videonun itirazları tartan bölümü bunlara dayanır."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Notlar",
+      "not": "Videoda kısaltılan, yuvarlanan ya da kayıttan sonra kesinleşen bilgiler.",
+      "gruplar": [
+       {
+        "baslik": "Yöntem",
+        "ogeler": [
+         "Ortalama maaş serisi, yayımlanmış bir grafikten okunmuştur (BETAM Research Brief 26/284). Ocak ayındaki darlığın bir kısmı hanehalkı anketinin zamanlamasından gelebilir.",
+         "Kendi hesaplarımız ana metnin veri dosyasındadır: enflasyondan arındırılmış zamlar, iki temmuz karşılaştırması, \"on iki maaşla dokuz buçuk maaşlık alışveriş\" ve 2023 zamlarının enflasyondaki payı (TCMB'nin 2023-III raporundaki katsayıyla 8,6–12,9 puan).",
+         "\"Ortalama kaba bir hesapla yüzde on ikiden fazla artmazdı\": yüzde 34 zam × 0,35 (asgari ücretliler ve hemen üstündekilerin ücret toplamındaki payı).",
+         "Çalışanların payı ile birim kâr iki ayrı muhasebe büyüklüğüdür; ikisi yan yana okunuyor, aralarında nedensellik kurulmuyor. Duvan (2024) da ayrıştırmasının nedensellik göstermediğini belirtir.",
+         "JPMorgan raporunun aslı görülmedi; sayılar basına yansıdığı kadarıyla verildi."
+        ]
+       },
+       {
+        "baslik": "Yuvarlanan sayılar",
+        "ogeler": [
+         "\"Yüz işçiden doksan üçü\": özel sektörde toplu sözleşme kapsamı resmî veride yüzde 6,69 (ÇSGB, Temmuz 2026); DİSK-AR'ın hesabında yüzde 4,2.",
+         "\"Yapılmayan sekiz yazda yerinde kalmış\": ara zam yapılmayan sekiz yazda ortalama maaşın hazirandan eylüle değişimi yüzde −2,6 ile +6,7 arasında.",
+         "\"Altı kat\": çalışmadaki aralıkların oranı 5,4 ile 7,0 arasında.",
+         "\"Fiyatlar ise yüzde beş\": 2026'nın üçüncü çeyreğinde tüketici fiyatları yüzde 4,9 arttı.",
+         "1989: ilk yılın zammı kaynaklarda yüzde 140 ve yüzde 142 olarak geçiyor."
+        ]
+       },
+       {
+        "baslik": "Alıntıların tam hâli",
+        "ogeler": [
+         "Ferhat, Migros depo işçisi: \"Biz ekmek davası olarak başladık. Ama davamız onur, şeref davasına döndü.\" (Medyascope, 09.02.2022). Videoda sözcükler biraz farklı okundu.",
+         "Gülabi Aksu: \"Bir ekmek parası için, sorunun çözülmesi için illa elimize kelepçe mi vurulması gerekiyordu?\" (Kısa Dalga, 2022)"
+        ]
+       },
+       {
+        "baslik": "Güncellik",
+        "ogeler": [
+         "Bilgiler 25.12.2026 itibarıyladır. 2027 işveren desteği açıklandı, yasası henüz çıkmadı."
+        ]
+       },
+       {
+        "baslik": "Düzeltme politikası",
+        "ogeler": [
+         "Yayından sonra fark edilen olgusal hata ya da güncelliğini yitiren bilgi bu sayfada ve videonun sabit yorumunda tarihiyle yazılır."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görüntü, alıntı ve müzik",
+      "not": "Görüntüler kesildi, kırpıldı ve renk düzeltildi.",
+      "gruplar": [
+       {
+        "baslik": "Kısa alıntı görüntüler",
+        "ogeler": [
+         "TÜRK-İŞ (23.12.2025) · DGD-SEN (03.02.2022) · Medyascope (14 ve 18.02.2022) · Diplomalı Gazeteci (26.01.2026) · Evrensel (08.12.2025) · PRO-GE (06.11.2023, 04.11.2026)",
+         "2015 seçim filmleri ve mitingi: MHP (yayın: Bengü Türk), CHP, HDP, AK Parti",
+         "<i>Atla Gel Şaban</i> (1984) · <i>Züğürt Ağa</i> (1985)"
+        ]
+       },
+       {
+        "baslik": "Görüntü ve fotoğraf",
+        "ogeler": [
+         "Fernas işçileri, 03.10.2024 · Medyascope · CC BY",
+         "270 Park Avenue, havadan · the Dronalist · CC BY 3.0",
+         "JPMorgan Chase, 270 Park Avenue · ajay_suresh · CC BY 4.0",
+         "383 Madison Avenue · Kidfly182 · CC BY 4.0",
+         "Esenyurt ve 5M Migros · buzkozan · CC BY 3.0",
+         "2024 yerel seçimi · Zafer · CC BY 4.0",
+         "Billa, Viyana · High Contrast · CC BY 3.0 DE",
+         "voestalpine Linz ve Donawitz · Aciarium · CC BY 4.0",
+         "İstanbul vapurları, 04.1989 · Wolfgang Fricke · CC BY 3.0",
+         "Turgut Özal, 05.1989 · © European Communities / Christian Lambiotte · CC BY 4.0",
+         "1 Mayıs 2015, Ankara · Yıldız Yazıcıoğlu / VOA · kamu malı",
+         "Merkez Bankası, 1940'lar · DGPI, Turkey in Photographs",
+         "Ankara Adliyesi · Celal Erdogdu · CC0",
+         "Diğer görüntüler: Pexels, Pixabay. Çizim, maket ve grafikler: Hegemon"
+        ]
+       },
+       {
+        "baslik": "Harita",
+        "ogeler": [
+         "© DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved. · Natural Earth"
+        ]
+       },
+       {
+        "baslik": "Müzik",
+        "ogeler": [
+         "Özgün müzik: Hegemon. Nota kayıtları: Salamander Grand Piano V3, Alexander Holm, CC BY 3.0 · VSCO 2 CE, Versilian Studios, CC0"
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Hegemon · Asgari ücret · kaynakça. Son güncelleme: 25.12.2026."
+   }
+  },
+  {
    "id": "made-in-europe",
    "no": 8,
    "baslik": "Made in Europe: Türkiye Neden Avrupalı Değil?",
@@ -5163,6 +5501,14 @@
     {
      "id": "dune-mesih",
      "t": "23:13"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "8:05"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "8:10"
     }
    ],
    "id": "r159"
@@ -8566,6 +8912,10 @@
     {
      "id": "made-in-europe",
      "t": "13:43"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "3:55"
     }
    ],
    "link": "https://www.resmigazete.gov.tr/arsiv/17103_1.pdf",
@@ -8686,6 +9036,10 @@
     {
      "id": "made-in-europe",
      "t": "22:15"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "4:02"
     }
    ],
    "link": "https://www.resmigazete.gov.tr/eskiler/2024/12/20241214-1.pdf",
@@ -8705,6 +9059,450 @@
    ],
    "etiket": "Olay",
    "id": "r391"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Osman Berke Duvan",
+   "alt": "İktisatçı",
+   "aciklama": "2022'deki fiyat artışını parçalarına ayırdı: üçte ikisinden fazlası ücretlere değil, şirketlerin sattıkları her birimden elde ettiği kârın artışına karşılık geliyor. Bir muhasebe ayrıştırması; yazar nedensellik kurmadığını belirtir.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "9:19"
+    }
+   ],
+   "link": "https://doi.org/10.30586/pek.1418545",
+   "id": "r392"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Cem Oyvat",
+   "alt": "İktisatçı",
+   "aciklama": "C. Elgin ve A. Y. Elveren'le 2026'daki çalışmasında liranın yüzde 10 değer kaybetmesi, fiyatları yüzde 10'luk bir asgari ücret zammından yaklaşık altı kat fazla yükseltiyor.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "18:53"
+    }
+   ],
+   "link": "https://doi.org/10.1016/j.strueco.2026.09.008",
+   "id": "r393"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Tuncay Özilhan",
+   "alt": "Anadolu Grubu'nun başkanı",
+   "aciklama": "Migros'un bağlı olduğu grubun başkanı. Depo işçileri 18 Şubat 2022'de ve Ocak 2026'daki direnişte evinin önüne yürüdü.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "12:41"
+    }
+   ],
+   "id": "r394"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Pazarlık Ücreti Değildir",
+   "alt": "A. K. Acar · 2026 · makale ve veri dosyası",
+   "aciklama": "Bölümün ana metni: Türkiye'de Asgari Ücret, Vekil Pazarlık ve Ücretin İki Mesafesi (2015–2026). Vekil pazarlık ve iki mesafe kavramları, iki temmuz karşılaştırması ve kendi hesaplarımız bu çalışmadan.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "4:15"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "8:27"
+    }
+   ],
+   "id": "r395"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Ücretli Emek ve Sermaye",
+   "alt": "Karl Marx · 1849",
+   "aciklama": "Aralık 1847'de Brüksel'deki Alman İşçi Derneği'nde verilen konuşmalardan doğan metin. Altıncı bölümdeki küçük ev ve saray benzetmesi bölümde özetlenerek anlatılıyor.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "8:10"
+    }
+   ],
+   "link": "https://www.marxists.org/archive/marx/works/1847/wage-labour/ch06.htm",
+   "id": "r396"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Moral Economy of the English Crowd",
+   "alt": "E. P. Thompson · Past & Present 50, 1971",
+   "aciklama": "Honiton'daki 1766 olayının kaynağı: dantel işçileri buğdayı hak bildikleri fiyattan satıp parayı ve çuvalları çiftçilere geri veriyor.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "10:49"
+    }
+   ],
+   "link": "https://doi.org/10.1093/past/50.1.76",
+   "id": "r397"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "BETAM Research Brief 26/284",
+   "alt": "L. Pinedo Caro · BETAM, 2026",
+   "aciklama": "Ortalama maaş ile asgari ücret arasındaki mesafenin serisi bu çalışmanın yayımlanmış grafiğinden okundu. Mesafeyi bu bölümden farklı yorumlayan iki çalışmadan biri.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "0:11"
+    }
+   ],
+   "link": "https://betam.bahcesehir.edu.tr/wp-content/uploads/2026/08/ResearchBrief284.pdf",
+   "id": "r398"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Minimum wages in a high-inflation economy",
+   "alt": "C. Oyvat, C. Elgin, A. Y. Elveren · 2026",
+   "aciklama": "Yüzde 10'luk kur kaybının ve yüzde 10'luk asgari ücret artışının fiyatlara etkisini karşılaştırıyor: 8,7–9,1 puana karşı 1,3–1,6 puan.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "19:01"
+    }
+   ],
+   "link": "https://doi.org/10.1016/j.strueco.2026.09.008",
+   "id": "r399"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Contribution of corporate profits to inflation in Türkiye after Covid-19",
+   "alt": "Osman Berke Duvan · 2024",
+   "aciklama": "2022'deki fiyat artışının birim kâr ve ücret bileşenlerine ayrıştırılması.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "9:22"
+    }
+   ],
+   "link": "https://doi.org/10.30586/pek.1418545",
+   "id": "r400"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Unequal outcomes in unequal times",
+   "alt": "Y. S. Kaçmaz ve diğerleri · 2025",
+   "aciklama": "Üniversite mezunu bir çalışanın kazancı 2019'da asgari ücretin 2,15 katıydı, 2023'te 1,61 katı.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "10:27"
+    }
+   ],
+   "link": "https://doi.org/10.1017/npt.2025.10050",
+   "id": "r401"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Asgari Ücret Tespit Komisyonu kararları, 2010–2025",
+   "alt": "Resmî Gazete · 18 karar",
+   "aciklama": "28.12.2010'dan 23.12.2025'e on sekiz kararın hepsinin gerekçesinde aynı cümle var: \"Asgari ücret, pazarlık ücreti değildir.\" 2016 kararının altında işçi temsilcilerinin şerhi: \"Asgari ücret pazarlık konusu yapılmış ve düşük belirlenerek, oy çokluğuyla kabul ve ilan edilmiştir.\" 26.12.2025 tarihli Resmî Gazete'deki kararda: \"katılanların oy birliğiyle\".",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "2:50"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "3:08"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "2:43"
+    }
+   ],
+   "id": "r402"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "JPMorgan'ın 10 Aralık 2026 tarihli raporu",
+   "alt": "Basına yansıdığı kadarıyla; raporun aslı görülmedi",
+   "aciklama": "Yüzde 30 zam varsayımıyla yeni asgari ücreti 36.498 lira olarak yazdı; açıklanan 36.521,10 lirayla fark yaklaşık 23 lira. Aynı raporda seçim için Nisan 2028 bekleniyor.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "1:27"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "15:34"
+    }
+   ],
+   "link": "https://www.ekonomim.com/ekonomi/asgari-ucreti-23-lira-farkla-bildi-secim-hesabi-gundemde-jpmorgan-hangi-tarihi-isaret-etti-haberi-939210",
+   "id": "r403"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "DİSK-AR Asgari Ücret Araştırması 2027",
+   "alt": "DİSK-AR · Aralık 2026",
+   "aciklama": "Özel sektörde yüz çalışandan 27'si asgari ücretin altında, 41'i altında ya da en çok yüzde 5 üstünde kazanıyor; kadınlarda oran yüzde 54. Kayıt dışı çalışan on kişiden yedisi asgari ücretin altında.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "4:37"
+    }
+   ],
+   "link": "https://arastirma.disk.org.tr/wp-content/uploads/2026/12/Asgari-Ucret-2027-Rev2.pdf",
+   "id": "r404"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "DİSK-AR İşsizlik Sigortası Fonu bülteni",
+   "alt": "DİSK-AR · Ağustos 2026",
+   "aciklama": "2025'te Fon'dan işverenlere 126,3 milyar, işsizlere 81,4 milyar lira çıktı (işbaşı eğitim dahil).",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "16:34"
+    }
+   ],
+   "link": "https://arastirma.disk.org.tr/wp-content/uploads/2026/08/Issizlik-Sigortasi-Fonu-DiSK-AR-2026-Agustos-SON-1.pdf",
+   "id": "r405"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "TCMB Enflasyon Raporu kutuları",
+   "alt": "2018-IV, Kutu 4.1 · 2023-III, Kutu 2.6",
+   "aciklama": "Merkez Bankası asgari ücret artışını ücret zamlarının başlıca referansı sayıyor. 2023 raporundaki katsayıyla o yılın zamları yüzde 64,8'lik enflasyonun 8,6–12,9 puanını açıklıyor (hesap bize ait).",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "6:45"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "18:46"
+    }
+   ],
+   "id": "r406"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Ulusal asgari ücreti olmayan beş ülke",
+   "alt": "Eurostat, 01.07.2026",
+   "aciklama": "Avrupa Birliği'nde Avusturya, Danimarka, İsveç, Finlandiya ve İtalya'da yasal bir ulusal asgari ücret yok. Avusturya'da toplu sözleşme kapsamı yüzde 98.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "19:49"
+    }
+   ],
+   "id": "r407"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Avusturya metal grevi, 2023",
+   "alt": "ORF · IndustriAll Europe",
+   "aciklama": "Metal işçileri 2023 sonbaharında greve çıktı; anlaşma 30 Kasım 2023'te sekizinci turda geldi. Avusturya'da ücret görüşmelerini her ekim metal işçileri açar.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "20:46"
+    }
+   ],
+   "link": "https://orf.at/stories/3341454/",
+   "id": "r408"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Asgari Ücret Tespit Komisyonu",
+   "alt": "4857 sayılı İş Kanunu, md. 39",
+   "aciklama": "On beş üye: beşi işçi, beşi işveren, beşi devlet temsilcisi. Komisyon en az on üyeyle toplanıyor ve kararı kesin. İşçi tarafı gelmese de masa kuruluyor.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "1:51"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "0:47"
+    }
+   ],
+   "id": "r409"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "2027 asgari ücreti",
+   "alt": "22 Aralık 2026 · net 36.521,10 TL",
+   "aciklama": "Karar işçi tarafı masada yokken açıklandı. TÜRK-İŞ, Komisyon'un yapısına itiraz ederek 2024'ün sonundan beri karar toplantılarına katılmıyor ve 46.000 lira istiyordu.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "0:31"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "2:07"
+    }
+   ],
+   "link": "https://www.bloomberght.com/asgari-ucret-belli-oldu-3798507",
+   "id": "r410"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Toplu sözleşme kapsamı",
+   "alt": "ÇSGB, Temmuz 2026 · DİSK-AR",
+   "aciklama": "Özel sektörde toplu sözleşme kapsamı resmî veride yüzde 6,69, DİSK-AR'ın hesabında yüzde 4,2. Bölümdeki \"yüz işçiden doksan üçü\" resmî veriye dayanıyor; DİSK-AR'a göre kapsam daha da dar.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "3:44"
+    }
+   ],
+   "link": "https://bianet.org/haber/disk-ar-her-100-isciden-87si-sendikasiz-grevler-dibe-vurdu-322107",
+   "id": "r411"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "İşkolu barajı ve yetki davaları",
+   "alt": "2822 sayılı Kanun (1983) · Güzel, Ugan Çatalkaya ve Heper 2025",
+   "aciklama": "İşkolu barajı 1983'te yüzde 10'du, bugün yüzde 1. Yetki itirazı davaları ortalama 583 gün sürüyor (Petrol-İş raporu, 2012–2024); Anayasa Mahkemesi bunu \"yapısal sorun\" saydı.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "3:55"
+    }
+   ],
+   "link": "https://www.calismatoplum.org/wp-content/uploads/2025/10/2025_87_guzel_vd-1.pdf",
+   "id": "r412"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "İki temmuz: 2023 ve 2024",
+   "alt": "TÜİK · BETAM verisinden hesap",
+   "aciklama": "Temmuz 2023'te asgari ücrete yüzde 34 ara zam yapıldı, Temmuz 2024'te yapılmadı. Hazirandan eylüle ortalama maaş 2023'te yüzde 37,9, 2024'te yüzde 6,7 arttı. Ara zam yapılmayan sekiz yazda değişim yüzde −2,6 ile +6,7 arasında.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "5:10"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "6:28"
+    }
+   ],
+   "id": "r413"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Çalışanların ülke gelirinden payı",
+   "alt": "TÜİK yıllık GSYH",
+   "aciklama": "İşgücü ödemelerinin payı 2016'da yüzde 36,3, 2022'de yüzde 26,3, 2024'te yüzde 36,9. 2023–2024 artışının bir kısmı EYT kıdem tazminatlarından geliyor.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "8:52"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "9:45"
+    }
+   ],
+   "id": "r414"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Migros depo direnişi, 2022",
+   "alt": "Esenyurt · 3–20 Şubat 2022",
+   "aciklama": "Sendikaya göre önerilen ücret asgari ücretin yüzde 8 üstündeydi; taşeron şirket bunu reddedip primlerle gelirin yüzde 54 arttığını söyledi. 9 Şubat'ta 257 işçi çıkarıldı. 18 Şubat'ta yüz kadar işçi gözaltına alındı, sonra serbest bırakıldı. 20 Şubat'taki anlaşmayla çıkarılanlara geri dönüş yolu açıldı, en düşük ücret primsiz 5.125 liraya çıktı.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "11:24"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "11:59"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "13:03"
+    }
+   ],
+   "link": "https://medyascope.tv/2022/02/21/migros-eyleminin-simgesi-gulabi-aksu-medyascopea-konustu-bana-takilan-kelepceyi-unutmayacagim/",
+   "id": "r415"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Migros depoları, 2026",
+   "alt": "23 Ocak – 15 Şubat 2026",
+   "aciklama": "Birçok ildeki depoda iş yeniden bırakıldı ve direniş anlaşmayla bitti. Sendikaya göre eylem 10 ilde 14 depoya yayıldı. Migros'a göre 7.875 taşeron işçi kadroya alındı; işçilere göre işten çıkarılan 303 kişiden 73'ü geri alınmadı.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "13:58"
+    }
+   ],
+   "link": "https://bianet.org/haber/migros-depo-iscileri-kazandi-316742",
+   "id": "r416"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "2022'nin ilk iki ayında 108 grev",
+   "alt": "Emek Çalışmaları Topluluğu",
+   "aciklama": "108 grevin yalnızca biri yasaldı, yarısında hiç sendika yoktu; en az 49'u kazanımla bitti.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "13:34"
+    }
+   ],
+   "link": "https://bianet.org/haber/turkiye-nin-iki-aylik-grev-karnesi-17-bin-isci-108-grev-258497",
+   "id": "r417"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "2015 seçimleri ve asgari ücret vaatleri",
+   "alt": "Haziran ve Kasım 2015",
+   "aciklama": "Net asgari ücret 949 lirayken MHP 1.400, CHP 1.500, HDP 1.800 lira vaat etti. AK Parti kasım seçimine 1.300 lira vaadiyle girdi; Ocak 2016'da asgari ücret 1.300 lira oldu.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "14:32"
+    }
+   ],
+   "id": "r418"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Asgari ücret desteği ve İşsizlik Sigortası Fonu",
+   "alt": "2027 için 1.270 TL'den 2.270 TL'ye",
+   "aciklama": "İşverene işçi başına verilen destek 2027 için yüzde 79 artırılacak; asgari ücret zammı yüzde 30. 2026'da bu destek yasa gereği İşsizlik Sigortası Fonu'ndan karşılandı. 2027'nin yasası bölüm kaydedildiğinde çıkmamıştı.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "16:02"
+    },
+    {
+     "id": "asgari-ucret",
+     "t": "16:19"
+    }
+   ],
+   "id": "r419"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "1989 Bahar Eylemleri",
+   "alt": "Mart–Mayıs 1989",
+   "aciklama": "Altı yüz bin kamu işçisinin sözleşmesi görüşülürken hükümet yüzde 40 dolayında zam önerdi. İşçiler çıplak ayakla yürüdü, sakal boykotu yaptı, topluca boşanma davası açtı; imzada ilk yılın zammı yüzde 140'ı buldu.",
+   "bolumler": [
+    {
+     "id": "asgari-ucret",
+     "t": "21:02"
+    }
+   ],
+   "link": "https://bianet.org/yazi/isci-sinifinin-ayaga-kalktigi-yillar-161305",
+   "id": "r420"
   }
  ]
 }
