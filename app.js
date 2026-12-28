@@ -1,4 +1,4 @@
-/* HEGEMON · tema düğmesi ve dizin süzgeci. Sayfalar derle.py ile üretilir; betik olmadan da okunur. */
+/* HEGEMON · tema düğmesi, sayfa içi oynatıcı ve dizin süzgeci. Sayfalar derle.py ile üretilir; betik olmadan da okunur. */
 (function () {
   "use strict";
   var kok = document.documentElement, tema = document.getElementById("tema");
@@ -9,6 +9,22 @@
     yaz();
   });
   yaz();
+
+  // Kapak tıklanınca oynatıcı bu sayfada açılır; YouTube'dan o ana kadar hiçbir şey yüklenmez.
+  [].forEach.call(document.querySelectorAll("a.oynat"), function (a) {
+    a.addEventListener("click", function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+      e.preventDefault();
+      var f = document.createElement("iframe");
+      f.title = a.getAttribute("aria-label").replace(/^[^:]*: /, "");
+      f.allow = "autoplay; encrypted-media; picture-in-picture; fullscreen";
+      f.allowFullscreen = true;
+      f.referrerPolicy = "strict-origin-when-cross-origin";
+      f.src = "https://www.youtube-nocookie.com/embed/" + encodeURIComponent(a.dataset.video) + "?autoplay=1&rel=0&hl=tr";
+      a.replaceWith(f);
+      f.focus();
+    });
+  });
 
   var liste = document.getElementById("liste");
   if (!liste) return;

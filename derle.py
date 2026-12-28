@@ -211,6 +211,15 @@ def kapak(b, kok, ilk=False):
             + ('fetchpriority="high">' if ilk else 'loading="lazy" decoding="async">'))
 
 
+def oynatici(b, kok):
+    """Bölüm sayfasının kapağı. Tıklanınca app.js yerine YouTube oynatıcısını koyar; betik yoksa YouTube'a gider."""
+    g = kapak(b, kok, True)
+    if not (b["youtube"] and b["id"] in GR["bolum"]):
+        return g
+    return (f'<a class="oynat"{git(b)} data-video="{esc(b["youtube"])}" aria-label="Videoyu bu sayfada oynat: {esc(b["baslik"])}">'
+            f'{g}<span aria-hidden="true"></span></a>')
+
+
 def kart(b, kok):
     n = sum(any(x["id"] == b["id"] for x in r["bolumler"]) for r in DB["referanslar"])
     return (f'<article class="kart"><div class="kres">{kapak(b, kok)}</div><p class="no">{b["no"]:02d}</p><div>'
@@ -312,7 +321,7 @@ def bolum(b):
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{b["no"]:02d}</b>{tarih(b["tarih"])} · {b["sure"]}</p>'
          f'<h1>{esc(b["baslik"])}</h1><p class="oz">{esc(b["ozet"])}</p>'
          f'<p class="dgm">{izle(b, "dugme")}<a class="dugme bos" href="#kaynakca">Tam kaynakça</a></p>{ust_atif(b)}</div>'
-         f'<div class="foto">{kapak(b, kok, True)}{KESIK}</div></section>'
+         f'<div class="foto">{oynatici(b, kok)}{KESIK}</div></section>'
          '<nav class="ara-nav" aria-label="Bu sayfada"><a href="#tam-kesit">Kesit</a><a href="#zaman">Zaman damgaları</a><a href="#kaynaklar">Geçenler</a><a href="#kaynakca">Kaynakça</a><a href="#gorseller">Görseller</a></nav>'
          '<section class="kesit" id="tam-kesit"><h2 class="gizli">Tam kesit</h2>')
     if k.get("tez"):

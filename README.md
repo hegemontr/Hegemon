@@ -2,7 +2,7 @@
 
 Canlı adres: https://hegemontr.github.io/Hegemon/
 
-Durağan HTML + CSS ve küçük bir betik; dış kütüphane, yazı tipi servisi ya da izleme kodu yok. GitHub Pages `main` dalının kökünden yayınlanır.
+Durağan HTML + CSS ve küçük bir betik; dış kütüphane, yazı tipi servisi ya da izleme kodu yok. YouTube oynatıcısı (youtube-nocookie.com) yalnız bölüm kapağına tıklanınca yüklenir. GitHub Pages `main` dalının kökünden yayınlanır.
 
 ## Dosyalar
 - `data.json`: Bölümler ve bütün referanslar (içeriğin tek kaynağı).
