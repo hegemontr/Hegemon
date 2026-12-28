@@ -38,6 +38,15 @@ def yt(b, t=None):
     return f"https://www.youtube.com/watch?v={b['youtube']}" + (f"&amp;t={sn(t)}s" if t else "")
 
 
+def git(b, t=None):
+    """Videoya giden bağlantının öznitelikleri; video kimliği henüz yoksa boş kalır, yazı bağlantısız görünür."""
+    return f' {DIS} href="{yt(b, t)}"' if b["youtube"] else ""
+
+
+def izle(b, sinif):
+    return f'<a class="{sinif}"{git(b)}>{"Videoyu izle" if b["youtube"] else "Video yayınlanınca burada"}</a>'
+
+
 def tarih(i):
     y, a, g = i.split("-")
     return f"{int(g)} {AY[int(a) - 1]} {y}"
@@ -139,7 +148,7 @@ def ref(r, kok, aktif=None, buyuk=False):
         if not aktif:
             z += f'<a class="et" href="{kok}{i}/" title="{esc(b["baslik"])}">Bölüm {b["no"]:02d}</a>'
         for t in sorted(ts, key=sn):
-            z += f'<a class="et z" {DIS} href="{yt(b, t)}" title="Videoda {t}">{t}</a>'
+            z += f'<a class="et z"{git(b, t)} title="Videoda {t}">{t}</a>'
     ad = f'<a href="{esc(r["link"])}" {DIS}>{esc(r["baslik"])}</a>' if r.get("link") else esc(r["baslik"])
     ozn = "" if aktif else f' data-k="{r["kat"]}" data-b="{" ".join(g)}"'
     H = "h4" if aktif else "h2"
@@ -277,7 +286,7 @@ def ana():
     say = {k: sum(r["kat"] == k for r in DB["referanslar"]) for k in KAT}
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{son["no"]:02d}</b>Son bölüm · {tarih(son["tarih"])}</p>'
          f'<h1>{esc(son["baslik"])}</h1><p class="tez">{esc(son["kesit"]["cevap"])}</p>'
-         f'<p class="dgm"><a class="dugme" href="{son["id"]}/">Bölüm dosyasını aç</a><a class="dugme bos" {DIS} href="{yt(son)}">Videoyu izle</a></p>{ust_atif(son)}</div>'
+         f'<p class="dgm"><a class="dugme" href="{son["id"]}/">Bölüm dosyasını aç</a>{izle(son, "dugme bos")}</p>{ust_atif(son)}</div>'
          f'<div class="foto">{kapak(son, "./", True)}{KESIK}</div></section>'
          f'<section class="bant"><h2>Önceki bölümler</h2><p class="giris">{esc(DB["kanal"]["aciklama"])}</p>'
          f'<div class="kartlar">{"".join(kart(b, "./") for b in diger)}</div></section>'
@@ -298,11 +307,11 @@ def bolum(b):
         return min([sn(x["t"]) for x in r["bolumler"] if x["id"] == b["id"] and x.get("t")] or [10 ** 9])
 
     def li(t, m):
-        return f'<li><a {DIS} href="{yt(b, t)}"><span>{t}</span>{esc(m)}</a></li>'
+        return f'<li><a{git(b, t)}><span>{t}</span>{esc(m)}</a></li>'
 
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{b["no"]:02d}</b>{tarih(b["tarih"])} · {b["sure"]}</p>'
          f'<h1>{esc(b["baslik"])}</h1><p class="oz">{esc(b["ozet"])}</p>'
-         f'<p class="dgm"><a class="dugme" {DIS} href="{yt(b)}">Videoyu izle</a><a class="dugme bos" href="#kaynakca">Tam kaynakça</a></p>{ust_atif(b)}</div>'
+         f'<p class="dgm">{izle(b, "dugme")}<a class="dugme bos" href="#kaynakca">Tam kaynakça</a></p>{ust_atif(b)}</div>'
          f'<div class="foto">{kapak(b, kok, True)}{KESIK}</div></section>'
          '<nav class="ara-nav" aria-label="Bu sayfada"><a href="#tam-kesit">Kesit</a><a href="#zaman">Zaman damgaları</a><a href="#kaynaklar">Geçenler</a><a href="#kaynakca">Kaynakça</a><a href="#gorseller">Görseller</a></nav>'
          '<section class="kesit" id="tam-kesit"><h2 class="gizli">Tam kesit</h2>')

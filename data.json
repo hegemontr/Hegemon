@@ -29,6 +29,316 @@
  ],
  "bolumler": [
   {
+   "id": "kuba-abd",
+   "no": 10,
+   "baslik": "21. Yüzyılın Vietnam'ı Küba mı Olacak?",
+   "tarih": "2026-12-28",
+   "sure": "24:35",
+   "youtube": "",
+   "ozet": "Bir Küba büyükelçisi, ülkesi saldırıya uğrarsa Amerika'nın karşısında yeni bir Vietnam bulacağını söyledi. Birkaç gün sonra Amerikan uçakları Havana Limanı'nı vurdu. Bölüm 1868'de bir şeker çiftliğinin çanından başlayıp Elbistan'da bir sağlık ocağına uzanıyor: on iki kişilik bir tekneye sığan seksen iki kişi, fenerini alıp ders vermeye giden on yaşında bir kız, okyanusu ters yönde geçenler ve gelmeyen uçağı bekleyen doktorlar.",
+   "kesit": {
+    "yuzey": "Haberler Amerika'nın şimdi ne yapacağını soruyor. Küba bu soruda yalnız başına gelecekleri bekleyen bir ada.",
+    "kurum": "Anayasaya konan geri dönme hakkı, tanınmayan hükümetler, 1960 tarihli Dışişleri notu, gemileri limanlardan uzak tutan yasa ve yakıt ablukası: araçlar değişiyor, amaç aynı kalıyor.",
+    "altyapi": "Şeker, elektrik ve toprak kimin elindeyse karar da onun elindeydi. Küba bu üçünü geri almaya her kalktığında bedel ödedi.",
+    "cevap": "Küba ne zaman kendi kararını verse Washington bedelini ödetiyor, ama onu bitiremiyor.",
+    "soru": "Küba'yı bitirmek için işgal gerekmeyebilir, onu yalnız bırakmak yeter. Küba yalnız mı kalacak?"
+   },
+   "itiraz": {
+    "baslik": "İtiraz: Krizin nedeni abluka değil, Küba'nın kendi yönetimi",
+    "metin": "Küba ekonomisi üzerine çalışan Hiram Marquetti Nodarse krizi tek nedene bağlamıyor, iç politikaların yetersizliğini de sayıyor. Videoda ülkesini hep eleştirmiş bir romancı, Leonardo Padura da değişim istiyor: \"Küba değişmeli, ama Trump değişmesi gerektiğini söylediği için değil, Kübalıların buna ihtiyacı olduğu için.\" Bebek ölümlerindeki artış 2026'daki yakıt ablukasından önce başladı, video bu artışı ona bağlamıyor. Ama ülkeyi parasız ve malsız bırakma kararı 1960 tarihli bir Amerikan belgesinde yazılı. Eleştiri Kübalıların hakkı, karar da."
+   },
+   "senaryolar": [],
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Bir büyükelçinin sözü"
+    },
+    {
+     "t": "1:12",
+     "baslik": "Elma ve şarkı"
+    },
+    {
+     "t": "2:38",
+     "baslik": "Çan bu kez avluya çağırıyor"
+    },
+    {
+     "t": "4:49",
+     "baslik": "Bayrağı var, kararı yok"
+    },
+    {
+     "t": "6:48",
+     "baslik": "On iki kişilik tekneye seksen iki kişi"
+    },
+    {
+     "t": "9:42",
+     "baslik": "Yedi tüfek, yüz bin fener"
+    },
+    {
+     "t": "13:13",
+     "baslik": "Kaderini paylaşmak"
+    },
+    {
+     "t": "16:51",
+     "baslik": "Göndermediler"
+    },
+    {
+     "t": "19:23",
+     "baslik": "Üç Vietnam"
+    },
+    {
+     "t": "21:50",
+     "baslik": "İkinci fırsat"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "1:02",
+     "metin": "Soru: Küba yeni bir Vietnam mı olacak, yoksa bu kez yalnız mı kalacak?"
+    },
+    {
+     "t": "1:34",
+     "metin": "1823: bir Amerikan dışişleri bakanı Küba'yı dalından düşecek bir elmaya benzetiyor."
+    },
+    {
+     "t": "2:38",
+     "metin": "1868: köleleri tarlaya çağıran çan bu kez özgürlük için çalıyor."
+    },
+    {
+     "t": "4:13",
+     "metin": "Martí: \"Canavarın içinde yaşadım, bağırsaklarını bilirim.\""
+    },
+    {
+     "t": "5:33",
+     "metin": "1902: bayrak Küba'nın, karar başkasının."
+    },
+    {
+     "t": "7:33",
+     "metin": "1928: Kolombiya'da muz grevi. Sabah meydanda dokuz ceset var, gerçek sayı bilinmiyor."
+    },
+    {
+     "t": "8:22",
+     "metin": "1948: Bogotá sokaklarında yirmi bir yaşında iki öğrenci, García Márquez ve Fidel Castro."
+    },
+    {
+     "t": "9:48",
+     "metin": "1956: dağda yedi tüfek."
+    },
+    {
+     "t": "11:36",
+     "metin": "1961: on yaşında bir kız, elinde fenerle ders vermeye gidiyor."
+    },
+    {
+     "t": "12:16",
+     "metin": "1961: Domuzlar Körfezi çıkarması üç günde eziliyor."
+    },
+    {
+     "t": "15:01",
+     "metin": "1975: Vietnam savaşı kazanıyor."
+    },
+    {
+     "t": "15:49",
+     "metin": "1975: köle gemilerinin geçtiği okyanus, bu kez ters yönde."
+    },
+    {
+     "t": "17:11",
+     "metin": "1990: Çernobil'in çocukları, kriz yıllarında da adada kalıyor."
+    },
+    {
+     "t": "17:41",
+     "metin": "2005: New Orleans için bekleyen 1.586 doktor geri çevriliyor."
+    },
+    {
+     "t": "20:15",
+     "metin": "1995: Hanoi'de McNamara'ya verilen tarih dersi."
+    },
+    {
+     "t": "22:11",
+     "metin": "2025: Vietnam'da iki aylık bağış hedefine otuz saatte varılıyor."
+    },
+    {
+     "t": "23:57",
+     "metin": "Büyükyapalak'tan Santa Clara'ya: \"Sıra bizde o zaman.\""
+    }
+   ],
+   "muzik": "Scott Buckley (CC BY 4.0) · Musopen kayıtları (kamu malı) · 1913 ve 1915 tarihli Havana plakları (Library of Congress) · Hegemon",
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "temel",
+      "baslik": "Temel kaynaklar",
+      "not": "Eserler, birincil belgeler, akademik çalışmalar, tanıklıklar ve haber kaynakları.",
+      "gruplar": [
+       {
+        "baslik": "Eser ve ana metin",
+        "ogeler": [
+         "Gabriel García Márquez, <i>Yüzyıllık Yalnızlık</i> (1967) · Nobel konuşması (1982): <a href=\"https://www.themarginalian.org/2015/10/23/gabriel-garcia-marquez-nobel-prize-acceptance-speech\">themarginalian.org/2015/10/23/gabriel-garcia-marquez-nobel-prize-acceptance-speech</a> · <i>Operación Carlota</i> (1977): <a href=\"https://ourhiddenhistory.neocities.org/2018/10/19/operation-carlota-by-gabriel-garcia-marquez.html\">ourhiddenhistory.neocities.org/2018/10/19/operation-carlota-by-gabriel-garcia-marquez.html</a>",
+         "José Martí, <i>Versos Sencillos</i> (1891) · <a href=\"https://thefreeverse.org/poem/jose-marti/versos-sencillos-iii/\">thefreeverse.org/poem/jose-marti/versos-sencillos-iii</a>. Dizenin çevirisi bize ait.",
+         "José Martí, Manuel Mercado'ya mektup, 18.05.1895 · <a href=\"https://www.counterpunch.org/2006/05/19/letter-to-manuel-mercado/\">counterpunch.org/2006/05/19/letter-to-manuel-mercado</a>",
+         "Ernesto Guevara, <i>Motosiklet Günlükleri</i> · Tricontinental'e mesaj (1967), İspanyolca: <a href=\"https://www.marxists.org/espanol/guevara/04_67.htm\">marxists.org/espanol/guevara/04_67.htm</a>",
+         "Nâzım Hikmet, <i>Saman Sarısı</i> (1961) · Küba yolculuğu: <a href=\"https://www.nazimhikmet.org.tr/es/nazim-hikmet/nazim-hikmet-y-cuba\">nazimhikmet.org.tr/es/nazim-hikmet/nazim-hikmet-y-cuba</a>",
+         "Errol Morris, <i>The Fog of War</i> (2003), döküm · <a href=\"https://errolmorris.com/film/fow_transcript.html\">errolmorris.com/film/fow_transcript.html</a>"
+        ]
+       },
+       {
+        "baslik": "Birincil belge",
+        "ogeler": [
+         "ABD Dışişleri notu, 06.04.1960 · FRUS 1958–60, VI, belge 499: <a href=\"https://history.state.gov/historicaldocuments/frus1958-60v06/d499\">history.state.gov/historicaldocuments/frus1958-60v06/d499</a>",
+         "CIA'nın Küba'nın işgali üzerine değerlendirmesi, 10.04.1962 · FRUS 1961–63, X, belge 322: <a href=\"https://history.state.gov/historicaldocuments/frus1961-63v10/d322\">history.state.gov/historicaldocuments/frus1961-63v10/d322</a>",
+         "CIA müfettişinin Domuzlar Körfezi raporu · FRUS 1961–63, X, belge 273a.",
+         "Platt maddesi, 1901–1903 · <a href=\"https://www.archives.gov/milestone-documents/platt-amendment\">archives.gov/milestone-documents/platt-amendment</a>",
+         "Cuban Electric Company kararı, CU-2578 · ABD Dış Talepler Tazminat Komisyonu (justice.gov).",
+         "Küba Demokrasi Yasası, 1992 · 22 U.S.C. 6005: <a href=\"https://www.law.cornell.edu/uscode/text/22/6005\">law.cornell.edu/uscode/text/22/6005</a>",
+         "Nelson Mandela, Matanzas konuşması, 26.07.1991 · <a href=\"https://themilitant.com/2013/7734/773449.html\">themilitant.com/2013/7734/773449.html</a>",
+         "Jorge Eliécer Gaitán, <i>El debate sobre las bananeras</i> (1929) · <a href=\"https://ia802707.us.archive.org/5/items/660033/Gait%C3%A1n.%20El%20debate%20sobre%20las%20bananeras.pdf\">archive.org</a>",
+         "Donald Trump'ın uçaktaki sözleri, 04.01.2026 · <a href=\"https://www.whitehouse.gov/videos/president-trump-gaggles-with-press-on-air-force-one-jan-4-2026/\">whitehouse.gov/videos/president-trump-gaggles-with-press-on-air-force-one-jan-4-2026</a>",
+         "Birleşmiş Milletler, abluka oylamaları · <a href=\"https://news.un.org/en/story/2025/10/1166213\">2025</a> · <a href=\"https://news.un.org/en/story/2026/10/1168694\">2026</a>"
+        ]
+       },
+       {
+        "baslik": "Akademik çalışmalar",
+        "ogeler": [
+         "Piero Gleijeses, <i>Shattered Hope: The Guatemalan Revolution and the United States, 1944–1954</i> (Princeton, 1992) · <a href=\"https://press.princeton.edu/node/27461\">press.princeton.edu/node/27461</a>",
+         "Piero Gleijeses, Küba'nın Afrika'daki varlığı üzerine · <a href=\"https://blog.oup.com/2016/12/cuba-intervention-africa-cold-war/\">OUP blogu</a> · <a href=\"https://lrb.co.uk/v26/n16/piero-gleijeses/a-bone-in-the-throat\">London Review of Books</a>",
+         "\"Social and Economic Aspects of Sugar Production in Cuba, 1880–1930\", <i>Latin American Research Review</i> · <a href=\"https://cambridge.org/core/journals/latin-american-research-review/article/social-and-economic-aspects-of-sugar-production-in-cuba-18801930/007E738893715B49FD0D1BED07BA798B\">cambridge.org</a>",
+         "Toronto Üniversitesi, <i>Visualizing the Americas</i>: 1928 katliamı · <a href=\"https://visualizingtheamericas.utm.utoronto.ca/1928-massacre-1\">visualizingtheamericas.utm.utoronto.ca/1928-massacre-1</a>",
+         "National Security Archive, Türkiye'deki Jupiter füzeleri · <a href=\"https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile\">nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile</a>",
+         "CEPR, ABD yaptırımları ve Küba'da bebek ölümleri · <a href=\"https://cepr.net/publications/us-sanctions-and-the-sharp-rise-in-infant-mortality-in-cuba/\">cepr.net/publications/us-sanctions-and-the-sharp-rise-in-infant-mortality-in-cuba</a>"
+        ]
+       },
+       {
+        "baslik": "Tanıklık",
+        "ogeler": [
+         "Rosa Hernández, okuma yazma kampanyasını anlatıyor · <a href=\"https://daily.jstor.org/rosa-hernandez-acosta-on-the-cuban-literacy-campaign\">JSTOR Daily</a>",
+         "Mehmet Genç ve Büyükyapalak köylüleri · <a href=\"https://haber.sol.org.tr/haber/marasli-koyluler-6-subatta-kubali-doktorlarin-yardim-elini-unutmadi-simdi-sira-bizde-409206\">soL, 06.05.2026</a>",
+         "Leonardo Padura · <a href=\"https://www.infobae.com/cultura/2026/05/02/leonardo-padura-en-buenos-aires-mi-madre-tiene-una-jubilacion-de-1500-pesos-cubanos-y-30-huevos-cuestan-3000/\">Infobae, 02.05.2026</a> · <a href=\"https://keyt.com/latino/cnn-spanish/2026/05/09/cuanto-tiempo-podria-cuba-soportar-esta-situacion-leonardo-padura-y-la-realidad-cubana-como-alimento-de-la-literatura\">CNN en Español, 09.05.2026</a>",
+         "Hanoi radyosunun İngilizce yayını, 1968 · <a href=\"https://vovworld.vn/en-US/vov-life-and-career/a-1968-english-broadcast-featuring-trinh-thi-ngo-on-vov-475347.vov\">VOV</a>"
+        ]
+       },
+       {
+        "baslik": "Tarih, bölüm bölüm",
+        "ogeler": [
+         "La Demajagua'nın çanı, 1868: <a href=\"https://en.wikipedia.org/wiki/Bell_of_La_Demajagua\">Wikipedia</a> · Henry Reeve: <a href=\"https://en.wikipedia.org/wiki/Henry_Reeve_%28soldier%29\">Wikipedia</a> · Calixto García: <a href=\"https://www.encyclopedia.com/history/educational-magazines/calixto-garcia\">encyclopedia.com</a>",
+         "Guiteras ve yüz günlük hükümet: <a href=\"https://en.wikipedia.org/wiki/One_Hundred_Days_Government\">Wikipedia</a> · <a href=\"https://en.wikipedia.org/wiki/Antonio_Guiteras\">Antonio Guiteras</a>",
+         "Granma teknesi: <a href=\"https://en.wikipedia.org/wiki/Granma_%28yacht%29\">Wikipedia</a> · Bogotá, 1948: <a href=\"https://www.lrb.co.uk/blog/2018/april/the-man-with-the-typewriter\">London Review of Books</a> · Cinco Palmas: <a href=\"https://nnoc.org/?p=4506\">nnoc.org</a>",
+         "Conrado Benítez: <a href=\"https://www.plenglish.com/news/2024/01/05/cuba-remembers-the-first-literacy-campaign-martyr/\">Prensa Latina</a> · okuma yazma kampanyası: <a href=\"https://en.wikipedia.org/wiki/Cuban_literacy_campaign\">Wikipedia</a>",
+         "Fidel Castro, Quảng Trị, 1973: <a href=\"https://en.vietnamplus.vn/fidel-castro-s-trip-to-quang-tri-symbol-of-vietnam-cuba-solidarity/138526.vnp\">VietnamPlus</a>",
+         "Çernobil çocukları: <a href=\"https://acento.com.do/bbc-news-mundo/los-ninos-de-chernobyl-en-cuba-la-historia-de-los-afectados-por-la-catastrofe-nuclear-ocurrida-hace-40-anos-que-recibieron-tratamiento-en-la-playa-de-tarara-9665098.html\">BBC Mundo</a> · New Orleans, 2005: <a href=\"https://peoplesdispatch.org/2025/08/28/20-years-since-katrina-how-the-us-refused-cuban-doctors-as-new-orleans-drowned/\">Peoples Dispatch</a> · Mario Terán: <a href=\"https://www.cubaheadlines.com/2007/10/04/6207/cuban_doctors_restore_sight_of_ches_killer.html\">cubaheadlines.com</a>, <a href=\"https://en.wikipedia.org/wiki/Mario_Ter%C3%A1n\">Wikipedia</a>"
+        ]
+       },
+       {
+        "baslik": "2026",
+        "ogeler": [
+         "Büyükelçi Víctor Cairo'nun sözü: <a href=\"https://www.prensa-latina.cu/2026/12/25/embajador-en-brasil-resalta-preparacion-de-cuba-para-su-defensa/\">Prensa Latina, 25.12.2026</a> · <a href=\"https://en.apa.az/america/ambassador-cuba-could-become-another-vietnam-for-us-544694\">APA</a>",
+         "Savaş gemisi, 24.12.2026: <a href=\"https://www.aljazeera.com/news/2026/12/26/us-warship-spotted-off-cuban-coast-as-fears-of-strike-grow\">Al Jazeera</a>",
+         "Havana Limanı saldırısı, 28.12.2026: <a href=\"https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba\">Al Jazeera</a> · <a href=\"https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike\">NPR</a> · <a href=\"https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404\">ABC Avustralya</a> · Küba'nın açıklaması: <a href=\"https://www.primerahora.com/noticias/mundo/notas/ataque-de-estados-unidos-contra-la-habana-deja-un-herido/\">EFE</a>, <a href=\"https://www.infobae.com/america/agencias/2026/12/28/diaz-canel-confirma-un-herido-y-danos-por-el-ataque-de-eeuu-contra-cuba-y-habla-de-golpe-limitado/\">Europa Press</a>",
+         "Türkiye'de sürgün iddiası: <a href=\"https://tr.euronews.com/2026/12/13/turkiyeye-surgun-teklifi-iddiasinin-ardindan-trumptan-kuba-mesaji\">Euronews Türkçe, 13.12.2026</a>",
+         "Venezuela'da öldürülen 32 Kübalı: <a href=\"https://www.yahoo.com/news/articles/bodies-32-cuban-officers-killed-132539415.html\">Yahoo News</a>",
+         "Yakıt ablukası ve elektrik: <a href=\"https://news.un.org/en/story/2026/06/1167671\">UN News, 08.06.2026</a> · BM uzmanlarının açıklaması: <a href=\"https://www.scoop.co.nz/stories/WO2602/S00141.htm\">OHCHR, Şubat 2026</a>",
+         "Göç ve nüfus, 2025: <a href=\"https://www.swissinfo.ch/spa/cerca-de-250.000-personas-emigraron-de-cuba-en-2025%2C-seg%C3%BAn-cifras-oficiales/91781384\">EFE / swissinfo</a> · <a href=\"https://www.arabnews.pk/node/2651891/world\">AFP / Arab News</a>",
+         "Vietnam'daki bağış kampanyası, 2025: <a href=\"https://vietnamnet.vn/en/over-20-million-raised-in-vietnam-to-aid-cuba-during-hardship-2452396.html\">VietnamNet</a> · Granma 2.0: <a href=\"https://www.aljazeera.com/news/2026/3/24/aid-flotilla-vessel-arrives-in-cuba-amid-us-driven-energy-crisis\">Al Jazeera, 24.03.2026</a>, <a href=\"https://bianet.org/haber/granma-2-0-filosu-insani-yardim-ile-kubaya-ulasti-318029\">Bianet</a>",
+         "Elbistan'daki Kübalı sağlık ekibi, 2023: <a href=\"https://haber.sol.org.tr/haber/kubali-doktorlar-deprem-bolgesinde-bizim-vatanimiz-insanliktir-bu-yuzden-buradayiz-366953\">soL, 25.02.2023</a> · <a href=\"https://hurriyetdailynews.com/cuban-medical-team-vows-to-continue-support-in-quake-zone-181118\">Hürriyet Daily News</a>",
+         "Santa Clara için güneş paneli kampanyası, 2026: <a href=\"https://haber.sol.org.tr/haber/kubaya-gunes-topluyoruz-ilk-konteynerler-yaz-basindan-itibaren-yola-cikiyor-409584\">soL</a> · <a href=\"https://medyascope.tv/2026/06/18/yener-orkunoglu-yazdi-kuba-ile-dayanisma-zamani-kubaya-gunes-topluyoruz/\">Medyascope</a>"
+        ]
+       },
+       {
+        "baslik": "Farklı görüş",
+        "ogeler": [
+         "Hiram Marquetti Nodarse, \"The Crisis of the Cuban Economy: Notes for an Evaluation\" (08.11.2025): krizi tek nedene bağlamıyor, iç ekonomi politikasının payını ablukanınkinden daha çok vurguluyor. <a href=\"https://horizontecubano.law.columbia.edu/news/crisis-cuban-economy-notes-evaluation\">horizontecubano.law.columbia.edu/news/crisis-cuban-economy-notes-evaluation</a>",
+         "42.263 kişilik çevrimiçi anket (Nisan–Mayıs 2026): katılanların yüzde 60,9'u Amerikan müdahalesini destekliyor. Katılım gönüllüydü ve katılanların yüzde 42'si ada dışındaydı, bu yüzden ülkeyi temsil etmiyor. <a href=\"https://en.cibercuba.com/noticias/2026-05-08-u1-e135253-s27061-nid328496-mayoria-cubanos-apoya-intervencion-militar-eeuu\">CiberCuba</a>",
+         "CIA'nın 1962 değerlendirmesi, Kübalıların çoğunun işgalde kenarda duracağını da öngörüyordu (belge 322)."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Notlar",
+      "not": "Videoda kısaltılan, yuvarlanan ya da kayıttan sonra kesinleşen bilgiler.",
+      "gruplar": [
+       {
+        "baslik": "Seslendirmede düzeltme",
+        "ogeler": [
+         "4:57: Romandaki görevli vali değil, hükümetin gönderdiği küçük bir memurdur. Seslendirmede \"vali\" deniyor, altyazıda doğrusu yazıyor."
+        ]
+       },
+       {
+        "baslik": "Kısaltılan sözler",
+        "ogeler": [
+         "Büyükelçinin sözü koşulludur ve videoda kısaltıldı: \"Cuba es un país que se va a convertir en un Vietnam para Estados Unidos si comete el genocidio de agredir a nuestro pueblo.\"",
+         "Miguel Díaz-Canel'in sözü (12.12.2026) daha uzun bir cümlenin parçası: \"ningún agresor encuentre rendición en esta Isla\".",
+         "Fidel Castro'nun Vietnam sözü (02.01.1966) ve \"bu savaşı kazandık\" sözü (18.12.1956) kaynaklarda farklı biçimlerde aktarılıyor; videoda özetlendi.",
+         "Nguyễn Cơ Thạch'ın sözleri, Robert McNamara'nın filmde anlattığı biçimiyle verildi."
+        ]
+       },
+       {
+        "baslik": "Sayılar",
+        "ogeler": [
+         "Göç: 245.264, 2025'in net göç kaybıdır; ayrılanların toplamı değildir.",
+         "Bebek ölümü: 2018'de binde 4, 2025'te 9,9; 2026 için açıklanan sayı 10,1. Artış 2026'daki yakıt ablukasından önce başladı.",
+         "On beş yumurta: 1.500 pesoluk aylık ve 3.000 pesoluk otuz yumurtadan yaptığımız hesap.",
+         "Şekerde Amerikan payı: 1913'te yüzde 37, 1920–21'de yüzde 54, 1924'te yüzde 63–64.",
+         "Platt maddesi oylaması: önce 15'e 14, sonra 16'ya 11.",
+         "BM oylaması: ablukaya karşı 2025'te 165, 2026'da 130 oy.",
+         "Elbistan'daki ekip: üç doktor, üç hemşire, bir epidemiyolog, bir psikolog.",
+         "1928'deki katliamda ölenlerin sayısı bilinmiyor; meydanda dokuz ceset bulundu."
+        ]
+       },
+       {
+        "baslik": "Güncellik",
+        "ogeler": [
+         "Bilgiler 28.12.2026 itibarıyladır. 28.12.2026 saldırısında Küba bir yaralı ve sınırlı hasar bildirdi, can kaybı açıklanmadı. Tesiste Amerika'yı tehdit eden dronlar yapıldığı Donald Trump'ın iddiasıdır; Miguel Díaz-Canel saldırıyı bütünüyle haksız, gerekçesini yalan saydı."
+        ]
+       },
+       {
+        "baslik": "Düzeltme politikası",
+        "ogeler": [
+         "Yayından sonra fark edilen olgusal hata ya da güncelliğini yitiren bilgi bu sayfada ve videonun sabit yorumunda tarihiyle yazılır."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görüntü, alıntı ve müzik",
+      "not": "Görüntüler kesildi, kırpıldı ve renk düzeltildi.",
+      "gruplar": [
+       {
+        "baslik": "Müzik",
+        "ogeler": [
+         "Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au",
+         "Parçalar: Undertow, Signal to Noise, Passage of Time, There Was a Time, Phoenix, Childhood, Helios, Decoherence, Filaments, Passage, Resolutions. Kısaltıldı, bazılarının tonu değiştirildi.",
+         "Klasik eserler: Musopen kayıtları, kamu malı. Antonín Dvořák, Yaylı Dörtlü No. 12 “Amerikan”, Lento · W. A. Mozart, Yaylı Dörtlü K. 465 “Uyumsuzluk”, giriş · Edvard Grieg, Peer Gynt, Åse’nin Ölümü · Felix Mendelssohn, Yaylı Dörtlü op. 80, Adagio · Aleksandr Borodin, Yaylı Dörtlü No. 2, Nocturne · Josef Suk, Aziz Václav Koraline Dair Düşünceler, op. 35a · Franz Schubert, Piyano Sonatı D. 959, Andantino.",
+         "Eski Havana plakları: Library of Congress, National Jukebox. “El mambí” (Luis Casas Romero), Orquesta de Luis Casas, Victor 65359, Mart 1913 · “El valle del Yumurí” (Miguel Faílde), Orquesta Antonio M. Romeu, Victor 67701, Ağustos 1915.",
+         "Afrika bölümü, çan vuruşları ve sessiz anlardaki yaylı zemin: Hegemon.",
+         "Gerçek sesler: Hanoi Radyosu’nun Amerikan askerlerine İngilizce yayını, “Hanoi Hannah” (Trịnh Thị Ngọ) olarak bilinen kayıt (Internet Archive), kısa alıntı · tüfek sesi: The Free Firearm Sound Library (CC0)."
+        ]
+       },
+       {
+        "baslik": "Görüntü",
+        "ogeler": [
+         "Universal Newsreel 1959–1962 (Internet Archive), Edison filmleri 1898–1899 ve “Panorama from the tower of Brooklyn Bridge”, American Mutoscope &amp; Biograph, 1899 (Library of Congress), Ford Animated Weekly 1919 ve ABD Deniz Kuvvetleri 1975 (Ulusal Arşiv), “About Bananas” 1935 (Prelinger), ABD Sahil Güvenlik 2005, Beyaz Saray 2026: kamu malı.",
+         "Roman Karmen, “Yanan Ada”, 1961 · Santiago Álvarez / ICAIC, “¡Muerte al invasor!”, 1961 ve “Hasta la victoria siempre”, 1967: kısa alıntı.",
+         "Uydu: Contains modified Copernicus Sentinel data 2026 · CSU/CIRA ve NOAA.",
+         "Fotoğraflar (Wikimedia Commons): José Martí, 1892 · Nguyễn Cơ Thạch, 1976, B. Verhoeff / Anefo (CC0) · Havana, 1994, “Nick” (CC BY 2.0) · Kübalı askerler, 1898, J. C. Hemment · García ve Ludlow, 1898 · Havana, 20 Mayıs 1902 · beşli hükümet, 1933 · grevin önderleri, 1928 · Jorge Eliécer Gaitán, 1948 · Brookes köle gemisi, 1788 · Robert McNamara, ABD ordusu · USS Hershel “Woody” Williams, 2020, ABD Deniz Kuvvetleri: kamu malı.",
+         "Belgeler: ABD Dışişleri notu, 6 Nisan 1960 · CIA notu, 10 Nisan 1962 · 1901 Küba anayasası, Platt maddesi.",
+         "Film, dizi ve oyun alıntıları: Soy Cuba (1964), Baba II (1974), La primera carga al machete (1969), Ülke ve Özgürlük (1995), Yüzyıllık Yalnızlık (2024, 2026), Motosiklet Günlükleri (2004), Che (2008), Call of Duty: Black Ops (2010; kayıt: the BMch), Spartaküs (1960), Mưa đỏ (2025), Un traductor (2018), Apocalypse Now (1979), Jacob’s Ladder (1990). Yorum ve inceleme amacıyla kısa alıntı.",
+         "Çizimler, haritalar ve animasyonlar: Hegemon."
+        ]
+       },
+       {
+        "baslik": "Kapak",
+        "ogeler": [
+         "Fidel Castro, Washington, 15 Nisan 1959, Warren K. Leffler, U.S. News &amp; World Report koleksiyonu · <a href=\"https://www.loc.gov/pictures/item/2004672759/\">Kongre Kütüphanesi</a>",
+         "Fidel Castro ve Ernesto Che Guevara, Alberto Korda, 1961."
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Hegemon · Küba ve ABD · kaynakça. Son güncelleme: 28.12.2026."
+   }
+  },
+  {
    "id": "asgari-ucret",
    "no": 9,
    "baslik": "Maaşınız Siz Yokken Pazarlık Edildi",
@@ -9503,6 +9813,272 @@
    ],
    "link": "https://bianet.org/yazi/isci-sinifinin-ayaga-kalktigi-yillar-161305",
    "id": "r420"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Yüzyıllık Yalnızlık",
+   "alt": "Gabriel García Márquez · 1967",
+   "aciklama": "Bir köyün, Macondo'nun romanı. Hükümetin mavi boya emri, muz işçilerinin katliamı ve ikinci fırsatı olmayan soylar videonun iskeletini kuruyor.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "4:49"
+    },
+    {
+     "id": "kuba-abd",
+     "t": "21:27"
+    }
+   ],
+   "id": "r421"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Versos Sencillos",
+   "alt": "José Martí · 1891",
+   "aciklama": "Guantanamera'nın sözleri bu şiirlerden geliyor. Videodaki dizenin çevirisi bize ait.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "3:35"
+    },
+    {
+     "id": "kuba-abd",
+     "t": "3:40"
+    }
+   ],
+   "link": "https://thefreeverse.org/poem/jose-marti/versos-sencillos-iii/",
+   "id": "r422"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Tricontinental'e mesaj",
+   "alt": "Ernesto Guevara · 1967",
+   "aciklama": "Vietnam'ı arenada tek başına dövüşen bir gladyatöre benzettiği metin. \"Kader\" için seçtiği sözcük Martí'ninkiyle aynı: suerte.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "13:59"
+    }
+   ],
+   "link": "https://www.marxists.org/espanol/guevara/04_67.htm",
+   "id": "r423"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Shattered Hope",
+   "alt": "Piero Gleijeses · Princeton, 1992",
+   "aciklama": "1954 Guatemala darbesinin temel incelemesi. Darbeyi yalnız muz şirketine bağlamıyor, komünizm korkusunu da hesaba katıyor.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "8:40"
+    }
+   ],
+   "link": "https://press.princeton.edu/node/27461",
+   "id": "r424"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Fog of War",
+   "alt": "Errol Morris · 2003 · belgesel",
+   "aciklama": "Robert McNamara, Hanoi'de eski dışişleri bakanı Nguyễn Cơ Thạch'la konuşmasını burada anlatıyor.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "20:08"
+    }
+   ],
+   "link": "https://errolmorris.com/film/fow_transcript.html",
+   "id": "r425"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "ABD Dışişleri notu, 6 Nisan 1960",
+   "alt": "FRUS 1958–60, VI, belge 499",
+   "aciklama": "Kübalıların çoğunun Castro'yu desteklediğini kabul ediyor, sonra bu desteğin açlık ve umutsuzlukla nasıl kırılacağını anlatıyor.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "10:37"
+    },
+    {
+     "id": "kuba-abd",
+     "t": "18:42"
+    }
+   ],
+   "link": "https://history.state.gov/historicaldocuments/frus1958-60v06/d499",
+   "id": "r426"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "CIA'nın işgal değerlendirmesi, 1962",
+   "alt": "FRUS 1961–63, X, belge 322",
+   "aciklama": "Küba hükümeti hızla devrilebilir, sonra gerilla savaşı ve uzun bir işgal gelir. Belge, Kübalıların çoğunun kenarda duracağını da öngörüyor.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "13:28"
+    },
+    {
+     "id": "kuba-abd",
+     "t": "19:33"
+    }
+   ],
+   "link": "https://history.state.gov/historicaldocuments/frus1961-63v10/d322",
+   "id": "r427"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Platt maddesi",
+   "alt": "1901–1903",
+   "aciklama": "Küba'nın ilk anayasasına Amerikan ordusunun koydurduğu, istediği zaman geri dönme hakkı.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "5:23"
+    }
+   ],
+   "link": "https://www.archives.gov/milestone-documents/platt-amendment",
+   "id": "r428"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Mandela, Matanzas konuşması",
+   "alt": "26 Temmuz 1991",
+   "aciklama": "Nelson Mandela'nın hapisten çıktıktan sonra Küba'da yaptığı konuşma.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "16:30"
+    }
+   ],
+   "link": "https://themilitant.com/2013/7734/773449.html",
+   "id": "r429"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Birleşmiş Milletler abluka oylaması",
+   "alt": "2025 ve 2026",
+   "aciklama": "Ablukaya karşı oy 2025'te 165, 2026'da 130.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "20:42"
+    }
+   ],
+   "link": "https://news.un.org/en/story/2026/10/1168694",
+   "id": "r430"
+  },
+  {
+   "kat": "isim",
+   "baslik": "José Martí",
+   "alt": "Şair, 1853–1895",
+   "aciklama": "Küba'nın ikinci bağımsızlık savaşını New York'ta sürgündeyken hazırladı, döndükten kısa süre sonra vuruldu.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "3:32"
+    }
+   ],
+   "id": "r431"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Henry Reeve",
+   "alt": "Brooklynli gönüllü, ölümü 1876",
+   "aciklama": "On dokuz yaşında, İspanyolca bilmeden Küba'nın savaşına katıldı. Kübalı doktorların afet tugayı onun adını taşıyor.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "3:18"
+    }
+   ],
+   "link": "https://en.wikipedia.org/wiki/Henry_Reeve_%28soldier%29",
+   "id": "r432"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Antonio Guiteras",
+   "alt": "Bakan, 1906–1935",
+   "aciklama": "Yirmi yedi yaşında Amerikan elektrik şirketinin yönetimini devlete aldı.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "5:54"
+    }
+   ],
+   "link": "https://en.wikipedia.org/wiki/Antonio_Guiteras",
+   "id": "r433"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Rosa Hernández",
+   "alt": "Okuma yazma kampanyasının gönüllüsü",
+   "aciklama": "Kampanyanın en küçüklerindendi. Feneri ve isli burnunu yıllar sonra kendisi anlattı.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "11:25"
+    }
+   ],
+   "link": "https://daily.jstor.org/rosa-hernandez-acosta-on-the-cuban-literacy-campaign",
+   "id": "r434"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Leonardo Padura",
+   "alt": "Romancı",
+   "aciklama": "Ülkesini eleştiren ve adada yaşamayı sürdüren yazar. Videodaki sözü 2026 baharından.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "18:53"
+    }
+   ],
+   "link": "https://www.infobae.com/cultura/2026/05/02/leonardo-padura-en-buenos-aires-mi-madre-tiene-una-jubilacion-de-1500-pesos-cubanos-y-30-huevos-cuestan-3000/",
+   "id": "r435"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Türkiye'deki Jupiter füzeleri",
+   "alt": "1962",
+   "aciklama": "Füze krizi, Türkiye'deki Amerikan füzelerinin de çekilmesini içeren gizli bir anlaşmayla bitti.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "13:16"
+    }
+   ],
+   "link": "https://nsarchive.gwu.edu/briefing-book/cuban-missile-crisis-nuclear-vault/2023-04-20/jupiter-missiles-and-cuban-missile",
+   "id": "r436"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Nâzım Hikmet Havana'da",
+   "alt": "1961",
+   "aciklama": "Saman Sarısı'nda ressam arkadaşından Küba'nın da resmini ister.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "12:53"
+    }
+   ],
+   "link": "https://www.nazimhikmet.org.tr/es/nazim-hikmet/nazim-hikmet-y-cuba",
+   "id": "r437"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Büyükyapalak'taki sağlık ekibi",
+   "alt": "Elbistan, Şubat 2023",
+   "aciklama": "Üç doktor, üç hemşire, bir epidemiyolog ve bir psikolog, depremden sonra köyün sağlık ocağında çalıştı.",
+   "bolumler": [
+    {
+     "id": "kuba-abd",
+     "t": "23:36"
+    }
+   ],
+   "link": "https://hurriyetdailynews.com/cuban-medical-team-vows-to-continue-support-in-quake-zone-181118",
+   "id": "r438"
   }
  ]
 }
