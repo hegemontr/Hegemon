@@ -17,6 +17,7 @@ AY = "Ocak Şubat Mart Nisan Mayıs Haziran Temmuz Ağustos Eylül Ekim Kasım A
 BOLUM = {b["id"]: b for b in DB["bolumler"]}
 KAT = {k["id"]: k["ad"] for k in DB["kategoriler"]}
 DIS = 'target="_blank" rel="noopener"'
+ABONE = f'<a class="dugme bos" {DIS} href="https://www.youtube.com/@Hegemontr?sub_confirmation=1">Kanala abone ol</a>'
 
 
 def esc(s):
@@ -280,7 +281,8 @@ def sayfa(yol, baslik, acik, govde, nav="", og="ana", noindex=False, ld=None, be
 {govde}
 </main>
 <footer class="dip"><p><strong>HEGEMON</strong> Yüzeyin altında, kurumun içinde, altyapıda.</p>
-<p>Fark ettiğiniz bir hata varsa videonun altına yazın; düzeltmeler sabit yorumda ve açıklamada tarihiyle yer alır.</p></footer>
+<p>Fark ettiğiniz bir hata varsa videonun altına yazın; düzeltmeler sabit yorumda ve açıklamada tarihiyle yer alır.</p>
+<p class="dgm">{ABONE}</p></footer>
 <script src="{kok}{surum('app.js')}" defer></script>
 </body>
 </html>
@@ -295,7 +297,7 @@ def ana():
     say = {k: sum(r["kat"] == k for r in DB["referanslar"]) for k in KAT}
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{son["no"]:02d}</b>Son bölüm · {tarih(son["tarih"])}</p>'
          f'<h1>{esc(son["baslik"])}</h1><p class="tez">{esc(son["kesit"]["cevap"])}</p>'
-         f'<p class="dgm"><a class="dugme" href="{son["id"]}/">Bölüm dosyasını aç</a>{izle(son, "dugme bos")}</p>{ust_atif(son)}</div>'
+         f'<p class="dgm"><a class="dugme" href="{son["id"]}/">Bölüm dosyasını aç</a>{izle(son, "dugme bos")}{ABONE}</p>{ust_atif(son)}</div>'
          f'<div class="foto">{kapak(son, "./", True)}{KESIK}</div></section>'
          f'<section class="bant"><h2>Önceki bölümler</h2><p class="giris">{esc(DB["kanal"]["aciklama"])}</p>'
          f'<div class="kartlar">{"".join(kart(b, "./") for b in diger)}</div></section>'
@@ -320,7 +322,7 @@ def bolum(b):
 
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{b["no"]:02d}</b>{tarih(b["tarih"])} · {b["sure"]}</p>'
          f'<h1>{esc(b["baslik"])}</h1><p class="oz">{esc(b["ozet"])}</p>'
-         f'<p class="dgm">{izle(b, "dugme")}<a class="dugme bos" href="#kaynakca">Tam kaynakça</a></p>{ust_atif(b)}</div>'
+         f'<p class="dgm">{izle(b, "dugme")}<a class="dugme bos" href="#kaynakca">Tam kaynakça</a>{ABONE}</p>{ust_atif(b)}</div>'
          f'<div class="foto">{oynatici(b, kok)}{KESIK}</div></section>'
          '<nav class="ara-nav" aria-label="Bu sayfada"><a href="#tam-kesit">Kesit</a><a href="#zaman">Zaman damgaları</a><a href="#kaynaklar">Geçenler</a><a href="#kaynakca">Kaynakça</a><a href="#gorseller">Görseller</a></nav>'
          '<section class="kesit" id="tam-kesit"><h2 class="gizli">Tam kesit</h2>')
@@ -369,7 +371,7 @@ def dizin():
     g = ('<section class="bant"><h1>Kaynak ve isim dizini</h1><p class="giris">Bütün bölümlerde geçen kitaplar, makaleler, kişiler, filmler, oyunlar, arşiv kayıtları ve veriler. Zaman etiketi videoyu o andan açar.</p>'
          f'<form class="arac" id="arac" role="search"><label for="ara">Dizinde ara</label><input id="ara" type="search" placeholder="Hayek, Sulukule, Tetris…" autocomplete="off">{f}</form>'
          f'<p class="kun" id="say" aria-live="polite">{len(R)} kayıt</p><ul class="refler" id="liste">' + "".join(ref(r, "../") for r in R)
-         + '</ul><p id="yok" hidden>Bu aramaya uyan kayıt yok.</p></section>' + atiflar([a for a in (resim(r, False, "../")[2] for r in R) if a]))
+         + '</ul><p class="dgm"><button type="button" class="dugme bos" id="daha" hidden>Daha fazla göster</button></p><p id="yok" hidden>Bu aramaya uyan kayıt yok.</p></section>' + atiflar([a for a in (resim(r, False, "../")[2] for r in R) if a]))
     sayfa("dizin/index.html", "Kaynak ve isim dizini · HEGEMON",
           "Hegemon videolarında geçen bütün kitaplar, kişiler, filmler, arşiv kayıtları ve veriler; her biri videodaki anına bağlı.", g, "dizin")
 

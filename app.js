@@ -37,6 +37,7 @@
     return { e: e, m: sade(e.textContent), k: e.dataset.k, b: e.dataset.b.split(" ") };
   });
   var q = new URLSearchParams(location.search), kat = q.get("kat") || "";
+  var ADIM = 40, sinir = ADIM, daha = document.getElementById("daha");  // liste parça parça açılır; arama hepsine bakar
   ara.value = q.get("q") || "";
   sec.value = q.get("b") || "";
   if (sec.selectedIndex < 0) sec.value = "";
@@ -45,11 +46,13 @@
     kart.forEach(function (c) {
       var u = (!kat || c.k === kat) && (!sec.value || c.b.indexOf(sec.value) > -1) &&
         t.every(function (x) { return c.m.indexOf(x) > -1; });
-      c.e.hidden = !u;
       if (u) n++;
+      c.e.hidden = !u || n > sinir;
     });
     dug.forEach(function (d) { d.setAttribute("aria-pressed", d.dataset.kat === kat); });
     say.textContent = n + " kayıt";
+    daha.hidden = n <= sinir;
+    daha.textContent = "Daha fazla göster (" + (n - sinir) + ")";
     document.getElementById("yok").hidden = n > 0;
     if (kat) p.set("kat", kat);
     if (sec.value) p.set("b", sec.value);
@@ -57,9 +60,17 @@
     p = p.toString();
     history.replaceState(null, "", p ? "?" + p : location.pathname);
   }
-  dug.forEach(function (d) { d.addEventListener("click", function () { kat = d.dataset.kat; ciz(); }); });
-  ara.addEventListener("input", ciz);
-  sec.addEventListener("change", ciz);
+  function bas() { sinir = ADIM; ciz(); }
+  dug.forEach(function (d) { d.addEventListener("click", function () { kat = d.dataset.kat; bas(); }); });
+  ara.addEventListener("input", bas);
+  sec.addEventListener("change", bas);
+  daha.addEventListener("click", function () {
+    var ilk = kart.filter(function (c) { return !c.e.hidden; }).length;
+    sinir += ADIM * 2;
+    ciz();
+    var y = kart.filter(function (c) { return !c.e.hidden; })[ilk];
+    if (y) { y.e.tabIndex = -1; y.e.focus({ preventScroll: true }); }
+  });
   document.getElementById("arac").addEventListener("submit", function (e) { e.preventDefault(); });
   ciz();
 })();

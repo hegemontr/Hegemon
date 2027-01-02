@@ -24,7 +24,7 @@
 }
 
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:24px;-webkit-text-size-adjust:100%}
+html{scroll-padding-top:66px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--zemin);color:var(--yazi);font:17px/1.6 var(--govde);overflow-x:clip}
 img{display:block;max-width:100%;height:auto}
 a{color:var(--bag);text-underline-offset:3px;text-decoration-thickness:1px}
@@ -79,6 +79,10 @@ h2{font-size:clamp(28px,3vw,40px);margin-bottom:18px}
 .dugme{font:600 19px/46px var(--baslik);padding:0 20px;background:var(--krem);color:var(--murekkep);text-decoration:none;border:1px solid var(--krem)}
 .dugme.bos{background:none;color:var(--yazi);border-color:var(--yazi)}
 .dugme:hover{text-decoration:underline}
+button.dugme{cursor:pointer;border-radius:0}
+#liste+.dgm{margin-top:32px}
+.dip .dgm{margin-top:18px}
+.dip .dugme{color:#f5f2ec;border-color:#f5f2ec}
 [data-theme=light] .dugme:not(.bos){background:#211403;color:#f5f2ec;border-color:#211403}
 
 /* Bölüm kartları */
@@ -97,7 +101,7 @@ h2{font-size:clamp(28px,3vw,40px);margin-bottom:18px}
 .katlar b{display:block;font:400 64px/1 var(--sayi)}
 .katlar a:hover{text-decoration:underline}
 
-.ara-nav{display:flex;gap:26px;overflow-x:auto;padding:0 var(--yan);background:var(--dip);font:600 18px/50px var(--baslik)}
+.ara-nav{position:sticky;top:0;z-index:6;display:flex;gap:26px;overflow-x:auto;padding:0 var(--yan);background:var(--dip);font:600 18px/50px var(--baslik)}
 .ara-nav a{flex:none;color:#f5f2ec;text-decoration:none}
 .ara-nav a:hover{text-decoration:underline}
 
