@@ -35,6 +35,8 @@ h1,h2,h3,h4,p,ul,ol,dl,dd{margin:0}
 ul,ol{padding:0}
 h1,h2,h3{font:600 1em/1.08 var(--baslik);text-wrap:balance}
 h1{font-size:clamp(34px,4.6vw,60px)}
+.eser{display:block;margin-top:.3em;font-size:.6em;color:var(--krem)}
+[data-theme=light] .eser{color:var(--soluk)}
 h2{font-size:clamp(28px,3vw,40px);margin-bottom:18px}
 .atla,.gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .atla:focus{width:auto;height:auto;clip-path:none;z-index:9;padding:12px;background:var(--krem);color:var(--murekkep)}
@@ -174,6 +176,8 @@ button.dugme{cursor:pointer;border-radius:0}
 #say{margin-bottom:22px}
 .bant>h1{margin-bottom:16px}
 
+/* Bölüm sayfasında özet uzunsa kapak ilk ekranda durur, okurken eşlik eder */
+@media(min-width:761px){.yazi:has(.oz)+.foto{align-items:start;padding-top:clamp(40px,14vh,130px)}.yazi:has(.oz)+.foto>:not(svg){position:sticky;top:84px}}
 @media(max-width:760px){
   body{font-size:16.5px}
   .acilis{grid-template-columns:minmax(0,1fr);min-height:0}

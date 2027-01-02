@@ -106,6 +106,12 @@ def gorsel_kaydi(r):
             return GR["kayit"][k]
 
 
+def baslik(b):
+    """Başlıkta " | " varsa ikinci yarı (eserin adı) ayrı satırda, küçük yazılır."""
+    a, _, e = b["baslik"].partition(" | ")
+    return esc(a) + (f' <span class="eser">{esc(e)}</span>' if e else "")
+
+
 def yuz(r):
     """Fotoğrafı olmayan kayıt için yazıyla kurulan kart yüzü."""
     m = re.search(r"%\d+", r["baslik"]) or re.search(r"\b1[5-9]\d\d\b|\b20\d\d\b", r["alt"] + " " + r["baslik"])
@@ -224,7 +230,7 @@ def oynatici(b, kok):
 def kart(b, kok):
     n = sum(any(x["id"] == b["id"] for x in r["bolumler"]) for r in DB["referanslar"])
     return (f'<article class="kart"><div class="kres">{kapak(b, kok)}</div><p class="no">{b["no"]:02d}</p><div>'
-            f'<h3><a href="{kok}{b["id"]}/">{esc(b["baslik"])}</a></h3><p class="tez">{esc(b["kesit"]["cevap"])}</p>'
+            f'<h3><a href="{kok}{b["id"]}/">{baslik(b)}</a></h3><p class="tez">{esc(b["kesit"]["cevap"])}</p>'
             f'<p class="kun">{tarih(b["tarih"])} · {b["sure"]} · {n} kayıt</p></div></article>')
 
 
@@ -296,7 +302,7 @@ def ana():
     son, *diger = DB["bolumler"]
     say = {k: sum(r["kat"] == k for r in DB["referanslar"]) for k in KAT}
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{son["no"]:02d}</b>Son bölüm · {tarih(son["tarih"])}</p>'
-         f'<h1>{esc(son["baslik"])}</h1><p class="tez">{esc(son["kesit"]["cevap"])}</p>'
+         f'<h1>{baslik(son)}</h1><p class="tez">{esc(son["kesit"]["cevap"])}</p>'
          f'<p class="dgm"><a class="dugme" href="{son["id"]}/">Bölüm dosyasını aç</a>{izle(son, "dugme bos")}{ABONE}</p>{ust_atif(son)}</div>'
          f'<div class="foto">{kapak(son, "./", True)}{KESIK}</div></section>'
          f'<section class="bant"><h2>Önceki bölümler</h2><p class="giris">{esc(DB["kanal"]["aciklama"])}</p>'
@@ -321,7 +327,7 @@ def bolum(b):
         return f'<li><a{git(b, t)}><span>{t}</span>{esc(m)}</a></li>'
 
     g = (f'<section class="acilis"><div class="yazi"><p class="kun"><b class="no">{b["no"]:02d}</b>{tarih(b["tarih"])} · {b["sure"]}</p>'
-         f'<h1>{esc(b["baslik"])}</h1><p class="oz">{esc(b["ozet"])}</p>'
+         f'<h1>{baslik(b)}</h1><p class="oz">{esc(b["ozet"])}</p>'
          f'<p class="dgm">{izle(b, "dugme")}<a class="dugme bos" href="#kaynakca">Tam kaynakça</a>{ABONE}</p>{ust_atif(b)}</div>'
          f'<div class="foto">{oynatici(b, kok)}{KESIK}</div></section>'
          '<nav class="ara-nav" aria-label="Bu sayfada"><a href="#tam-kesit">Kesit</a><a href="#zaman">Zaman damgaları</a><a href="#kaynaklar">Geçenler</a><a href="#kaynakca">Kaynakça</a><a href="#gorseller">Görseller</a></nav>'
