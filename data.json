@@ -29,6 +29,454 @@
  ],
  "bolumler": [
   {
+   "id": "disco-elysium",
+   "no": 11,
+   "baslik": "Bir Ülke Depresyona Girebilir mi?",
+   "tarih": "2027-01-03",
+   "sure": "29:38",
+   "youtube": "",
+   "ozet": "Disco Elysium'da hafızasını kaybetmiş bir dedektif, hiçbir şeyi unutamayan bir şehirde uyanır. Bölüm bu ikisini tek bir sorunun iki yüzü olarak okuyor: tutulamamış bir yas. Freud'un yas ile melankoli ayrımından yola çıkıp 1871 Paris'ine, Sovyetler Birliği dağılırken özelleştirilen işyerlerine, gece ikide telefona bakan bir insana ve bizim soframızda yarım kalan iki cümleye uzanıyor: Balkanlar'dan kalan \"bizim orada\" ile 12 Eylül'den kalan \"siyasete bulaşma\". Vardığı yer Walter Benjamin'in tarih meleği ve bir meydandaki boş kaide. Disco Elysium'un sonu hakkında sürprizbozan içerir.",
+   "kesit": {
+    "yuzey": "Hafızasını yitirmiş, yorgun bir adam. Dışarıdan bakınca bir dedektif hikâyesi, içeriden bakınca kişisel bir başarısızlık.",
+    "kurum": "Geçmişi kimin anlatacağına karar verenler: anıtı diken, sokağa isim veren, ders kitabını yazan kurumlar.",
+    "altyapi": "Kaybı birlikte taşımayı sağlayan yapıların sökülmesi: işyeri, sendika lokali, mahalle, dernek, kahve.",
+    "cevap": "Yası tutulamayan kayıp ortadan kalkmaz; insanın içine taşınır ve orada kişisel bir yetersizlik gibi yaşanır.",
+    "soru": "Yas, onu taşıyacak yapılar olmadan tutulabilir mi, yoksa yas tutmak o yapıları yeniden kurmakla mı başlar?"
+   },
+   "itiraz": {
+    "baslik": "En güçlü itiraz: Belki de şişedir",
+    "metin": "Bölüm dört tanık dinliyor. Nietzsche unutmayı övüyor: geçmişi çiğneyip duran, bugünün mezar kazıcısı olur. Hekim acının bedende, belki kalıtımda olduğunu söylüyor ve haklı olabilir; depresyon tedavisi olan bir hastalıktır. İktisatçılar Rusya'daki ölümlerin nedeninde anlaşamıyor: Stuckler ve arkadaşları hızlı özelleştirmeyi, Earle ve Gehlbach her ülkenin kendi eğilimi hesaba katılınca zayıflayan bir bağı, Bhattacharya ve arkadaşları ise alkol karşıtı kampanyanın bitişini gösteriyor; son çalışma krizin yaklaşık üçte biri ile yarısını buna bağlıyor. Son tanık soldan geliyor: Wendy Brown'a göre yenilgisine, onu aşma ihtimalinden daha çok bağlanan kişi yasın içinde oturuyordur. Bölümün vardığı yer: tanıkların hiçbiri yalan söylemiyor, ama hiçbiri kaybın adını ve onun kiminle taşındığını sormuyor. Şişe insanların nasıl öldüğünü anlatır, neyi kaybettiğini anlatmaz."
+   },
+   "senaryolar": [],
+   "bolumler": [
+    {
+     "t": "0:00",
+     "baslik": "Uyanış"
+    },
+    {
+     "t": "1:15",
+     "baslik": "Yas ve melankoli"
+    },
+    {
+     "t": "3:38",
+     "baslik": "Hiçbir şeyi unutamayan şehir"
+    },
+    {
+     "t": "7:49",
+     "baslik": "Limandaki grev"
+    },
+    {
+     "t": "12:34",
+     "baslik": "\"Sorun sende\""
+    },
+    {
+     "t": "15:10",
+     "baslik": "Tanıklar"
+    },
+    {
+     "t": "17:48",
+     "baslik": "Bizde: yitirilen memleket"
+    },
+    {
+     "t": "20:30",
+     "baslik": "12 Eylül ve Fatsa"
+    },
+    {
+     "t": "23:18",
+     "baslik": "Sofrada yarım kalan cümle"
+    },
+    {
+     "t": "25:12",
+     "baslik": "Tarihin meleği"
+    },
+    {
+     "t": "27:58",
+     "baslik": "Boş kaide"
+    }
+   ],
+   "anlar": [
+    {
+     "t": "0:37",
+     "metin": "Adam hiçbir şey hatırlamıyor; şehir hiçbir şeyi unutamıyor."
+    },
+    {
+     "t": "0:48",
+     "metin": "Tez: unutmak ile saplanıp kalmak aynı hastalığın iki yüzü."
+    },
+    {
+     "t": "2:09",
+     "metin": "Yas çalışması: insan, kaybettiğine bağlandığı ipleri tek tek çözer."
+    },
+    {
+     "t": "2:57",
+     "metin": "Şikâyet, adresini şaşırmış bir ithamdır."
+    },
+    {
+     "t": "4:20",
+     "metin": "Revachol'ün meydanı: patlama ânında dondurulmuş kral."
+    },
+    {
+     "t": "4:31",
+     "metin": "Dört siyasi yol, aynı kaybın etrafında dönen dört cevap."
+    },
+    {
+     "t": "5:31",
+     "metin": "Paris, 1871: yetmiş iki gün süren Komün."
+    },
+    {
+     "t": "5:54",
+     "metin": "28 Mayıs 1871: Père-Lachaise'de duvarın dibinde yüz kırk yedi kişi."
+    },
+    {
+     "t": "6:13",
+     "metin": "Kazananın yası: Sacré-Cœur."
+    },
+    {
+     "t": "7:08",
+     "metin": "Benjamin: düşman kazanırsa ölüler bile güvende olmayacak."
+    },
+    {
+     "t": "8:58",
+     "metin": "2019: bin adet satan bir romandan dört ödüllü bir oyuna."
+    },
+    {
+     "t": "10:03",
+     "metin": "The Lancet, 2009: yirmi beş ülke, özelleştirme ve ölüm oranları."
+    },
+    {
+     "t": "11:05",
+     "metin": "Kavram: umutsuzluk ölümleri."
+    },
+    {
+     "t": "11:28",
+     "metin": "Kavram: kapitalist gerçekçilik."
+    },
+    {
+     "t": "11:55",
+     "metin": "Kavram: stresin özelleştirilmesi."
+    },
+    {
+     "t": "13:00",
+     "metin": "Suçluluktan yetersizliğe: \"Buna iznim var mı?\"dan \"Bunu yapabilir miyim?\"e."
+    },
+    {
+     "t": "14:22",
+     "metin": "Aynı yüz kişi: bir kapının önünde ya da yüz ayrı evde."
+    },
+    {
+     "t": "15:20",
+     "metin": "Dört tanık: filozof, hekim, iktisatçı ve kaybedenlerden biri."
+    },
+    {
+     "t": "17:00",
+     "metin": "Üçüncü tanık: belki de şişedir."
+    },
+    {
+     "t": "18:12",
+     "metin": "Lozan, 1923: mübadele ve iki memleketli insanlar."
+    },
+    {
+     "t": "19:30",
+     "metin": "Bir dedenin bitiremediği cümle: \"bizim orada\"."
+    },
+    {
+     "t": "19:46",
+     "metin": "Kavram: Sevr sendromu ve sınırı."
+    },
+    {
+     "t": "20:30",
+     "metin": "12 Eylül 1980: sabaha karşı okunan bildiri."
+    },
+    {
+     "t": "22:02",
+     "metin": "Fatsa: on bir bölge, on bir komite, dokuz ay."
+    },
+    {
+     "t": "22:31",
+     "metin": "Gerekçe vatandan söz eder; uygulanan program ise ücretten."
+    },
+    {
+     "t": "23:13",
+     "metin": "Sofrada ikinci cümle: siyasete bulaşma."
+    },
+    {
+     "t": "24:34",
+     "metin": "2026: yüz kayıtlı işçiden seksen altısının sendikası yok."
+    },
+    {
+     "t": "25:24",
+     "metin": "Tarihin meleği: tek bir felaket ve cennetten esen fırtına."
+    },
+    {
+     "t": "26:37",
+     "metin": "Adacıktaki son nefer ve birkaç adım ötesindeki mucize."
+    },
+    {
+     "t": "28:03",
+     "metin": "Boş kaide: heykeli geri koymak, dondurmak, asfaltlamak ya da adını söylemek."
+    },
+    {
+     "t": "28:45",
+     "metin": "Anlatıcının kendi kaybı."
+    },
+    {
+     "t": "29:14",
+     "metin": "Aynı oda, aynı ayna: bu sefer hatırlıyorsun."
+    }
+   ],
+   "muzik": "Özgün müzik ve ortam sesleri: Hegemon",
+   "kaynakca": {
+    "bolumler": [
+     {
+      "id": "temel",
+      "baslik": "Temel kaynaklar",
+      "not": "Freud, Nietzsche ve Benjamin cümleleri Almanca asıllarından bizim çevirimizle, dolaylı aktarım olarak okunur. Oyun metinleri de dolaylı aktarılır. Videodaki olgular en az iki kaynakla ya da birincil metinle denetlendi; neden-sonuç iddiaları onları savunan çalışmalara dayanır. İkinci kaynağı bulunamayan yerler Notlar bölümünde yazılıdır.",
+      "gruplar": [
+       {
+        "baslik": "Ana metinler",
+        "ogeler": [
+         "Sigmund Freud, \"Yas ve Melankoli\" (Trauer und Melancholie), 1917.",
+         "Walter Benjamin, \"Tarih Kavramı Üzerine\" (Über den Begriff der Geschichte), 1940.",
+         "Friedrich Nietzsche, \"Tarihin Yaşam İçin Yararı ve Sakıncası Üzerine\", 1874.",
+         "Mark Fisher, <i>Kapitalist Gerçekçilik</i>, 2009 · \"The Privatisation of Stress\", 2011 · \"Good for Nothing\", 2014."
+        ]
+       },
+       {
+        "baslik": "Paris, 1871 ve yenilginin yası",
+        "ogeler": [
+         "David Harvey, \"Monument and Myth\", <i>Annals of the Association of American Geographers</i> 69, 1979.",
+         "Enzo Traverso, <i>Left-Wing Melancholia</i>, 2016.",
+         "Wendy Brown, \"Resisting Left Melancholy\", <i>boundary 2</i> 26, 1999."
+        ]
+       },
+       {
+        "baslik": "Özelleştirme, işyeri ve ölüm",
+        "ogeler": [
+         "David Stuckler, Lawrence King, Martin McKee, \"Mass privatisation and the post-communist mortality crisis\", <i>The Lancet</i> 373, 2009: <a href=\"https://researchonline.lshtm.ac.uk/id/eprint/5991\">researchonline.lshtm.ac.uk/id/eprint/5991</a>",
+         "Patrick Hamm, Lawrence King, David Stuckler, <i>American Sociological Review</i> 77, 2012 (haritadaki ülke sınıflaması).",
+         "Williams ve Saville, \"Close a pit, kill a community\", <i>Social Science &amp; Medicine</i>, 2026.",
+         "Anne Case ve Angus Deaton, <i>Deaths of Despair and the Future of Capitalism</i>, 2020 · aynı yazarlar, <i>Annual Review of Economics</i>, 2022: <a href=\"https://pmc.ncbi.nlm.nih.gov/articles/PMC9389919\">pmc.ncbi.nlm.nih.gov/articles/PMC9389919</a>",
+         "Juurikkala ve Lazareva, \"Lobbying at the local level: social assets in Russian firms\", BOFIT Discussion Papers 1/2006.",
+         "Freinkman ve Starodubrovskaya, Dünya Bankası, Policy Research Working Paper 1635, 1996."
+        ]
+       },
+       {
+        "baslik": "Yorgunluk ve benlik",
+        "ogeler": [
+         "Alain Ehrenberg, <i>La Fatigue d'être soi</i>, 1998."
+        ]
+       },
+       {
+        "baslik": "Türkiye",
+        "ogeler": [
+         "Engin Kılıç, <i>The Balkan War (1912–1913) and Visions of the Future in Ottoman Turkish Literature</i>, Leiden Üniversitesi, 2015.",
+         "Erik-Jan Zürcher, \"The Ottoman Legacy of the Turkish Republic\", <i>Die Welt des Islams</i> 32, 1992.",
+         "Berna Pekesen, \"Expulsion and Emigration of the Muslims from the Balkans\", EGO, Leibniz Avrupa Tarihi Enstitüsü (Mainz), 2012.",
+         "Sevr sendromu: Fatma Müge Göçek, <i>The Transformation of Turkey</i>, 2011 · Ifri, \"Turkey: Sèvres Syndrome or Endless War?\", 2015.",
+         "Resmî Gazete, 12 Eylül 1980; 24 Ocak kararlarının yayımlandığı sayılar, Ocak 1980.",
+         "12 Eylül'ün sayıları: Anadolu Ajansı (TRT Haber, 12.09.2021) · T24, 12.09.2021. Bildiri: Medyascope, 12.09.2019 ve 12.09.2022 · bianet.",
+         "DİSK-AR, \"12 Eylül işçi haklarını nasıl yok etti?\", 2020.",
+         "Fatsa: Sadık Güleç, Gazete Duvar, 01.08.2022 · Sedat Göçmen, bianet, 02.08.2022 · Pertev Aksakal söyleşisi, 1+1 Express 53, 2005.",
+         "Demet Lüküslü, \"Necessary Conformism\", <i>New Perspectives on Turkey</i> 48, 2013.",
+         "Çalışma ve Sosyal Güvenlik Bakanlığı, Temmuz 2026 işkolu istatistikleri: <a href=\"https://csgb.gov.tr/cgm/haberler/28072026/\">csgb.gov.tr/cgm/haberler/28072026</a>",
+         "TÜİK, İstatistiklerle Aile (2014 ve 2025 hane verileri)."
+        ]
+       },
+       {
+        "baslik": "Oyun üzerine videolar",
+        "ogeler": [
+         "Oyundaki ayrıntılar kontrol edilirken bu üç videonun dökümünden yararlanıldı: Matoya, <a href=\"https://www.youtube.com/watch?v=defRDzKkqes\">\"Geçmiş, Gelecek ve Umut | Disco Elysium Edebi İnceleme\"</a> · Kay And Skittles, <a href=\"https://www.youtube.com/watch?v=cdW7Cp0iV0A\">\"Why Disco Elysium Is The Most Hopeful Game I've Ever Played\"</a> · Jacob Geller, <a href=\"https://www.youtube.com/watch?v=Md5PTWBuGpg\">\"Searching for Disco Elysium\"</a>."
+        ]
+       },
+       {
+        "baslik": "Karşı tez",
+        "ogeler": [
+         "John Earle ve Scott Gehlbach, \"Did mass privatisation really increase post-communist mortality?\", <i>The Lancet</i> 375, 2010.",
+         "Jay Bhattacharya, Christina Gathmann, Grant Miller, \"The Gorbachev Anti-Alcohol Campaign and Russia's Mortality Crisis\", <i>American Economic Journal: Applied Economics</i> 5, 2013.",
+         "Ramazan Hakkı Öztan, \"Point of No Return? Prospects of Empire after the Ottoman Defeat in the Balkan Wars (1912–13)\", <i>International Journal of Middle East Studies</i> 50, 2018.",
+         "İleri okuma (videoda adı geçmez): Sullivan, Neale, Kendler, <i>American Journal of Psychiatry</i> 157, 2000 (depresyonda kalıtım) · Baxter ve arkadaşları, <i>Depression and Anxiety</i>, 2014 (yaygınlık artıyor mu) · Wulf Kansteiner, \"Finding Meaning in Memory\", <i>History and Theory</i> 41, 2002 (kolektif hafıza kavramına itiraz) · Eyal Ginio, <i>The Ottoman Culture of Defeat</i>, 2016."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "notlar",
+      "baslik": "Notlar",
+      "not": "Videoda kısaltılan, yuvarlanan ya da ikinci kaynağı bulunamayan bilgiler.",
+      "gruplar": [
+       {
+        "baslik": "Yöntem",
+        "ogeler": [
+         "Freud'un cümlesi kısaca \"şikâyetleri ithamdır\" biçimindedir; \"adresini şaşırmış\" bizim açıklamamız.",
+         "\"Dünyanın sonunu hayal etmek\" sözü Fisher'ın değil; kitabında Jameson ve Žižek'e atfederek aktarır.",
+         "Yüzde 12,8, yirmi beş ülkenin tamamı için hesaplanan bir katsayıdır; tek tek ülkelerdeki değişimi göstermez.",
+         "Üyelik oranı yüksek ülkelerde artış \"bulunmaz\" denmesi, artış olmadığının kanıtlandığı değil, anlamlı bir artışın saptanamadığı anlamına gelir (yüzde 3,4; güven aralığı −5,4 ile 12,3).",
+         "1912 ile Cumhuriyet ve 1980 arasında neden-sonuç bağı kurulmuyor; korkunun yasla ilişkisi anlatıcının yorumu.",
+         "\"Orada bir terzi çıkmış\" sözü Kenan Evren'e iki haberde aynı lafızla atfediliyor; hangi konuşmada geçtiğini gösteren birincil kayıt bulunamadı."
+        ]
+       },
+       {
+        "baslik": "Yuvarlanan ve kısaltılan bilgiler",
+        "ogeler": [
+         "Fatsa \"dokuz ay\": 14 Ekim 1979 ile 11 Temmuz 1980 arası, sekiz ay yirmi yedi gün.",
+         "İstanbul'un işgali \"beş yıl\": Kasım 1918 ile Ekim 1923 arası, yaklaşık dört yıl on ay.",
+         "Mübadeleyle gelenler \"dört yüz bine yakın\": Karma Komisyon'un sayımı 355.635. Videoda \"yeni memleketine döner\" denir; gelenlerin çoğu Anadolu'da daha önce yaşamamıştı.",
+         "Kanlı Hafta: tahminler çalışmadan çalışmaya değişiyor; yeni hesaplar yedi bine yakın, eski kaynaklar yirmi bine ve üstüne çıkıyor.",
+         "İdam edilenlerin sayısı AA'da elli, bazı kaynaklarda kırk dokuz.",
+         "\"Yüz işçiden seksen altısı\": kayıtlı 17.630.475 işçinin 2.432.789'u sendikalı (yüzde 13,8). Memurlar bu sayıda yok.",
+         "\"İnsanlar artık geniş ailelerle değil\" cümlesi bir eğilimi anlatır: tek kişilik haneler yüzde 13,9'dan (2014) yüzde 20,5'e (2025) çıktı, geniş aileler yüzde 16,7'den yüzde 13,5'e indi.",
+         "İşyerine bağlı lojman ve kreşlerin çoğu yok olmadı, işyerinden koptu; büyük bölümü belediyelere geçti."
+        ]
+       },
+       {
+        "baslik": "Güncellik",
+        "ogeler": [
+         "Bilgiler 03.01.2027 itibarıyladır. Sendika verisi Temmuz 2026 dönemine ait; yeni dönem Ocak 2027 sonunda açıklanır."
+        ]
+       },
+       {
+        "baslik": "Düzeltme politikası",
+        "ogeler": [
+         "Yayından sonra fark edilen olgusal hata ya da güncelliğini yitiren bilgi bu sayfada ve videonun sabit yorumunda tarihiyle yazılır."
+        ]
+       }
+      ]
+     },
+     {
+      "id": "gorsel",
+      "baslik": "Görüntü, alıntı ve müzik",
+      "not": "Bazı fotoğraflar ekrana sığacak biçimde küçültülmüş ya da kırpılmıştır. Süreler fotoğrafın videoda ilk göründüğü andır.",
+      "gruplar": [
+       {
+        "baslik": "Oyun",
+        "ogeler": [
+         "Disco Elysium, ZA/UM, 2019. Oyun görüntüleri inceleme ve yorum amacıyla, kısa kesitlerle kullanılmıştır; oyunun müziği kullanılmamıştır. Oyun kayıtları: Belph IV, Fakecactus, New New World, Beceriksiz Gamer, Rohlix, Ortouch, Rubhen925, ZA/UM ve IGN ile GameTrailers'ın yayımladığı resmî fragmanlar."
+        ]
+       },
+       {
+        "baslik": "Film ve dizi kesitleri",
+        "ogeler": [
+         "Batı Cephesinde Yeni Bir Şey Yok, Edward Berger, 2022",
+         "Melancholia, Lars von Trier, 2011",
+         "La Commune (Paris, 1871), Peter Watkins, 2000",
+         "Good Bye, Lenin!, Wolfgang Becker, 2003",
+         "Brassed Off, Mark Herman, 1996",
+         "Nomadland, Chloé Zhao, 2020",
+         "Children of Men, Alfonso Cuarón, 2006",
+         "Sorry We Missed You, Ken Loach, 2019",
+         "Sefiller, Tom Hooper, 2012",
+         "Dedemin İnsanları, Çağan Irmak, 2011",
+         "Kurtuluş, Ziya Öztan, 1994",
+         "Cumhuriyet, Ziya Öztan, 1998",
+         "Hatırla Sevgili, atv, 2006–2008",
+         "Babam ve Oğlum, Çağan Irmak, 2005",
+         "Der Himmel über Berlin, Wim Wenders, 1987"
+        ]
+       },
+       {
+        "baslik": "Tarihî görüntüler, kısa alıntı",
+        "ogeler": [
+         "32. Gün Arşivi",
+         "TRT Arşiv",
+         "BirGün TV",
+         "Fatsa Gerçeği belgeseli",
+         "Lozan Mübadilleri Vakfı",
+         "Albert Kahn Arşivi",
+         "British Pathé",
+         "The Game Awards, 2019",
+         "12 Eylül dönemi sokak görüntüsü: MCarFish (YouTube)"
+        ]
+       },
+       {
+        "baslik": "Fotoğraflar: atıf isteyen lisanslar",
+        "ogeler": [
+         "02:13 · The Grieving Parents Vladslo Belgium (251702283) · Craftnighter · <a href=\"https://creativecommons.org/licenses/by/3.0/\">CC BY 3.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:The_Grieving_Parents_Vladslo_Belgium_(251702283).jpeg\">Wikimedia Commons</a>",
+         "06:39 · Paris, Sacré-Cœur de Montmartre -- 2014 -- 1176 · Dietmar Rabich · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Paris,_Sacr%C3%A9-C%C5%93ur_de_Montmartre_--_2014_--_1176.jpg\">Wikimedia Commons</a>",
+         "06:48 · Paris, Sacré-Cœur de Montmartre -- 2014 -- 1193 · Dietmar Rabich · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Paris,_Sacr%C3%A9-C%C5%93ur_de_Montmartre_--_2014_--_1193.jpg\">Wikimedia Commons</a>",
+         "06:54 · Paris, Sacré-Cœur de Montmartre -- 2014 -- 1197 · Dietmar Rabich · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Paris,_Sacr%C3%A9-C%C5%93ur_de_Montmartre_--_2014_--_1197.jpg\">Wikimedia Commons</a>",
+         "07:25 · Plaque Rue Thiers - Sevran (FR93) - 2023-05-27 - 1 · Chabe01 · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Plaque_Rue_Thiers_-_Sevran_(FR93)_-_2023-05-27_-_1.jpg\">Wikimedia Commons</a>",
+         "08:37 · Tallinn Toompea Upper Old Town 2013 · Ivar Leidus · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/ee/\">CC BY-SA 3.0 ee</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Tallinn_Toompea_Upper_Old_Town_2013.jpg\">Wikimedia Commons</a>",
+         "08:41 · Tallinn winter view · Wittylama · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Tallinn_winter_view.jpg\">Wikimedia Commons</a>",
+         "09:18 · Silhouette Tallinn 1991 · Jens-Olaf · <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Silhouette_Tallinn_1991.jpg\">Wikimedia Commons</a>",
+         "09:22 · Relic of Soviet Tallinn 1992 · Jens-Olaf Walter · <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Relic_of_Soviet_Tallinn_1992.jpg\">Wikimedia Commons</a>",
+         "09:27 · Soviet Navy in Tallinn harbour · Jens-Olaf · <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Soviet_Navy_in_Tallinn_harbour.jpg\">Wikimedia Commons</a>",
+         "09:38 · Kreenholmi manufaktuur 2020 02 · Vaido Otsar · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Kreenholmi_manufaktuur_2020_02.jpg\">Wikimedia Commons</a>",
+         "09:44 · Kreenholmi Manufaktuur 2020 01 · Vaido Otsar · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Kreenholmi_Manufaktuur_2020_01.jpg\">Wikimedia Commons</a>",
+         "10:37 · Deep Navigation Colliery, Treharris, South Wales - geograph.org.uk - 1728328 · Tom Jolliffe · <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Deep_Navigation_Colliery,_Treharris,_South_Wales_-_geograph.org.uk_-_1728328.jpg\">Wikimedia Commons</a>",
+         "10:46 · Memorial Pit Wheel Shotton Colliery - geograph.org.uk - 662090 · Barry Wood · <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Memorial_Pit_Wheel_Shotton_Colliery_-_geograph.org.uk_-_662090.jpg\">Wikimedia Commons</a>",
+         "11:28 · Mark k-punk · Institute of Network Cultures · <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Mark_k-punk.jpg\">Wikimedia Commons</a>",
+         "12:16 · Koy Kahvesi · Elmacenderesi · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Koy_Kahvesi.jpg\">Wikimedia Commons</a>",
+         "12:20 · ILGWU members from several states gather in a large hall for a meeting, 1958. (5279689054) · Kheel Center · <a href=\"https://creativecommons.org/licenses/by/2.0/\">CC BY 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:ILGWU_members_from_several_states_gather_in_a_large_hall_for_a_meeting,_1958._(5279689054).jpg\">Wikimedia Commons</a>",
+         "13:09 · Levent At Night (159321869) · Giuseppe Pinto · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/\">CC BY-SA 3.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Levent_At_Night_(159321869).jpeg\">Wikimedia Commons</a>",
+         "13:14 · Bookstore Shelf · Tziaraa · <a href=\"https://creativecommons.org/licenses/by/4.0/\">CC BY 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Bookstore_Shelf.jpg\">Wikimedia Commons</a>",
+         "16:52 · Market-russia-march-1992 · Brian Kelley · <a href=\"https://creativecommons.org/licenses/by-sa/2.0/\">CC BY-SA 2.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Market-russia-march-1992.jpg\">Wikimedia Commons</a>",
+         "18:55 · Thessaloniki Atatürk's House Museum from the west · Ymblanter · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Thessaloniki_Atat%C3%BCrk%27s_House_Museum_from_the_west.jpg\">Wikimedia Commons</a>",
+         "23:10 · Kahvehane · Vikiçizer · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Kahvehane.JPG\">Wikimedia Commons</a>",
+         "24:35 · Adana Yüreğir Kışla TOKİ Konutları 01 · Zeynel Cebeci · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Adana_Y%C3%BCre%C4%9Fir_K%C4%B1%C5%9Fla_TOK%C4%B0_Konutlar%C4%B1_01.jpg\">Wikimedia Commons</a>",
+         "25:37 · Fotothek df ps 0000010 Blick vom Rathausturm · Richard Peter; Deutsche Fotothek · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/de/\">CC BY-SA 3.0 de</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Fotothek_df_ps_0000010_Blick_vom_Rathausturm.jpg\">Wikimedia Commons</a>",
+         "27:11 · Père-Lachaise - Division 76 - Mur des Fédérés 03 · Pierre-Yves Beaudouin · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:P%C3%A8re-Lachaise_-_Division_76_-_Mur_des_F%C3%A9d%C3%A9r%C3%A9s_03.jpg\">Wikimedia Commons</a>",
+         "27:19 · Old town of Tallinn 06-03-2012 · Ivar Leidus · <a href=\"https://creativecommons.org/licenses/by-sa/3.0/ee/\">CC BY-SA 3.0 ee</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Old_town_of_Tallinn_06-03-2012.jpg\">Wikimedia Commons</a>",
+         "27:21 · Walls of Tallinn old town · Wittylama · <a href=\"https://creativecommons.org/licenses/by-sa/4.0/\">CC BY-SA 4.0</a> · <a href=\"https://commons.wikimedia.org/wiki/File:Walls_of_Tallinn_old_town.jpg\">Wikimedia Commons</a>"
+        ]
+       },
+       {
+        "baslik": "Fotoğraf ve resimler: kamu malı ve CC0",
+        "ogeler": [
+         "01:07 · La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145 · Attribué à Braquehais, Auguste Bruno · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:La_Commune_1871._Barricade_rue_de_Castiglione,_1er_arrondissement,_Paris._PH20145.jpg\">Wikimedia Commons</a>",
+         "01:09 · Overview of a now mostly abandoned industrial complex in Holyoke, by Carol M. Highsmith, 2019, from the Library of Congress - master-pnp-highsm-57600-57678a.tif · Carol M. Highsmith · kamu malı / CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Overview_of_a_now_mostly_abandoned_industrial_complex_in_Holyoke,_by_Carol_M._Highsmith,_2019,_from_the_Library_of_Congress_-_master-pnp-highsm-57600-57678a.tif\">Wikimedia Commons</a>",
+         "01:55 · Sigmund Freud, by Max Halberstadt · Max Halberstadt · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt.jpg\">Wikimedia Commons</a>",
+         "02:51 · Albrecht Dürer, Melencolia I, 1514, NGA 6640 · Albrecht Dürer · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Melencolia_I,_1514,_NGA_6640.jpg\">Wikimedia Commons</a>",
+         "05:21 · Commune de Paris Canons à Montmartre le 18 mars · yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Commune_de_Paris_Canons_%C3%A0_Montmartre_le_18_mars.jpg\">Wikimedia Commons</a>",
+         "05:28 · Les canons de la Garde Nationale sur la butte Montmartre. · yazarı bilinmiyor · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Les_canons_de_la_Garde_Nationale_sur_la_butte_Montmartre..jpg\">Wikimedia Commons</a>",
+         "05:33 · Barricade Voltaire Lenoir Commune Paris 1871 · Bruno Braquehais · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Barricade_Voltaire_Lenoir_Commune_Paris_1871.jpg\">Wikimedia Commons</a>",
+         "05:46 · Place Vendôme après la destruction de la colonne Vendôme. PH4142-191 (1 of 2) · Braquehais, Auguste Bruno · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Place_Vend%C3%B4me_apr%C3%A8s_la_destruction_de_la_colonne_Vend%C3%B4me._PH4142-191_(1_of_2).jpg\">Wikimedia Commons</a>",
+         "05:49 · Ruines de la Commune 1871. Hôtel de Ville après l'incendie, 4ème arrondissement, Paris. PH1625 · yazarı bilinmiyor · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Ruines_de_la_Commune_1871._H%C3%B4tel_de_Ville_apr%C3%A8s_l%27incendie,_4%C3%A8me_arrondissement,_Paris._PH1625.jpg\">Wikimedia Commons</a>",
+         "05:58 · Chauvet - Père-Lachaise - mur des fédérés 01 · Jules-Adolphe Chauvet · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Chauvet_-_P%C3%A8re-Lachaise_-_mur_des_f%C3%A9d%C3%A9r%C3%A9s_01.jpg\">Wikimedia Commons</a>",
+         "06:06 · Commune de Paris prisonniers à Versailles · Alfred Darjou · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Commune_de_Paris_prisonniers_%C3%A0_Versailles.jpg\">Wikimedia Commons</a>",
+         "06:13 · Louis-Émile Durandelle, Construction du Sacré-Cœur, 1882 · Louis-Emile Durandelle · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Louis-%C3%89mile_Durandelle,_Construction_du_Sacr%C3%A9-C%C5%93ur,_1882.jpg\">Wikimedia Commons</a>",
+         "06:20 · Construction de la basilique du Sacré-Coeur de Montmartre, 18ème arrondissement, Paris. PH10394 · Gaillard, E., photographe · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Construction_de_la_basilique_du_Sacr%C3%A9-Coeur_de_Montmartre,_18%C3%A8me_arrondissement,_Paris._PH10394.jpg\">Wikimedia Commons</a>",
+         "06:26 · La rue de Norvins et les travaux de construction du dôme de la basilique du Sacré-Chœur de Montmartre, en 1899. 18ème ar, D.4846 · Houbron, Frédéric · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:La_rue_de_Norvins_et_les_travaux_de_construction_du_d%C3%B4me_de_la_basilique_du_Sacr%C3%A9-Ch%C5%93ur_de_Montmartre,_en_1899._18%C3%A8me_ar,_D.4846.jpg\">Wikimedia Commons</a>",
+         "07:00 · Les travaux de construction du dôme de la basilique du Sacré-Coeur, vus de la rue du Cardinal-Dubois, Montmartre, en 189, D.4850 · Houbron, Frédéric · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Les_travaux_de_construction_du_d%C3%B4me_de_la_basilique_du_Sacr%C3%A9-Coeur,_vus_de_la_rue_du_Cardinal-Dubois,_Montmartre,_en_189,_D.4850.jpg\">Wikimedia Commons</a>",
+         "07:00 · Darjou - Père-Lachaise - Mur des Fédérés 02 · Alfred Darjou · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Darjou_-_P%C3%A8re-Lachaise_-_Mur_des_F%C3%A9d%C3%A9r%C3%A9s_02.jpg\">Wikimedia Commons</a>",
+         "07:21 · Statue Thiers, Nancy (carte postale Royer) · Royer · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Statue_Thiers,_Nancy_(carte_postale_Royer).jpg\">Wikimedia Commons</a>",
+         "10:59 · Seldom (if ever)-used spur railroad tracks through a neighborhood of abandoned factories in Holyoke, by Carol M. Highsmith, 2019, from the Library of Congress - master-pnp-highsm-57600-57676a.tif · Carol M. Highsmith · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Seldom_(if_ever)-used_spur_railroad_tracks_through_a_neighborhood_of_abandoned_factories_in_Holyoke,_by_Carol_M._Highsmith,_2019,_from_the_Library_of_Congress_-_master-pnp-highsm-57600-57676a.tif\">Wikimedia Commons</a>",
+         "11:12 · Portions of a complex of abandoned industrial buildings in Holyoke, by Carol M. Highsmith, 2019, from the Library of Congress - master-pnp-highsm-57600-57670a.tif · Carol M. Highsmith · CC0 · <a href=\"https://commons.wikimedia.org/wiki/File:Portions_of_a_complex_of_abandoned_industrial_buildings_in_Holyoke,_by_Carol_M._Highsmith,_2019,_from_the_Library_of_Congress_-_master-pnp-highsm-57600-57670a.tif\">Wikimedia Commons</a>",
+         "12:52 · Noon hour, June 10, 1909. Parker Mill, Warren, R.I. LOC nclc.01812 · Hine, Lewis Wickes; National Child Labor Committee Collection · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Noon_hour,_June_10,_1909._Parker_Mill,_Warren,_R.I._LOC_nclc.01812.jpg\">Wikimedia Commons</a>",
+         "12:56 · Mellville Mfg. Co., Cherryville, N.C. Spinning room. LOC cph.3a29764 · Hine, Lewis Wickes; National Child Labor Committee Collection · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Mellville_Mfg._Co.,_Cherryville,_N.C._Spinning_room._LOC_cph.3a29764.jpg\">Wikimedia Commons</a>",
+         "13:00 · Night shift. Cumberland Glass Works, Bridgeton, N.J. LOC nclc.01239 · Hine, Lewis Wickes; National Child Labor Committee Collection · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Night_shift._Cumberland_Glass_Works,_Bridgeton,_N.J._LOC_nclc.01239.jpg\">Wikimedia Commons</a>",
+         "14:19 · Flint Sit-Down Strike window · Sheldon Dick · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Flint_Sit-Down_Strike_window.jpg\">Wikimedia Commons</a>",
+         "15:27 · Nietzsche187a · Friedrich Hermann Hartmann · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg\">Wikimedia Commons</a>",
+         "15:31 · Anton Mauve - The Return of the Flock, Laren - Google Art Project · Anton Mauve · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_The_Return_of_the_Flock,_Laren_-_Google_Art_Project.jpg\">Wikimedia Commons</a>",
+         "15:37 · Anton Mauve - Flock of sheep with shepherd in the snow - Google Art Project · Anton Mauve · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_Flock_of_sheep_with_shepherd_in_the_snow_-_Google_Art_Project.jpg\">Wikimedia Commons</a>",
+         "15:43 · Abtei im Eichwald - Caspar David Friedrich - Alte Nationalgalerie NG 8-85 · Caspar David Friedrich · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Abtei_im_Eichwald_-_Caspar_David_Friedrich_-_Alte_Nationalgalerie_NG_8-85.jpg\">Wikimedia Commons</a>",
+         "16:27 · Cajal cortex drawings · User:Looie496 created file, Santiago Ramon y Cajal created artwork · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Cajal_cortex_drawings.png\">Wikimedia Commons</a>",
+         "18:15 · Lausanne - la délégation turque - Ismet Pacha - btv1b90539548 · Agence de presse Meurisse. Agence photographique · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Lausanne_-_la_d%C3%A9l%C3%A9gation_turque_-_Ismet_Pacha_-_btv1b90539548.jpg\">Wikimedia Commons</a>",
+         "18:18 · Muslim refugee by the compulsory population exchange · yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Muslim_refugee_by_the_compulsory_population_exchange.jpg\">Wikimedia Commons</a>",
+         "18:51 · Vue de Salonique - btv1b69226055 · Agence Rol. Agence photographique · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Vue_de_Salonique_-_btv1b69226055.jpg\">Wikimedia Commons</a>",
+         "19:05 · Occupation of Istanbul - British troops in Galata · yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Occupation_of_Istanbul_-_British_troops_in_Galata.png\">Wikimedia Commons</a>",
+         "19:19 · Mustafa Kemal harf devriminde · Presidency of the Republic of Turkey · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_harf_devriminde.jpg\">Wikimedia Commons</a>",
+         "19:54 · 1920 Treaty of Sèvres Borders · John George Bartholomew · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:1920_Treaty_of_S%C3%A8vres_Borders.jpg\">Wikimedia Commons</a>",
+         "25:12 · Paul Klee ~ Angelus Novus ~ 1920 · Christian Mantey · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Paul_Klee_~_Angelus_Novus_~_1920.jpg\">Wikimedia Commons</a>",
+         "25:31 · Ruines d'Ypres. Halles aux Draps en 1919 - The ruins of Yper. The Cloth Halls in 1919, GP122123 · yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Ruines_d%27Ypres._Halles_aux_Draps_en_1919_-_The_ruins_of_Yper._The_Cloth_Halls_in_1919,_GP122123.jpg\">Wikimedia Commons</a>",
+         "25:34 · Aerial view of Hiroshima Bomb Damage · yazarı bilinmiyor · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Aerial_view_of_Hiroshima_Bomb_Damage.jpg\">Wikimedia Commons</a>",
+         "27:05 · Défilé au Père Lachaise, 24 mai 1908 devant le Mur des Fédérés (Btv1b6910324k f1) · Agence de presse Meurisse · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:D%C3%A9fil%C3%A9_au_P%C3%A8re_Lachaise,_24_mai_1908_devant_le_Mur_des_F%C3%A9d%C3%A9r%C3%A9s_(Btv1b6910324k_f1).jpg\">Wikimedia Commons</a>",
+         "16:57 · Özelleştirme çeki, 1992 · Rusya Federasyonu · kamu malı (tarama: Bogunilia) · <a href=\"https://commons.wikimedia.org/wiki/File:Voucher_(1992).jpg\">Wikimedia Commons</a>",
+         "17:00 · Votka karnesi, Voronej, Haziran 1993 · Rusya resmî belgesi · kamu malı · <a href=\"https://commons.wikimedia.org/wiki/File:Vodka_ration_stamp_1993.jpg\">Wikimedia Commons</a>"
+        ]
+       },
+       {
+        "baslik": "Müzik, ortam sesi ve boyalı sahneler",
+        "ogeler": [
+         "Bu video için Hegemon tarafından üretilmiştir. Hazır müzik ya da ses kütüphanesi kullanılmamıştır."
+        ]
+       }
+      ]
+     }
+    ],
+    "dipnot": "Hegemon · Disco Elysium · kaynakça. Son güncelleme: 03.01.2027."
+   }
+  },
+  {
    "id": "kuba-abd",
    "no": 10,
    "baslik": "21. Yüzyılın Vietnam'ı Küba mı Olacak?",
@@ -9207,6 +9655,10 @@
     {
      "id": "made-in-europe",
      "t": "13:21"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "22:07"
     }
    ],
    "link": "https://www.resmigazete.gov.tr/arsiv/16880_1.pdf",
@@ -9226,6 +9678,14 @@
     {
      "id": "asgari-ucret",
      "t": "3:55"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "20:30"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "22:46"
     }
    ],
    "link": "https://www.resmigazete.gov.tr/arsiv/17103_1.pdf",
@@ -10079,6 +10539,656 @@
    ],
    "link": "https://hurriyetdailynews.com/cuban-medical-team-vows-to-continue-support-in-quake-zone-181118",
    "id": "r438"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Disco Elysium",
+   "alt": "ZA/UM · 2019 · oyun",
+   "aciklama": "Bölümün ana eseri. Hafızasını yitirmiş dedektif, Martinaise mahallesi, ezilmiş komün, limandaki grev ve adacıktaki son nefer bu oyundan. Oyun metinleri dolaylı aktarıldı; oyunun müziği kullanılmadı.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "0:22"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "26:26"
+    }
+   ],
+   "id": "r439"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Melancholia",
+   "alt": "Lars von Trier · 2011 · film",
+   "aciklama": "Freud'un melankoli tanımının yanında kısa kesit.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "2:25"
+    }
+   ],
+   "id": "r440"
+  },
+  {
+   "kat": "medya",
+   "baslik": "La Commune (Paris, 1871)",
+   "alt": "Peter Watkins · 2000 · film",
+   "aciklama": "Paris Komünü anlatılırken kısa kesit.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "5:31"
+    }
+   ],
+   "id": "r441"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Der Himmel über Berlin",
+   "alt": "Wim Wenders · 1987 · film",
+   "aciklama": "Tarihin meleği bölümünde kısa kesit.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "25:58"
+    }
+   ],
+   "id": "r442"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Geçmiş, Gelecek ve Umut",
+   "alt": "Matoya · YouTube · Disco Elysium edebî inceleme",
+   "aciklama": "Oyundaki bazı ayrıntılar bu incelemenin dökümünden kontrol edildi: duvardaki mermi delikleri, dedektifin unuttukları, geri gelen rüya.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "1:25"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "16:03"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=defRDzKkqes",
+   "id": "r443"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Why Disco Elysium Is The Most Hopeful Game I've Ever Played",
+   "alt": "Kay And Skittles · YouTube · İngilizce video deneme",
+   "aciklama": "Şehrin devrimi, yabancı koalisyonun bombardımanı ve oyunun dört siyasi yolu bu denemenin dökümünden kontrol edildi.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "3:43"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "4:31"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=cdW7Cp0iV0A",
+   "id": "r444"
+  },
+  {
+   "kat": "medya",
+   "baslik": "Searching for Disco Elysium",
+   "alt": "Jacob Geller · YouTube · İngilizce video deneme",
+   "aciklama": "Mermi delikli duvar ve dedektifin kafasındaki sesler bu denemenin dökümünden kontrol edildi.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "1:35"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "3:59"
+    }
+   ],
+   "link": "https://www.youtube.com/watch?v=Md5PTWBuGpg",
+   "id": "r445"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Sigmund Freud",
+   "alt": "(1856–1939)",
+   "aciklama": "Yas ile melankoliyi ayırır: yasta yoksullaşan dünyadır, melankolide benliğin kendisi.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "1:48"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "14:50"
+    }
+   ],
+   "id": "r446"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Walter Benjamin",
+   "alt": "(1892–1940)",
+   "aciklama": "Tarih üzerine tezlerinden ikisi: ölülerin bile güvende olmadığı altıncı tez ve tarihin meleğini anlatan dokuzuncu tez.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "7:02"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "25:13"
+    }
+   ],
+   "id": "r447"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Friedrich Nietzsche",
+   "alt": "(1844–1900)",
+   "aciklama": "İlk tanık: otlayan sürü, ânın kazığı ve unutmanın gücü.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "15:20"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "16:08"
+    }
+   ],
+   "id": "r448"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Mark Fisher",
+   "alt": "(1968–2017)",
+   "aciklama": "Kapitalist gerçekçilik ve stresin özelleştirilmesi; kendi depresyonunu anlatırken duyduğu iç sesin insanın kendi sesi olmadığını yazar.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "11:24"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "14:30"
+    }
+   ],
+   "id": "r449"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Alain Ehrenberg",
+   "alt": "Sosyolog",
+   "aciklama": "Depresyonun tarihini suçluluktan yetersizliğe geçiş olarak okur. Bölümde \"bir Fransız sosyolog\" diye anılır.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "12:52"
+    }
+   ],
+   "id": "r450"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Mustafa Kemal Atatürk",
+   "alt": "(1881–1938)",
+   "aciklama": "Doğduğu ev bugün Selanik'te, müze.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "18:51"
+    }
+   ],
+   "id": "r451"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Kenan Evren",
+   "alt": "12 Eylül darbesinin başındaki isim",
+   "aciklama": "Fatsa için söylediği aktarılan söz bölümde dolaylı verildi; hangi konuşmada geçtiğini gösteren birincil kayıt bulunamadı.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "21:38"
+    }
+   ],
+   "id": "r452"
+  },
+  {
+   "kat": "isim",
+   "baslik": "Paul Klee",
+   "alt": "Angelus Novus, 1920",
+   "aciklama": "Benjamin'in tarihin meleği diye okuduğu resim.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "25:17"
+    }
+   ],
+   "id": "r453"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Yas ve Melankoli",
+   "alt": "Sigmund Freud · 1917",
+   "aciklama": "Bölümün ilk ana metni. Cümleler Almanca aslından bizim çevirimizle, dolaylı aktarıldı.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "1:56"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "2:25"
+    }
+   ],
+   "id": "r454"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Tarih Kavramı Üzerine",
+   "alt": "Walter Benjamin · 1940",
+   "aciklama": "Altıncı ve dokuzuncu tez; Almanca aslından bizim çevirimizle, dolaylı aktarıldı.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "7:08"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "25:24"
+    }
+   ],
+   "id": "r455"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Tarihin Yaşam İçin Yararı ve Sakıncası Üzerine",
+   "alt": "Friedrich Nietzsche · 1874",
+   "aciklama": "\"Unutmadan yaşamak büsbütün imkânsızdır\" düşüncesinin kaynağı.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "15:20"
+    }
+   ],
+   "id": "r456"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Kapitalist Gerçekçilik",
+   "alt": "Mark Fisher · 2009",
+   "aciklama": "Bu düzenden başkasını hayal edememe hâli. \"Dünyanın sonunu hayal etmek\" sözü Fisher'ın değil; kitapta Jameson ve Žižek'e atfedilerek aktarılır.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "11:28"
+    }
+   ],
+   "id": "r457"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Privatisation of Stress",
+   "alt": "Mark Fisher · Soundings 48, 2011",
+   "aciklama": "Stresin özelleştirilmesi kavramı.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "11:55"
+    }
+   ],
+   "id": "r458"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Good for Nothing",
+   "alt": "Mark Fisher · The Occupied Times, 2014",
+   "aciklama": "İnsanı şımarıklıkla suçlayan iç sesin toplumdaki güç ilişkilerinden geldiği düşüncesi.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "14:30"
+    }
+   ],
+   "id": "r459"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "La Fatigue d'être soi",
+   "alt": "Alain Ehrenberg · 1998",
+   "aciklama": "Kendisi olmaktan yorulmak: \"Buna iznim var mı?\" sorusundan \"Bunu yapabilir miyim?\" sorusuna.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "13:00"
+    }
+   ],
+   "id": "r460"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Monument and Myth",
+   "alt": "David Harvey · Annals of the Association of American Geographers 69, 1979",
+   "aciklama": "Sacré-Cœur'ün kimin anıtı olduğu tartışması.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "6:13"
+    }
+   ],
+   "id": "r461"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Left-Wing Melancholia",
+   "alt": "Enzo Traverso · 2016",
+   "aciklama": "Yenilenlerin umuduna sadık kalıp onların çağına saplanmamak düşüncesi.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "26:24"
+    }
+   ],
+   "id": "r462"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Resisting Left Melancholy",
+   "alt": "Wendy Brown · boundary 2, 1999",
+   "aciklama": "Son tanık: yenilgisine, onu aşma ihtimalinden daha çok bağlanmak.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "17:06"
+    }
+   ],
+   "id": "r463"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Mass privatisation and the post-communist mortality crisis",
+   "alt": "D. Stuckler, L. King, M. McKee · The Lancet 373, 2009",
+   "aciklama": "Yirmi beş ülke, 1989–2002: hızlı ve toplu özelleştirme yapılan ülkelerde çalışma çağındaki erkek ölümleri yüzde 12,8 artıyor. Nüfusun en az yüzde 45'inin bir örgüte üye olduğu ülkelerde anlamlı bir artış bulunmuyor.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "10:03"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "10:12"
+    }
+   ],
+   "link": "https://researchonline.lshtm.ac.uk/id/eprint/5991",
+   "id": "r464"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Did mass privatisation really increase post-communist mortality?",
+   "alt": "J. Earle, S. Gehlbach · The Lancet 375, 2010",
+   "aciklama": "Karşı tez: her ülkenin kendi ölüm eğilimi hesaba katılınca özelleştirmeyle kurulan bağ belirgin biçimde zayıflıyor.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "16:52"
+    }
+   ],
+   "id": "r465"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "The Gorbachev Anti-Alcohol Campaign and Russia's Mortality Crisis",
+   "alt": "J. Bhattacharya, C. Gathmann, G. Miller · AEJ: Applied Economics 5, 2013",
+   "aciklama": "Karşı tez: ölüm krizinin yüzde 32 ile 49'u alkol karşıtı kampanyanın bitişiyle açıklanıyor. Rusya'daki binde 11'den binde 15,5'e çıkış da bu çalışmadan.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "16:55"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "9:48"
+    }
+   ],
+   "id": "r466"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Close a pit, kill a community",
+   "alt": "Williams, Saville · Social Science & Medicine, 2026",
+   "aciklama": "İngiltere ve Galler'in eski maden bölgelerinde alkole bağlı ölümler yüzde 27–52, uyuşturucu zehirlenmesi yüzde 23–53, intihar yüzde 7–19 daha yüksek.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "10:37"
+    }
+   ],
+   "id": "r467"
+  },
+  {
+   "kat": "kitap",
+   "baslik": "Deaths of Despair and the Future of Capitalism",
+   "alt": "Anne Case, Angus Deaton · 2020",
+   "aciklama": "Üniversite okumamış Amerikalılarda artan intihar, aşırı doz ve karaciğer ölümlerine verilen ortak ad: umutsuzluk ölümleri.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "11:05"
+    }
+   ],
+   "id": "r468"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Sovyet işletmelerinin lojmanları ve kreşleri",
+   "alt": "Juurikkala ve Lazareva, BOFIT 1/2006 · Dünya Bankası WPS 1635, 1996",
+   "aciklama": "Sovyet döneminin sonunda sanayi işletmeleri konut stokunun yaklaşık yüzde 40'ını elinde tutuyordu. Bu tesislerin çoğu yok olmadı, işyerinden koptu; 1993–1997 arasında yaklaşık yüzde 80'i belediyelere geçti.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "9:40"
+    }
+   ],
+   "id": "r469"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Komüncüler Duvarı",
+   "alt": "Père-Lachaise, Paris · 28 Mayıs 1871",
+   "aciklama": "Yüz kırk yedi Komüncünün kurşuna dizildiği duvar. Her mayısta önünde toplanılıyor; videodaki anma fotoğrafı 24 Mayıs 1908'den.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "5:54"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "27:05"
+    }
+   ],
+   "id": "r470"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "The Game Awards 2019",
+   "alt": "Ödül töreni kaydı",
+   "aciklama": "Oyun dört ödül alıyor; ekip sahnede Marx'a ve Engels'e teşekkür ediyor.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "8:58"
+    }
+   ],
+   "id": "r471"
+  },
+  {
+   "kat": "arsiv",
+   "baslik": "Paris Komünü",
+   "alt": "18 Mart – 28 Mayıs 1871",
+   "aciklama": "Yetmiş iki gün süren yönetim. Kanlı Hafta'da öldürülenler için tahminler yedi bin ile yirmi bin arasında değişiyor.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "5:19"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "5:46"
+    }
+   ],
+   "id": "r472"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Balkan Savaşları ve 1912",
+   "alt": "E. Kılıç, 2015 · B. Pekesen, 2012",
+   "aciklama": "Osmanlı'nın Avrupa'daki topraklarının büyük bölümünü yitirmesi ve yüz binlerce kişinin Anadolu'ya sığınması.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "17:49"
+    }
+   ],
+   "id": "r473"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Mübadele",
+   "alt": "Lozan, 30 Ocak 1923 · B. Pekesen, 2012",
+   "aciklama": "Türkiye'den bir milyonu aşkın insan gitti, çoğu sözleşme imzalanmadan önce. Yunanistan'dan dört yüz bine yakın kişi geldi; Karma Komisyon'un sayımı 355.635.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "18:12"
+    }
+   ],
+   "id": "r474"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "İstanbul'un işgali",
+   "alt": "Kasım 1918 – Ekim 1923",
+   "aciklama": "Bölümde beş yıla yuvarlandı; süre yaklaşık 4 yıl 10 ay.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "19:00"
+    }
+   ],
+   "id": "r475"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Kurucu kadronun kökeni",
+   "alt": "Erik-Jan Zürcher · Die Welt des Islams 32, 1992",
+   "aciklama": "Cumhuriyet'i kuran kadronun önemli bir bölümü yitirilen topraklarda doğmuştu.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "18:49"
+    }
+   ],
+   "id": "r476"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Sevr sendromu",
+   "alt": "Fatma Müge Göçek · The Transformation of Turkey, 2011",
+   "aciklama": "İçeride ve dışarıda birilerinin ülkeyi parçalamak için fırsat kolladığı inancı.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "19:46"
+    }
+   ],
+   "id": "r477"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Point of No Return?",
+   "alt": "Ramazan Hakkı Öztan · International Journal of Middle East Studies 50, 2018",
+   "aciklama": "Tarihçilerin uyarısı: yenilgi bir fikir birliği değil tartışma başlattı; 1912'den Cumhuriyet'e düz bir çizgi çizilemez.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "19:59"
+    }
+   ],
+   "id": "r478"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Fatsa, 1979–1980",
+   "alt": "Gazete Duvar ve bianet, Ağustos 2022 · 1+1 Express 53, 2005",
+   "aciklama": "14 Ekim 1979'da bir terzi bağımsız aday olarak, rakiplerinin toplamından fazla oyla belediye başkanı seçildi. İlçe on bir bölgeye ayrıldı, her birinde halk komitesi seçildi. 11 Temmuz 1980'de ilçeye asker girdi: sekiz ay yirmi yedi gün.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "21:07"
+    },
+    {
+     "id": "disco-elysium",
+     "t": "22:02"
+    }
+   ],
+   "id": "r479"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "12 Eylül işçi haklarını nasıl yok etti?",
+   "alt": "DİSK-AR · 2020",
+   "aciklama": "Ekonomi programının grevlerin olduğu bir ülkede uygulanamayacağı okuması, sendikaların ve soldaki iktisatçıların görüşü olarak aktarıldı.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "22:16"
+    }
+   ],
+   "id": "r480"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Necessary Conformism",
+   "alt": "Demet Lüküslü · New Perspectives on Turkey 48, 2013",
+   "aciklama": "Zorunlu konformizm: gençler siyaseti önemsiz bulduğu için değil, bedelini bildiği için uzak duruyor.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "23:51"
+    }
+   ],
+   "id": "r481"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Sendikasız işçiler, Temmuz 2026",
+   "alt": "Çalışma ve Sosyal Güvenlik Bakanlığı işkolu istatistikleri",
+   "aciklama": "Kayıtlı 17.630.475 işçinin 2.432.789'u sendikalı: yüzde 13,8. Memurlar bu sayıda yok.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "24:34"
+    }
+   ],
+   "link": "https://csgb.gov.tr/cgm/haberler/28072026/",
+   "id": "r482"
+  },
+  {
+   "kat": "turkiye",
+   "baslik": "Küçülen haneler",
+   "alt": "TÜİK, İstatistiklerle Aile",
+   "aciklama": "Tek kişilik haneler 2014'te yüzde 13,9'du, 2025'te yüzde 20,5. Ortalama hane 2025'te 3,08 kişi. Geniş aile azaldı ama kaybolmadı: yüzde 13,5.",
+   "bolumler": [
+    {
+     "id": "disco-elysium",
+     "t": "24:40"
+    }
+   ],
+   "id": "r483"
   }
  ]
 }

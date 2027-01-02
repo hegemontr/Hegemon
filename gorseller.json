@@ -1339,6 +1339,90 @@
   "\"Muhabbetiniz iyi\"": {
    "g": "president-az-75136-masanin-tamami-16",
    "alt": "Trump Rotası imza töreninde liderler, Doral, 15 Aralık 2026"
+  },
+  "Sigmund Freud": {
+   "g": "sigmund-freud-by-max-halberstadt-21fb",
+   "alt": "Sigmund Freud"
+  },
+  "Friedrich Nietzsche": {
+   "g": "nietzsche187a-16a6",
+   "alt": "Friedrich Nietzsche, 1875 dolayları"
+  },
+  "Mark Fisher": {
+   "g": "mark-k-punk-5ac6",
+   "alt": "Mark Fisher"
+  },
+  "Mustafa Kemal Atatürk": {
+   "g": "mustafa-kemal-harf-devriminde-8094",
+   "alt": "Mustafa Kemal, harf devrimi sırasında"
+  },
+  "Paul Klee": {
+   "g": "paul-klee-angelus-novus-1920-6758",
+   "alt": "Paul Klee, Angelus Novus, 1920"
+  },
+  "Yas ve Melankoli": {
+   "g": "albrecht-durer-melencolia-i-1514-e71b",
+   "alt": "Albrecht Dürer, Melencolia I, 1514"
+  },
+  "Tarih Kavramı Üzerine": {
+   "g": "ruines-d-ypres-halles-aux-draps-fa67",
+   "alt": "Ypres, Kumaş Hali, 1919"
+  },
+  "Tarihin Yaşam İçin Yararı ve Sakıncası Üzerine": {
+   "g": "anton-mauve-the-return-of-the-fl-0355",
+   "alt": "Anton Mauve, Sürünün Dönüşü, Laren"
+  },
+  "Monument and Myth": {
+   "g": "construction-de-la-basilique-du-ab14",
+   "alt": "Sacré-Cœur inşaatı, Montmartre"
+  },
+  "Paris Komünü": {
+   "g": "la-commune-1871-barricade-rue-de-c2ef",
+   "alt": "Rue de Castiglione barikatı, Paris, 1871"
+  },
+  "Komüncüler Duvarı": {
+   "g": "defile-au-pere-lachaise-24-mai-1-a0f7",
+   "alt": "Komüncüler Duvarı önünde anma, 24 Mayıs 1908"
+  },
+  "Mübadele": {
+   "g": "muslim-refugee-by-the-compulsory-68f2",
+   "alt": "Mübadeleyle gelenler"
+  },
+  "Balkan Savaşları ve 1912": {
+   "g": "bulgaristan-dan-goc-eden-turkler-f28f",
+   "alt": "Bulgaristan'dan göç edenler, 1912"
+  },
+  "İstanbul'un işgali": {
+   "g": "occupation-of-istanbul-british-t-83f2",
+   "alt": "İngiliz askerleri Galata'da"
+  },
+  "Sevr sendromu": {
+   "g": "1920-treaty-of-sevres-borders-328d",
+   "alt": "Sevr Antlaşması'nın çizdiği sınırlar, 1920 haritası"
+  },
+  "Kurucu kadronun kökeni": {
+   "g": "vue-de-salonique-btv1b69226055-8181",
+   "alt": "Selanik, 1912"
+  },
+  "Sovyet işletmelerinin lojmanları ve kreşleri": {
+   "g": "relic-of-soviet-tallinn-1992-2492",
+   "alt": "Tallinn, 1992"
+  },
+  "Mass privatisation and the post-communist mortality crisis": {
+   "g": "market-russia-march-1992-ae91",
+   "alt": "Rusya'da pazar, Mart 1992"
+  },
+  "Deaths of Despair and the Future of Capitalism": {
+   "g": "portions-of-a-complex-of-abandon-417d",
+   "alt": "Holyoke'ta terk edilmiş sanayi yapıları, 2019"
+  },
+  "Close a pit, kill a community": {
+   "g": "memorial-pit-wheel-shotton-colli-49c7",
+   "alt": "Shotton madeninin anıt çarkı"
+  },
+  "Küçülen haneler": {
+   "g": "adana-yuregir-kisla-toki-konutla-7acf",
+   "alt": "Adana'da toplu konut"
   }
  },
  "bolum": {
@@ -1402,6 +1486,12 @@
    "h": 720,
    "video": "K1SF5OlJ3eA",
    "kapak_atif": "Fidel Castro ve Ernesto Che Guevara, 1961, fotoğraf Alberto Korda"
+  },
+  "disco-elysium": {
+   "alt": "Video kapağı: OLAY YERİ",
+   "w": 1280,
+   "h": 720,
+   "video": ""
   }
  },
  "gorsel": {
@@ -5001,6 +5091,279 @@
    "lisans": "CC BY 4.0",
    "lisans_url": "https://creativecommons.org/licenses/by/4.0",
    "kaynak": "https://president.az/en/articles/view/75136",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "sigmund-freud-by-max-halberstadt-21fb": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Sigmund Freud, by Max Halberstadt.jpg",
+   "yazar": "Max Halberstadt",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "nietzsche187a-16a6": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Nietzsche187a.jpg",
+   "yazar": "Friedrich Hermann Hartmann",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "mark-k-punk-5ac6": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Mark k-punk.jpg",
+   "yazar": "Institute of Network Cultures",
+   "lisans": "CC BY-SA 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Mark_k-punk.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "mustafa-kemal-harf-devriminde-8094": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Mustafa Kemal harf devriminde.jpg",
+   "yazar": "Türkiye Cumhuriyeti Cumhurbaşkanlığı",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_harf_devriminde.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "paul-klee-angelus-novus-1920-6758": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Paul Klee ~ Angelus Novus ~ 1920.jpg",
+   "yazar": "Christian Mantey",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Paul_Klee_~_Angelus_Novus_~_1920.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "albrecht-durer-melencolia-i-1514-e71b": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Albrecht Dürer, Melencolia I, 1514, NGA 6640.jpg",
+   "yazar": "Albrecht Dürer",
+   "lisans": "CC0",
+   "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer,_Melencolia_I,_1514,_NGA_6640.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "ruines-d-ypres-halles-aux-draps-fa67": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Ruines d'Ypres. Halles aux Draps en 1919 - The ruins of Yper. The Cloth Halls in 1919, GP122123.jpg",
+   "yazar": "Yazarı bilinmiyor",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Ruines_d%27Ypres._Halles_aux_Draps_en_1919_-_The_ruins_of_Yper._The_Cloth_Halls_in_1919,_GP122123.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "anton-mauve-the-return-of-the-fl-0355": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Anton Mauve - The Return of the Flock, Laren - Google Art Project.jpg",
+   "yazar": "Anton Mauve",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Anton_Mauve_-_The_Return_of_the_Flock,_Laren_-_Google_Art_Project.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "construction-de-la-basilique-du-ab14": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Construction de la basilique du Sacré-Coeur de Montmartre, 18ème arrondissement, Paris. PH10394.jpg",
+   "yazar": "E. Gaillard",
+   "lisans": "CC0",
+   "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Construction_de_la_basilique_du_Sacr%C3%A9-Coeur_de_Montmartre,_18%C3%A8me_arrondissement,_Paris._PH10394.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "la-commune-1871-barricade-rue-de-c2ef": {
+   "w": 560,
+   "h": 700,
+   "dosya": "La Commune 1871. Barricade rue de Castiglione, 1er arrondissement, Paris. PH20145.jpg",
+   "yazar": "Auguste Bruno Braquehais (atfen)",
+   "lisans": "CC0",
+   "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:La_Commune_1871._Barricade_rue_de_Castiglione,_1er_arrondissement,_Paris._PH20145.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "defile-au-pere-lachaise-24-mai-1-a0f7": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Défilé au Père Lachaise, 24 mai 1908 devant le Mur des Fédérés (Btv1b6910324k f1).jpg",
+   "yazar": "Agence de presse Meurisse",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:D%C3%A9fil%C3%A9_au_P%C3%A8re_Lachaise,_24_mai_1908_devant_le_Mur_des_F%C3%A9d%C3%A9r%C3%A9s_(Btv1b6910324k_f1).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "muslim-refugee-by-the-compulsory-68f2": {
+   "w": 240,
+   "h": 300,
+   "dosya": "Muslim refugee by the compulsory population exchange.jpg",
+   "yazar": "Yazarı bilinmiyor",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Muslim_refugee_by_the_compulsory_population_exchange.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "bulgaristan-dan-goc-eden-turkler-f28f": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Bulgaristan'dan göç eden Türkler (1912).jpg",
+   "yazar": "Yazarı bilinmiyor",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Bulgaristan%27dan_g%C3%B6%C3%A7_eden_T%C3%BCrkler_(1912).jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "occupation-of-istanbul-british-t-83f2": {
+   "w": 356,
+   "h": 445,
+   "dosya": "Occupation of Istanbul - British troops in Galata.png",
+   "yazar": "Yazarı bilinmiyor",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Occupation_of_Istanbul_-_British_troops_in_Galata.png",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "1920-treaty-of-sevres-borders-328d": {
+   "w": 368,
+   "h": 460,
+   "dosya": "1920 Treaty of Sèvres Borders.jpg",
+   "yazar": "John George Bartholomew",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:1920_Treaty_of_S%C3%A8vres_Borders.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "vue-de-salonique-btv1b69226055-8181": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Vue de Salonique - btv1b69226055.jpg",
+   "yazar": "Agence Rol",
+   "lisans": "Kamu malı",
+   "lisans_url": "",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Vue_de_Salonique_-_btv1b69226055.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "relic-of-soviet-tallinn-1992-2492": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Relic of Soviet Tallinn 1992.jpg",
+   "yazar": "Jens-Olaf Walter",
+   "lisans": "CC BY 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Relic_of_Soviet_Tallinn_1992.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "market-russia-march-1992-ae91": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Market-russia-march-1992.jpg",
+   "yazar": "Brian Kelley",
+   "lisans": "CC BY-SA 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Market-russia-march-1992.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "portions-of-a-complex-of-abandon-417d": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Portions of a complex of abandoned industrial buildings in Holyoke, by Carol M. Highsmith, 2019, from the Library of Congress - master-pnp-highsm-57600-57670a.tif",
+   "yazar": "Carol M. Highsmith",
+   "lisans": "CC0",
+   "lisans_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Portions_of_a_complex_of_abandoned_industrial_buildings_in_Holyoke,_by_Carol_M._Highsmith,_2019,_from_the_Library_of_Congress_-_master-pnp-highsm-57600-57670a.tif",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "memorial-pit-wheel-shotton-colli-49c7": {
+   "w": 380,
+   "h": 475,
+   "dosya": "Memorial Pit Wheel Shotton Colliery - geograph.org.uk - 662090.jpg",
+   "yazar": "Barry Wood",
+   "lisans": "CC BY-SA 2.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Memorial_Pit_Wheel_Shotton_Colliery_-_geograph.org.uk_-_662090.jpg",
+   "k2w": 312,
+   "k2h": 390,
+   "kw": 156,
+   "kh": 195
+  },
+  "adana-yuregir-kisla-toki-konutla-7acf": {
+   "w": 560,
+   "h": 700,
+   "dosya": "Adana Yüreğir Kışla TOKİ Konutları 01.jpg",
+   "yazar": "Zeynel Cebeci",
+   "lisans": "CC BY-SA 4.0",
+   "lisans_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Adana_Y%C3%BCre%C4%9Fir_K%C4%B1%C5%9Fla_TOK%C4%B0_Konutlar%C4%B1_01.jpg",
    "k2w": 312,
    "k2h": 390,
    "kw": 156,
